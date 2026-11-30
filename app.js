@@ -594,7 +594,7 @@ function profilesScreen(mode='login'){
  drawNav('profiles','Tài khoản');
  if(activeProfile.id!=='default'){
   main.innerHTML='<div class="account-layout"><section class="panel account-panel"><img class="account-cat" src="./assets/nyan-happy.svg" alt="" width="96" height="96"><div class="eyebrow">NYAN LOCAL ACCOUNT</div><h1>Xin chào, '+esc(activeProfile.name)+'!</h1><p>Tiến độ, sổ ôn tập và báo cáo được lưu riêng cho tài khoản này.</p><div class="actions"><a class="btn" href="#home">Tiếp tục học</a><button class="outline" id="account-logout">Đăng xuất</button></div></section>'+accountWarnings()+'</div>';
-  main.querySelector('#account-logout').onclick=()=>{try{save();platform.logout();location.hash='profiles';location.reload();}catch{say('Không thể đăng xuất.');}};return;
+  main.querySelector('#account-logout').onclick=()=>{try{if(!save()&&!confirm('Có dữ liệu chưa lưu được. Đăng xuất vẫn có thể mất thay đổi trong tab này. Tiếp tục?'))return;platform.logout();location.hash='profiles';location.reload();}catch{say('Không thể đăng xuất.');}};return;
  }
  if(mode==='recover'){recoverScreen();return;}
  const register=mode==='register',old=platform.legacyProfiles();
@@ -782,7 +782,7 @@ main.addEventListener('click', event => {
   const retakeCard = button.closest('[data-question][data-mode="retake"]');
   if(retakeCard && action === 'flag'){
     const rtId=retakeCard.dataset.question;
-    updateSavedQuestion(rtId,{flag:!state.saved[rtId]?.flag});
+    updateSavedQuestion(rtId,{flag:!state.saved[rtId]?.flag});n97Flag(rtId,!!state.saved[rtId]?.flag);
     save(); retake(); main.querySelector('.flag')?.focus({preventScroll:true});
     return;
   }
@@ -839,7 +839,7 @@ main.addEventListener('click', event => {
     say(choice === item.q.answer ? 'Chính xác.' : 'Đã lưu câu sai vào sổ ôn tập.');
   }else if(action === 'flag'){
     updateSavedQuestion(id,{flag:!state.saved[id]?.flag});
-    state.lessonFlags[id]=Boolean(state.saved[id]?.flag);
+    state.lessonFlags[id]=Boolean(state.saved[id]?.flag);n97Flag(id,state.lessonFlags[id]);
     say(state.saved[id]?.flag ? 'Đã đánh dấu phân vân.' : 'Đã bỏ dấu phân vân.');
   }else return;
   save();

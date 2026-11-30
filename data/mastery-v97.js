@@ -165,7 +165,7 @@ window.nyanPracticeV9.push(...[
   "id": "v9:97-008",
   "topic": "3.12",
   "contrast": "Other / another / others",
-  "stem": "Some applicants submitted résumés online; ___ delivered them in person.",
+  "stem": "Some applicants submitted résumés online; three ___ delivered them in person.",
   "options": [
    "another",
    "other",
@@ -1375,7 +1375,7 @@ window.nyanExamV8.push(...[
   "topic": "10.7",
   "stem": "Please ___ that all the required attachments are included before submitting your application.",
   "options": [
-   "insure",
+   "insurance",
    "assure",
    "assurance",
    "ensure"
@@ -1383,9 +1383,9 @@ window.nyanExamV8.push(...[
   "answer": 3,
   "reason": "Ensure that = bảo đảm rằng.",
   "explain": [
-   "insure: Insure thường mua bảo hiểm; assure thường cần người được trấn an; assurance danh từ.",
-   "assure: Insure thường mua bảo hiểm; assure thường cần người được trấn an; assurance danh từ.",
-   "assurance: Insure thường mua bảo hiểm; assure thường cần người được trấn an; assurance danh từ.",
+   "insurance: Insurance là danh từ chỉ bảo hiểm; assure thường cần người được trấn an; assurance danh từ.",
+   "assure: Insurance là danh từ chỉ bảo hiểm; assure thường cần người được trấn an; assurance danh từ.",
+   "assurance: Insurance là danh từ chỉ bảo hiểm; assure thường cần người được trấn an; assurance danh từ.",
    "Ensure that = bảo đảm rằng."
   ],
   "vi": "Vui lòng bảo đảm mọi tệp cần thiết được đính kèm trước khi nộp.",
@@ -2488,5 +2488,284 @@ window.nyanVocabV9.push(...[
   "example": "The onboarding process includes safety training.",
   "vi": "Quá trình tiếp nhận nhân viên mới gồm đào tạo an toàn.",
   "ipa": []
+ }
+]);
+
+window.nyanPracticeV9.push(...[
+ {
+  "id": "v9:97-check-1",
+  "topic": "4.10",
+  "holdout": true,
+  "stem": "The percentage of orders delivered on schedule ___ risen since the new route was introduced.",
+  "options": [
+   "have",
+   "has",
+   "having",
+   "to have"
+  ],
+  "answer": 1,
+  "reason": "The percentage of là chủ ngữ số ít; has risen là hoàn thành.",
+  "explain": [
+   "have: Have hòa hợp số nhiều; having/to have không tạo vị ngữ hữu hạn.",
+   "The percentage of là chủ ngữ số ít; has risen là hoàn thành.",
+   "having: Have hòa hợp số nhiều; having/to have không tạo vị ngữ hữu hạn.",
+   "to have: Have hòa hợp số nhiều; having/to have không tạo vị ngữ hữu hạn."
+  ],
+  "vi": "Tỷ lệ đơn giao đúng hạn đã tăng kể từ khi tuyến mới được áp dụng.",
+  "source": "nyan-v97-independent",
+  "difficulty": "mixed-editorial"
+ },
+ {
+  "id": "v9:97-check-2",
+  "topic": "2.11",
+  "holdout": true,
+  "stem": "All contract modifications require the ___ of both parties.",
+  "options": [
+   "consenting",
+   "consented",
+   "consensual",
+   "consent"
+  ],
+  "answer": 3,
+  "reason": "The + danh từ + of: consent nghĩa là sự đồng ý.",
+  "explain": [
+   "consenting: Consenting V-ing, consented V2/V3, consensual tính từ.",
+   "consented: Consenting V-ing, consented V2/V3, consensual tính từ.",
+   "consensual: Consenting V-ing, consented V2/V3, consensual tính từ.",
+   "The + danh từ + of: consent nghĩa là sự đồng ý."
+  ],
+  "vi": "Mọi sửa đổi hợp đồng cần sự đồng ý của cả hai bên.",
+  "source": "nyan-v97-independent",
+  "difficulty": "mixed-editorial"
+ },
+ {
+  "id": "v9:97-check-3",
+  "topic": "8.9",
+  "holdout": true,
+  "stem": "The invoices ___ in the locked cabinet will be reviewed tomorrow.",
+  "options": [
+   "stored",
+   "storing",
+   "store",
+   "storage"
+  ],
+  "answer": 0,
+  "reason": "Invoices nhận hành động lưu trữ; stored là V3 rút gọn.",
+  "explain": [
+   "Invoices nhận hành động lưu trữ; stored là V3 rút gọn.",
+   "storing: Storing chủ động, store động từ, storage danh từ.",
+   "store: Storing chủ động, store động từ, storage danh từ.",
+   "storage: Storing chủ động, store động từ, storage danh từ."
+  ],
+  "vi": "Các hóa đơn lưu trong tủ khóa sẽ được rà soát ngày mai.",
+  "source": "nyan-v97-independent",
+  "difficulty": "mixed-editorial"
+ },
+ {
+  "id": "v9:97-check-4",
+  "topic": "7.11",
+  "holdout": true,
+  "stem": "___ the revised delivery schedule was approved, the logistics team notified all customers.",
+  "options": [
+   "During",
+   "Despite",
+   "After",
+   "Because of"
+  ],
+  "answer": 2,
+  "reason": "After + mệnh đề hữu hạn chỉ thứ tự thời gian.",
+  "explain": [
+   "During: During/ despite/because of cần cụm danh từ, không nhận mệnh đề này.",
+   "Despite: During/ despite/because of cần cụm danh từ, không nhận mệnh đề này.",
+   "After + mệnh đề hữu hạn chỉ thứ tự thời gian.",
+   "Because of: During/ despite/because of cần cụm danh từ, không nhận mệnh đề này."
+  ],
+  "vi": "Sau khi lịch giao hàng sửa đổi được duyệt, nhóm logistics báo khách hàng.",
+  "source": "nyan-v97-independent",
+  "difficulty": "mixed-editorial"
+ },
+ {
+  "id": "v9:97-check-5",
+  "topic": "10.2",
+  "holdout": true,
+  "stem": "To qualify for the discount, customers must ___ an order before the end of the month.",
+  "options": [
+   "conduct",
+   "place",
+   "perform",
+   "raise up"
+  ],
+  "answer": 1,
+  "reason": "Place an order = đặt hàng.",
+  "explain": [
+   "conduct: Conduct/perform/raise up không tạo kết hợp chuẩn với an order.",
+   "Place an order = đặt hàng.",
+   "perform: Conduct/perform/raise up không tạo kết hợp chuẩn với an order.",
+   "raise up: Conduct/perform/raise up không tạo kết hợp chuẩn với an order."
+  ],
+  "vi": "Để đủ điều kiện giảm giá, khách phải đặt hàng trước cuối tháng.",
+  "source": "nyan-v97-independent",
+  "difficulty": "mixed-editorial"
+ },
+ {
+  "id": "v9:97-check-6",
+  "topic": "5.12",
+  "holdout": true,
+  "stem": "By December 31, the company ___ the second phase of its expansion project.",
+  "options": [
+   "had completed",
+   "completing",
+   "was completing",
+   "will have completed"
+  ],
+  "answer": 3,
+  "reason": "By + hạn tương lai, tương lai hoàn thành biểu thị kết quả trước mốc.",
+  "explain": [
+   "had completed: Had completed/was completing gắn quá khứ; completing không hữu hạn.",
+   "completing: Had completed/was completing gắn quá khứ; completing không hữu hạn.",
+   "was completing: Had completed/was completing gắn quá khứ; completing không hữu hạn.",
+   "By + hạn tương lai, tương lai hoàn thành biểu thị kết quả trước mốc."
+  ],
+  "vi": "Đến ngày 31 tháng Mười Hai, công ty sẽ hoàn tất giai đoạn hai dự án mở rộng.",
+  "source": "nyan-v97-independent",
+  "difficulty": "mixed-editorial"
+ },
+ {
+  "id": "v9:97-check-7",
+  "topic": "3.12",
+  "holdout": true,
+  "stem": "The two conference rooms are occupied; neither is available, so we must find ___ room.",
+  "options": [
+   "another",
+   "others",
+   "the others",
+   "each others"
+  ],
+  "answer": 0,
+  "reason": "Another + danh từ số ít chỉ thêm một phòng khác.",
+  "explain": [
+   "Another + danh từ số ít chỉ thêm một phòng khác.",
+   "others: Others/the others dùng độc lập số nhiều; each others sai.",
+   "the others: Others/the others dùng độc lập số nhiều; each others sai.",
+   "each others: Others/the others dùng độc lập số nhiều; each others sai."
+  ],
+  "vi": "Hai phòng họp đều bận nên phải tìm phòng khác.",
+  "source": "nyan-v97-independent",
+  "difficulty": "mixed-editorial"
+ },
+ {
+  "id": "v9:97-check-8",
+  "topic": "9.6",
+  "holdout": true,
+  "stem": "The client requested that the revised quotation ___ sent by e-mail.",
+  "options": [
+   "being",
+   "to be",
+   "be",
+   "been"
+  ],
+  "answer": 2,
+  "reason": "Request that + S + be: thức giả định bị động.",
+  "explain": [
+   "being: Being/to be/been không tạo vị ngữ giả định.",
+   "to be: Being/to be/been không tạo vị ngữ giả định.",
+   "Request that + S + be: thức giả định bị động.",
+   "been: Being/to be/been không tạo vị ngữ giả định."
+  ],
+  "vi": "Khách yêu cầu báo giá sửa đổi được gửi qua thư điện tử.",
+  "source": "nyan-v97-independent",
+  "difficulty": "mixed-editorial"
+ },
+ {
+  "id": "v9:97-check-9",
+  "topic": "10.5",
+  "holdout": true,
+  "stem": "The staff members are eligible ___ reimbursement for approved travel expenses.",
+  "options": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "answer": 1,
+  "reason": "Eligible for + danh từ chỉ điều kiện được hưởng.",
+  "explain": [
+   "to: To thường đi với V; with/at không đúng mẫu.",
+   "Eligible for + danh từ chỉ điều kiện được hưởng.",
+   "with: To thường đi với V; with/at không đúng mẫu.",
+   "at: To thường đi với V; with/at không đúng mẫu."
+  ],
+  "vi": "Nhân viên đủ điều kiện được hoàn trả chi phí công tác đã duyệt.",
+  "source": "nyan-v97-independent",
+  "difficulty": "mixed-editorial"
+ },
+ {
+  "id": "v9:97-check-10",
+  "topic": "6.6",
+  "holdout": true,
+  "stem": "The technician examined the faulty circuit ___ before replacing the component.",
+  "options": [
+   "careful",
+   "care",
+   "carefulness",
+   "carefully"
+  ],
+  "answer": 3,
+  "reason": "Carefully bổ nghĩa examined.",
+  "explain": [
+   "careful: Careful tính từ; care/carefulness danh từ.",
+   "care: Careful tính từ; care/carefulness danh từ.",
+   "carefulness: Careful tính từ; care/carefulness danh từ.",
+   "Carefully bổ nghĩa examined."
+  ],
+  "vi": "Kỹ thuật viên kiểm tra mạch lỗi cẩn thận trước khi thay linh kiện.",
+  "source": "nyan-v97-independent",
+  "difficulty": "mixed-editorial"
+ },
+ {
+  "id": "v9:97-check-11",
+  "topic": "8.5",
+  "holdout": true,
+  "stem": "The architect ___ plans were approved will supervise the construction.",
+  "options": [
+   "whose",
+   "who",
+   "whom",
+   "where"
+  ],
+  "answer": 0,
+  "reason": "Whose + plans chỉ sở hữu.",
+  "explain": [
+   "Whose + plans chỉ sở hữu.",
+   "who: Who/whom thay người làm chủ/tân ngữ; where nơi chốn.",
+   "whom: Who/whom thay người làm chủ/tân ngữ; where nơi chốn.",
+   "where: Who/whom thay người làm chủ/tân ngữ; where nơi chốn."
+  ],
+  "vi": "Kiến trúc sư có bản vẽ được duyệt sẽ giám sát xây dựng.",
+  "source": "nyan-v97-independent",
+  "difficulty": "mixed-editorial"
+ },
+ {
+  "id": "v9:97-check-12",
+  "topic": "4.14",
+  "holdout": true,
+  "stem": "The team has finished ___ the customer feedback collected last month.",
+  "options": [
+   "to analyze",
+   "analyze",
+   "analyzing",
+   "analyzed"
+  ],
+  "answer": 2,
+  "reason": "Finish + V-ing.",
+  "explain": [
+   "to analyze: To analyze/analyze/analyzed không theo mẫu finish.",
+   "analyze: To analyze/analyze/analyzed không theo mẫu finish.",
+   "Finish + V-ing.",
+   "analyzed: To analyze/analyze/analyzed không theo mẫu finish."
+  ],
+  "vi": "Nhóm đã hoàn tất phân tích phản hồi khách hàng thu thập tháng trước.",
+  "source": "nyan-v97-independent",
+  "difficulty": "mixed-editorial"
  }
 ]);

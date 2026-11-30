@@ -9,6 +9,9 @@ const mixed = window.mixedTest;
 const platform = window.NyanPlatform;
 const key = platform.key();
 const activeProfile = platform.active();
+const accountRequired = activeProfile.id==='default';
+document.documentElement.classList.toggle('nyan-account-required',accountRequired);
+function accountRoute(hash){return /^#profiles\/(login|register|recover)$/.test(hash)?hash:'#profiles/login';}
 const labels = 'ABCD';
 const emptyState = () => ({attempts:{}, saved:{}, exam:null, history:[], lastLesson:null, retake:null, mockLatest:{}, reviewLatest:{}, reports:{}, exposure:{}, lessonFlags:{}, presented:{}, studiedTopics:{}, lastTopic:null, adaptive:{latest:{},session:null}});
 function loadState(){
@@ -25,9 +28,11 @@ function loadState(){
     return loaded;
   } catch {return emptyState();}
 }
-let state = loadState();
+// Keep legacy guest progress untouched; registration can copy its original saved data.
+let state = accountRequired ? emptyState() : loadState();
 let storageWarning = false;
 function save(){
+  if(accountRequired)return true;
   try {if(nyanShowcaseEnabled())nyanShowcaseSync();else {nyanCatOnlySync();nyanRewardMilestones();vuMilestones();}} catch(e){console.warn("Cat reward check:",e);}
   try {platform.storage.save(key,state);queueMicrotask(nyanRewardNotice);}
   catch(e) {storageWarning = true;n97Notice('Không lưu được tiến độ: '+(e?.message||'Bộ nhớ không khả dụng.')+' Hãy giữ tab này mở.');return false;}
@@ -72,7 +77,10 @@ function savedKeys(){return Object.keys(state.saved).filter(id=>qMap.has(id));}
 function navLink(url,icon,title,selected,tail=''){
   return '<a href="#'+url+'" class="navitem '+(selected?'active':'')+'" '+(selected?'aria-current="page"':'')+'>'+ic(icon)+esc(title)+tail+'</a>';
 }
-function drawNav(page,title){ ui91Nav(page,title); }
+function drawNav(page,title){
+ if(accountRequired){sidebar.innerHTML='';document.querySelector('#ui91-bottom').innerHTML='';crumb.innerHTML='<strong>NYAN TOEIC</strong>';document.title='Tài khoản · NYAN TOEIC';document.querySelector('#profile-name').textContent='Đăng nhập';return;}
+ ui91Nav(page,title);
+}
 // Theme is stored independently; the original learning state key is untouched.
 const themeKey=platform.themeKey();
 const themeQuick=document.querySelector('#theme-quick');
@@ -598,9 +606,9 @@ function profilesScreen(mode='login'){
  }
  if(mode==='recover'){recoverScreen();return;}
  const register=mode==='register',old=platform.legacyProfiles();
- main.innerHTML='<div class="account-layout"><section class="panel account-panel"><div class="account-intro"><img class="account-cat" src="./assets/nyan-study.svg" alt="" width="108" height="108"><div><div class="eyebrow">NYAN TOEIC · HỌC CÙNG NYAN</div><h1>'+(register?'Tạo tài khoản':'Chào mừng trở lại!')+'</h1><p>'+(register?'Tạo hồ sơ riêng ngay trên thiết bị này.':'Đăng nhập để tiếp tục hành trình học của bạn.')+'</p></div></div><nav class="tabs" aria-label="Tài khoản"><a class="tablink '+(!register?'selected':'')+'" href="#profiles/login">Đăng nhập</a><a class="tablink '+(register?'selected':'')+'" href="#profiles/register">Đăng ký</a></nav><form id="account-form" class="account-form"><label for="account-user">Tên đăng nhập</label><input id="account-user" autocomplete="username" maxlength="30" required placeholder="Ví dụ: nyan123" autocapitalize="none" spellcheck="false"><label for="account-pass">Mật khẩu</label><div class="password-wrap"><input id="account-pass" type="password" autocomplete="'+(register?'new-password':'current-password')+'" required maxlength="128" '+(register?'minlength="8"':'')+'><button type="button" id="password-toggle" class="outline" aria-pressed="false">Hiện</button></div>'+(register?'<p class="muted tiny">Tên 3–30 ký tự không dấu, không phân biệt chữ hoa/thường; không được trùng trên trình duyệt này. Mật khẩu ít nhất 8 ký tự.</p><label for="account-confirm">Nhập lại mật khẩu</label><input type="password" id="account-confirm" autocomplete="new-password" minlength="8" maxlength="128" required><label for="legacy-profile">Dữ liệu học hiện có (không bắt buộc)</label><select id="legacy-profile"><option value="">Bắt đầu hồ sơ mới</option><option value="default">Giữ bản sao tiến độ khách hiện tại</option>'+old.map(p=>'<option value="'+esc(p.id)+'">Dùng hồ sơ V4: '+esc(p.name)+'</option>').join('')+'</select><p class="muted tiny">Chỉ chọn hồ sơ cũ nếu đó là dữ liệu của bạn. Hồ sơ V4 chưa có mật khẩu.</p>':'')+'<button class="btn" type="submit">'+(register?'Tạo tài khoản':'Đăng nhập')+'</button><p id="account-error" class="account-error" role="alert"></p></form>'+(!register?'<a class="textlink" href="#profiles/recover">Quên mật khẩu?</a>':'')+'<a class="account-guest" href="#home">Tiếp tục với tư cách khách '+ic('right')+'</a><p class="muted tiny">Miễn phí · Không cần email · Không kết nối máy chủ tài khoản</p></section>'+accountWarnings()+'</div>';
+ main.innerHTML='<div class="account-layout"><section class="panel account-panel"><div class="account-intro"><img class="account-cat" src="./assets/nyan-study.svg" alt="" width="108" height="108"><div><div class="eyebrow">NYAN TOEIC · HỌC CÙNG NYAN</div><h1>'+(register?'Tạo tài khoản':'Chào mừng trở lại!')+'</h1><p>'+(register?'Tạo hồ sơ riêng ngay trên thiết bị này.':'Đăng nhập để sử dụng NYAN TOEIC và lưu tiến độ cá nhân.')+'</p></div></div><nav class="tabs" aria-label="Tài khoản"><a class="tablink '+(!register?'selected':'')+'" href="#profiles/login">Đăng nhập</a><a class="tablink '+(register?'selected':'')+'" href="#profiles/register">Đăng ký</a></nav><form id="account-form" class="account-form"><label for="account-user">Tên đăng nhập</label><input id="account-user" autocomplete="username" maxlength="30" required placeholder="Ví dụ: nyan123" autocapitalize="none" spellcheck="false"><label for="account-pass">Mật khẩu</label><div class="password-wrap"><input id="account-pass" type="password" autocomplete="'+(register?'new-password':'current-password')+'" required maxlength="128" '+(register?'minlength="8"':'')+'><button type="button" id="password-toggle" class="outline" aria-pressed="false">Hiện</button></div>'+(register?'<p class="muted tiny">Tên 3–30 ký tự không dấu, không phân biệt chữ hoa/thường; không được trùng trên trình duyệt này. Mật khẩu ít nhất 8 ký tự.</p><label for="account-confirm">Nhập lại mật khẩu</label><input type="password" id="account-confirm" autocomplete="new-password" minlength="8" maxlength="128" required><label for="legacy-profile">Dữ liệu học hiện có (không bắt buộc)</label><select id="legacy-profile"><option value="">Bắt đầu hồ sơ mới</option><option value="default">Giữ bản sao tiến độ khách hiện tại</option>'+old.map(p=>'<option value="'+esc(p.id)+'">Dùng hồ sơ V4: '+esc(p.name)+'</option>').join('')+'</select><p class="muted tiny">Chỉ chọn hồ sơ cũ nếu đó là dữ liệu của bạn. Hồ sơ V4 chưa có mật khẩu.</p>':'')+'<button class="btn" type="submit">'+(register?'Tạo tài khoản':'Đăng nhập')+'</button><p id="account-error" class="account-error" role="alert"></p></form>'+(!register?'<a class="textlink" href="#profiles/recover">Quên mật khẩu?</a>':'')+'<p class="muted tiny"><b>Bắt buộc đăng nhập hoặc tạo tài khoản trước khi học.</b></p><p class="muted tiny">Miễn phí · Không cần email · Không kết nối máy chủ tài khoản</p></section>'+accountWarnings()+'</div>';
  const pass=main.querySelector('#account-pass'),toggle=main.querySelector('#password-toggle');toggle.onclick=()=>{const show=pass.type==='password';pass.type=show?'text':'password';toggle.textContent=show?'Ẩn':'Hiện';toggle.setAttribute('aria-pressed',String(show));};
- if(!register){const note=document.createElement('p');note.className='muted tiny';note.textContent='V9.7 · Hồ sơ minh họa Nyantoeic và hồ sơ mở sẵn mèo xenxinhdep có thể đăng nhập trực tiếp, không cần đăng ký.';main.querySelector('#account-form').before(note);}
+ if(!register){const note=document.createElement('p');note.className='muted tiny';note.textContent='V9.7.1 · Hồ sơ minh họa Nyantoeic và hồ sơ mở sẵn mèo xenxinhdep có thể đăng nhập trực tiếp, không cần đăng ký.';main.querySelector('#account-form').before(note);}
  const form=main.querySelector('#account-form');form.onsubmit=async e=>{e.preventDefault();const submit=form.querySelector('[type=submit]'),err=form.querySelector('#account-error');err.textContent='';if(register&&pass.value!==form.querySelector('#account-confirm').value){err.textContent='Hai mật khẩu không khớp.';return;}submit.disabled=true;submit.textContent='Đang xử lý…';try{save();const name=form.querySelector('#account-user').value;if(register)await platform.register(name,pass.value,form.querySelector('#legacy-profile').value);else await platform.login(name,pass.value);location.hash=!register&&name.trim().toLowerCase()==='admin'?'admin':'home';location.reload();}catch(e){err.textContent=e.message||'Không thể xử lý tài khoản.';submit.disabled=false;submit.textContent=register?'Tạo tài khoản':'Đăng nhập';}};
 }
 
@@ -621,6 +629,7 @@ function adminScreen(){
  main.querySelectorAll('.admin-reset form').forEach(form=>form.onsubmit=async e=>{e.preventDefault();const msg=form.querySelector('[role=status]'),btn=form.querySelector('button');const password=form.elements.password.value;if(password!==form.elements.confirm.value){msg.textContent='Hai mật khẩu không khớp.';return;}if(!confirm('Đặt lại mật khẩu tài khoản này? Tiến độ học được giữ nguyên.'))return;btn.disabled=true;try{await platform.resetPassword(form.dataset.account,password);form.reset();msg.textContent='Đã cập nhật mật khẩu.';const note=main.querySelector('.admin-notice b');if(form.dataset.account===activeProfile.id&&note)note.remove();}catch(e){msg.textContent=e.message;}finally{btn.disabled=false;}});
 }
 function renderRoute(){
+  if(accountRequired){const target=accountRoute(location.hash);if(location.hash!==target)history.replaceState(history.state,'',target);profilesScreen(target.split('/')[1]);return;}
   nyanShowcaseBanner();
   const [page='home', id, tab, ruleId, reportId] = location.hash.slice(1).split('/');
   switch(page){
@@ -669,6 +678,7 @@ function updateSavedQuestion(id, patch){
   else delete state.saved[id];
 }
 main.addEventListener('click', event => {
+  if(accountRequired)return;
   const button = event.target.closest('button[data-act]');
   if(!button) return;
   const action = button.dataset.act;
@@ -864,4 +874,6 @@ window.addEventListener('hashchange', () => {
   main.focus({preventScroll:true});
   focusRoute();
 });
-n97Init();save();renderRoute();focusRoute();v9InitPwa();v9InstallTiming();ui91Init();
+if(!accountRequired){n97Init();save();}
+renderRoute();focusRoute();v9InitPwa();
+if(!accountRequired){v9InstallTiming();ui91Init();}

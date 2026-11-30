@@ -1,7 +1,7 @@
 /* V9.4.6 – shared frame scheduler and lightweight mobile crowds. */
 (() => {
   'use strict';
-  if(typeof document==='undefined'||typeof matchMedia!=='function')return;
+  if(typeof document==='undefined'||typeof matchMedia!=='function'||window.NyanPlatform.active().id==='default')return;
   const VISIT_EVERY=360000,VISIT_LENGTH=300000,EXIT_MS=2400,ROLL_MS=380,MAX_CATS=50;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));

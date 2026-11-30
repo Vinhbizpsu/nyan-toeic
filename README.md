@@ -45,3 +45,6 @@ Hồ sơ ghi nhớ từng câu, lịch 1/3/7/14/30 ngày; di trú lịch sử c�
 Bổ sung 48 câu luyện theo 24 cặp đối lập, 30 câu Test 15, 48 mục từ không trùng tên mục cũ (từ mới chưa có IPA, dùng TTS tùy thiết bị). 15 đề, 450 câu Test, 780 mục từ. Không tuyên bố đạt mục tiêu 1.500 câu/từ hoặc 20 đề. Cần rà soát học thuật độc lập.
 
 Thêm 12 câu kiểm tra độc lập, không đưa vào pool luyện thường; chỉ dùng câu chưa ghi nhận gặp. Câu luyện có lời giải được ghi nhận ngay khi trả lời, gộp với báo cáo hoàn tất để tránh đếm đôi. Trang ôn đến hạn dùng lịch mới. Tổng thêm 90 câu; không xóa lịch sử. Cơ chế chống ghi đè tab là kiểm tra lạc quan, không đồng bộ đa tab hoàn toàn.
+
+## V9.7.1 — Account Required
+Bắt buộc đăng nhập hoặc đăng ký cục bộ trước khi sử dụng. Chỉ cho khách mở đăng nhập, đăng ký, khôi phục mật khẩu. Chặn các route học trực tiếp, ẩn menu học và mèo, không ghi dữ liệu khách. Dữ liệu khách cũ vẫn giữ và có thể sao chép khi đăng ký. Các tài khoản cũ, demo, key dữ liệu và tiến độ không thay đổi. Đây là giới hạn giao diện client-side trên GitHub Pages, không phải bảo mật máy chủ; mã nguồn và nội dung tĩnh vẫn công khai. Chưa kiểm thử trình duyệt thật.

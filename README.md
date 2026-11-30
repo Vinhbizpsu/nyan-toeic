@@ -35,3 +35,6 @@ Bảng điều khiển nổi trên máy tính, điện thoại, iPad: 0–50 mè
 ## V9.4.6 — Smooth Cats
 Dùng một requestAnimationFrame chung, hạn chế đọc layout, bỏ ghi transform khi không đổi, giảm dò va chạm và hoạt ảnh SVG phụ khi thiết bị cảm ứng có từ 12 mèo. Triệu hồi từng nhóm 4 mèo trên thiết bị cảm ứng; desktop vẫn gọi ngay. Giữ tối đa 50, thao tác cảm ứng, bộ sưu tập và hồ sơ. Không khẳng định FPS thực tế trước khi kiểm tra trên thiết bị.
 Gộp ghi nhận mèo mới trong đợt triệu hồi để tránh lưu toàn bộ tiến độ nhiều lần; lưu ngay khi hoàn tất, khi tạm dừng hoặc rời trang. Giữ chế độ desktop cũ.
+
+## V9.4.7 — Part 5 Toolkit
+Bỏ khóa chuyển câu Test: bỏ qua, nhảy, quay lại, sửa đáp án và đánh dấu tự do; đủ 30 đáp án trước khi nộp. Thêm nút đến câu chưa trả lời. Thêm 60 câu tự biên soạn Test 13–14, 420 câu Test, giữ ID/đề cũ. Học kiến thức → 15 nhóm dạng & bẫy Part 5, liên kết giáo trình. Nội dung mới được kiểm tra cấu trúc, chưa qua thẩm định độc lập. Không bảo đảm bao phủ mọi câu ETS hoặc điểm số.

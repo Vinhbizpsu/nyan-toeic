@@ -5,14 +5,15 @@ function adaptiveObservations(){
  for(const [id,choice] of Object.entries(state.attempts))add(id,choice,state.lessonFlags[id]||state.saved[id]?.flag,0,'lesson');
  for(const r of Object.values(state.reports).sort((a,b)=>a.finishedAt-b.finishedAt))for(const x of r.items||[])add(x.qid,x.choice,x.flag,r.finishedAt||0,r.type);
  for(const [id,x] of Object.entries(state.adaptive.latest||{}))add(id,x.choice,x.flag,x.at,'adaptive');
+ for(const [id,o] of Object.entries(n97State().q))add(id,o.choice,o.flag,o.at,o.source||'memory');
  return out;
 }
 function adaptiveSeen(id,obs){return obs.has(id)||!!state.presented[id]||validChoice(state.exposure[id])||validChoice(state.reviewLatest[id]);}
 function adaptiveGroups(obs=adaptiveObservations()){
  const groups=new Map(book.topics.map(t=>[t.id,{t,n:0,wrong:0,flag:0,due:0,pool:[],unseen:0}]));
- for(const [id,o] of obs){const g=groups.get(ruleRef(id)?.topic);if(!g)continue;g.n++;if(o.choice!==qMap.get(id).q.answer)g.wrong++;else if(o.flag)g.flag++;if(state.adaptive.latest[id]?.due<=Date.now())g.due++;}
+ for(const [id,o] of obs){const g=groups.get(ruleRef(id)?.topic);if(!g)continue;g.n++;if(o.choice!==qMap.get(id).q.answer)g.wrong++;else if(o.flag)g.flag++;if((n97State().q[id]?.due??state.adaptive.latest[id]?.due)<=Date.now())g.due++;}
  for(const [id,item] of qMap){if(id.startsWith('mock:'))continue;const g=groups.get(ruleRef(id)?.topic);if(!g)continue;g.pool.push(id);if(!adaptiveSeen(id,obs))g.unseen++;}
- return [...groups.values()].map(g=>({...g,priority:g.wrong*2+g.flag+g.due*.5}));
+ return [...groups.values()].map(g=>({...g,priority:(g.wrong*2+g.flag)/Math.max(3,g.n)*3+Math.min(g.due,5)*.4}));
 }
 function adaptivePlan(tid=null,limit=10){
  const obs=adaptiveObservations(),groups=adaptiveGroups(obs),by=new Map(groups.map(g=>[g.t.id,g]));
@@ -20,7 +21,7 @@ function adaptivePlan(tid=null,limit=10){
  // Prefer evidence of weakness, then new questions, then due review. Round-robin caps domination by one topic in mixed mode.
  const relevant=tid?[by.get(tid)]:groups.filter(g=>g.pool.length).sort((a,b)=>b.priority-a.priority||Number(a.n>0)-Number(b.n>0)||Number(!!state.studiedTopics[b.t.id])-Number(!!state.studiedTopics[a.t.id])||Number(a.t.id.split('.')[0])-Number(b.t.id.split('.')[0]));
  const lists=relevant.map(g=>g.pool.slice().sort((a,b)=>{
-  const rank=id=>{const o=obs.get(id),l=state.adaptive.latest[id];if(!adaptiveSeen(id,obs))return 0;if(o&&(o.choice!==qMap.get(id).q.answer||o.flag))return 1;if(l&&l.due<=Date.now())return 2;return 3;};
+  const rank=id=>{const o=obs.get(id),l=n97State().q[id]||state.adaptive.latest[id];if(l&&l.due<=Date.now())return 0;if(o&&(o.choice!==qMap.get(id).q.answer||o.flag))return 1;if(!adaptiveSeen(id,obs))return 2;return 3;};
   return rank(a)-rank(b)||((state.adaptive.latest[a]?.at||0)-(state.adaptive.latest[b]?.at||0))||a.localeCompare(b);
  }));
  const selected=[];if(tid)return lists[0].slice(0,limit);
@@ -33,7 +34,7 @@ function adaptiveStart(tid=null,mode="adaptive",limit=10,explicitIds=null){
  const old=state.adaptive.session;
  if(old&&!old.done&&!confirm('Bắt đầu phiên mới sẽ thay thế phiên luyện thích ứng đang làm. Tiếp tục?'))return;
  const ids=explicitIds?explicitIds.filter(id=>qMap.has(id)&&!id.startsWith('mock:')).slice(0,limit):mode==='mastery'?v9FreshPlan(tid).slice(0,limit):adaptivePlan(tid,limit);if(!ids.length){say('Chưa có câu phù hợp.');return;}
- const obs=adaptiveObservations();state.adaptive.session={id:'adaptive-'+(globalThis.crypto?.randomUUID?.()||Date.now()+'-'+Math.random().toString(36).slice(2)),tid,mode,ids,pos:0,answers:{},flags:{},seen:Object.fromEntries(ids.map(id=>[id,adaptiveSeen(id,obs)])),before:Object.fromEntries(ids.map(id=>[id,obs.has(id)?{ok:obs.get(id).choice===qMap.get(id).q.answer,flag:obs.get(id).flag}:null])),startedAt:Date.now(),timeById:{},done:false};save();location.hash='adaptive/session';adaptiveScreen('session');window.scrollTo(0,0);
+ const obs=adaptiveObservations();state.adaptive.session={id:'adaptive-'+(globalThis.crypto?.randomUUID?.()||Date.now()+'-'+Math.random().toString(36).slice(2)),tid,mode,ids,pos:0,answers:{},flags:{},seen:Object.fromEntries(ids.map(id=>[id,adaptiveSeen(id,obs)])),before:Object.fromEntries(ids.map(id=>[id,obs.has(id)?{ok:obs.get(id).choice===qMap.get(id).q.answer,flag:obs.get(id).flag}:null])),startedAt:Date.now(),timeById:{},targetSeconds:mode==='reflex'?n97State().reflex:undefined,done:false};save();location.hash='adaptive/session';adaptiveScreen('session');window.scrollTo(0,0);
 }
 function adaptiveCard(){const groups=adaptiveGroups(),need=groups.filter(g=>g.priority>0).length;return '<section class="panel adaptive-home"><div class="eyebrow">NYAN · Lộ trình riêng</div><h2>Luyện theo năng lực của bạn</h2><p>'+ (need?need+' bài có tín hiệu cần ôn hoặc đến lịch xem lại.':'Chưa có đủ dữ liệu điểm yếu; bắt đầu bằng các kiến thức nền tảng.')+' Câu trong Test 1–12 được giữ riêng.</p><a class="btn" href="#adaptive">Mở luyện tập cá nhân</a></section>';}
 function adaptiveScreen(mode){
@@ -43,7 +44,7 @@ function adaptiveScreen(mode){
   const id=s.ids[s.pos],q=qMap.get(id)?.q;if(!q){location.hash='adaptive';return;}
   if(!state.presented[id]){state.presented[id]=true;save();}
   const answered=validChoice(s.answers[id]);const topic=topicsById.get(ruleRef(id).topic);
-  main.innerHTML=pageHead('NYAN · Luyện thích ứng','Câu '+(s.pos+1)+' / '+s.ids.length,s.mode==='challenge'||s.mode==='mastery'?'Chọn đáp án trước khi chuyển câu; lời giải chỉ xuất hiện sau khi hoàn thành. Dấu phân vân không ảnh hưởng điểm.':'Chọn đáp án để xem lời giải. Đánh dấu phân vân không ảnh hưởng điểm.')+'<div class="panel adaptive-progress" '+(['challenge','mastery'].includes(s.mode)?'data-v9-blind':'')+'><div class="statrow"><span>'+esc(topic.id+' · '+topic.title)+'</span><b>'+ (s.seen[id]?'Đã ghi nhận gặp':'Chưa ghi nhận gặp')+'</b></div><div class="bar"><i style="width:'+100*Object.keys(s.answers).length/s.ids.length+'%"></i></div></div>'+questionHTML(id,'adaptive',{choice:s.answers[id],reveal:!['challenge','mastery'].includes(s.mode),marked:s.flags[id],label:'Luyện cá nhân · '+(s.pos+1)})+'<div class="actions"><a class="outline" href="#adaptive">Tạm dừng</a>'+makeBtn('adaptive-next',s.pos===s.ids.length-1?'Hoàn thành & xem báo cáo':'Câu tiếp theo','btn',answered?'':'disabled')+'</div>';return;
+  main.innerHTML=pageHead('NYAN · Luyện thích ứng','Câu '+(s.pos+1)+' / '+s.ids.length,s.mode==='challenge'||s.mode==='mastery'?'Chọn đáp án trước khi chuyển câu; lời giải chỉ xuất hiện sau khi hoàn thành. Dấu phân vân không ảnh hưởng điểm.':'Chọn đáp án để xem lời giải. Đánh dấu phân vân không ảnh hưởng điểm.')+'<div class="panel adaptive-progress" '+(['challenge','mastery'].includes(s.mode)?'data-v9-blind':'')+'><div class="statrow"><span>'+esc(topic.id+' · '+topic.title)+'</span><b>'+ (s.seen[id]?'Đã ghi nhận gặp':'Chưa ghi nhận gặp')+'</b></div><div class="bar"><i style="width:'+100*Object.keys(s.answers).length/s.ids.length+'%"></i></div></div>'+questionHTML(id,'adaptive',{choice:s.answers[id],reveal:!['challenge','mastery'].includes(s.mode),marked:s.flags[id],label:'Luyện cá nhân · '+(s.pos+1)})+(s.mode==='reflex'?'<p id="n97-clock" role="timer">0 / '+s.targetSeconds+' giây</p>':'')+'<div class="actions"><a class="outline" href="#adaptive">Tạm dừng</a>'+makeBtn('adaptive-next',s.pos===s.ids.length-1?'Hoàn thành & xem báo cáo':'Câu tiếp theo','btn',answered?'':'disabled')+'</div>';return;
  }
  const obs=adaptiveObservations(),groups=adaptiveGroups(obs),needs=groups.filter(g=>g.priority>0).sort((a,b)=>b.priority-a.priority),count=groups.filter(g=>g.n>0).length, today=new Date().toLocaleDateString('vi-VN');
  const picks=(needs.length?needs:groups.filter(g=>g.n===0)).slice(0,8);

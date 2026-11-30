@@ -30,7 +30,8 @@ let storageWarning = false;
 function save(){
   try {if(nyanShowcaseEnabled())nyanShowcaseSync();else {nyanCatOnlySync();nyanRewardMilestones();vuMilestones();}} catch(e){console.warn("Cat reward check:",e);}
   try {platform.storage.save(key,state);queueMicrotask(nyanRewardNotice);}
-  catch {storageWarning = true;}
+  catch(e) {storageWarning = true;n97Notice('Không lưu được tiến độ: '+(e?.message||'Bộ nhớ không khả dụng.')+' Hãy giữ tab này mở.');return false;}
+  storageWarning=false;n97Notice('');return true;
 }
 const paths = {
   grid:'<rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/>',
@@ -164,7 +165,7 @@ function home(){
   drawNav('home','Trang chủ');
   const l=lessonById.get(state.lastLesson)||lessons[0];
   main.innerHTML='<section class="hero"><button type="button" class="hero-cat" aria-label="Nựng mèo NYAN" title="Nhấn để nựng NYAN"><img src="./assets/nyan-study.svg" alt="" draggable="false"><img class="hero-cat-happy" src="./assets/nyan-study-happy.svg" alt="" draggable="false"><span class="hero-cat-hearts" aria-hidden="true">♥ <i>♥</i> ♥</span></button><div class="hero-content"><div class="eyebrow">NYAN TOEIC · HỌC CÙNG NYAN</div><h1>TOEIC Part 5</h1><p>Hoàn thành câu · Ngữ pháp và từ vựng</p><p class="hero-note">Hiểu từng lỗi sai, tiến bộ từng ngày.</p><div class="hero-actions"><a class="btn" href="'+'#textbook/'+(topicsById.has(state.lastTopic)?state.lastTopic:'1.1')+'">'+ic('book')+(state.lastTopic?'Tiếp tục đọc giáo trình':'Bắt đầu học lý thuyết')+'</a><a class="hero-link" href="#catalog">Xem mục lục</a></div></div></section>'+
-    ui91Home()+nyanRewardHomeHTML();
+    ui91Home()+'<section class="panel"><h2>Lộ trình cá nhân V9.7</h2><p>Ôn đúng hạn, học điểm yếu, theo dõi ghi nhớ.</p><a class="btn" href="#personal">Mở lộ trình của bạn</a></section>'+nyanRewardHomeHTML();
 }
 let filter='all',query='';
 const normalize = s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/\s+/g,' ').trim();
@@ -198,7 +199,7 @@ function questionHTML(id,mode='lesson',opts={}){
   return '<article class="question" id="q-'+id.replace(':','-')+'" data-question="'+esc(id)+'" data-mode="'+mode+'"><div class="qtop"><span class="small-kicker">'+esc(num)+'</span>'+(opts.level?'<span class="pill">'+esc(opts.level)+'</span>':'')+'</div><p class="phrase" lang="en">'+esc(q.stem).replace('___','<span class="blank">_____</span>')+'</p><div class="options">'+q.options.map((o,i)=>{
     const correct=show&&i===q.answer, wrong=show&&i===choice&&i!==q.answer;
     return '<button type="button" data-act="answer" data-i="'+i+'" class="option '+(correct?'correct':wrong?'wrong':i===choice?'chosen':'')+'" '+(show||mode==='review'||mode==='result'?'disabled':'')+' aria-pressed="'+(choice===i)+'"><span class="optkey">'+labels[i]+'</span><span lang="en">'+esc(o)+'</span>'+(correct?ic('check'):wrong?ic('cross'):'')+'</button>';
-  }).join('')+'</div>'+(['review','result'].includes(mode)?'':'<div class="question-tools">'+makeBtn('flag',ic('flag')+' '+(marked?'Đã đánh dấu phân vân':'Mình đang phân vân'),'flag','aria-pressed="'+Boolean(marked)+'"')+'</div>')+(show?answerFeedback(q,choice)+(opts.hideRule?'':ruleLink(id,opts.reportId||'')):'')+'</article>';
+  }).join('')+'</div>'+(['review','result'].includes(mode)?'':'<div class="question-tools">'+makeBtn('flag',ic('flag')+' '+(marked?'Đã đánh dấu phân vân':'Mình đang phân vân'),'flag','aria-pressed="'+Boolean(marked)+'"')+'</div>')+(show?answerFeedback(q,choice)+n97Feedback(id)+(opts.hideRule?'':ruleLink(id,opts.reportId||'')):'')+'</article>';
 }
 function lessonQuestion(l,i){
   const id=l.id+':'+i;
@@ -564,7 +565,7 @@ function ruleLink(id,reportId='',questionNum=null){
 }
 function recordReport(id,title,ids,answers,flags,extra={}){
  const report={id,title,finishedAt:Date.now(),items:ids.map((qid,i)=>({qid,num:i+1,choice:validChoice(answers[qid])?answers[qid]:null,flag:Boolean(flags[qid]),answer:qMap.get(qid).q.answer,seenBefore:extra.seen?Boolean(extra.seen[qid]):null})),...extra};delete report.seen;
- state.reports[id]=report;save();return report;
+ state.reports[id]=report;if(report.type!=='lesson')n97Report(report);save();return report;
 }
 function lessonReport(l){const ids=l.questions.slice(1).map((_,i)=>l.id+':'+(i+1));if(!ids.every(id=>validChoice(state.attempts[id])))return null;
  const id='lesson-'+l.id;return state.reports[id]||recordReport(id,l.title+' · Luyện chủ điểm',ids,state.attempts,state.lessonFlags,{type:'lesson'});}
@@ -599,7 +600,7 @@ function profilesScreen(mode='login'){
  const register=mode==='register',old=platform.legacyProfiles();
  main.innerHTML='<div class="account-layout"><section class="panel account-panel"><div class="account-intro"><img class="account-cat" src="./assets/nyan-study.svg" alt="" width="108" height="108"><div><div class="eyebrow">NYAN TOEIC · HỌC CÙNG NYAN</div><h1>'+(register?'Tạo tài khoản':'Chào mừng trở lại!')+'</h1><p>'+(register?'Tạo hồ sơ riêng ngay trên thiết bị này.':'Đăng nhập để tiếp tục hành trình học của bạn.')+'</p></div></div><nav class="tabs" aria-label="Tài khoản"><a class="tablink '+(!register?'selected':'')+'" href="#profiles/login">Đăng nhập</a><a class="tablink '+(register?'selected':'')+'" href="#profiles/register">Đăng ký</a></nav><form id="account-form" class="account-form"><label for="account-user">Tên đăng nhập</label><input id="account-user" autocomplete="username" maxlength="30" required placeholder="Ví dụ: nyan123" autocapitalize="none" spellcheck="false"><label for="account-pass">Mật khẩu</label><div class="password-wrap"><input id="account-pass" type="password" autocomplete="'+(register?'new-password':'current-password')+'" required maxlength="128" '+(register?'minlength="8"':'')+'><button type="button" id="password-toggle" class="outline" aria-pressed="false">Hiện</button></div>'+(register?'<p class="muted tiny">Tên 3–30 ký tự không dấu, không phân biệt chữ hoa/thường; không được trùng trên trình duyệt này. Mật khẩu ít nhất 8 ký tự.</p><label for="account-confirm">Nhập lại mật khẩu</label><input type="password" id="account-confirm" autocomplete="new-password" minlength="8" maxlength="128" required><label for="legacy-profile">Dữ liệu học hiện có (không bắt buộc)</label><select id="legacy-profile"><option value="">Bắt đầu hồ sơ mới</option><option value="default">Giữ bản sao tiến độ khách hiện tại</option>'+old.map(p=>'<option value="'+esc(p.id)+'">Dùng hồ sơ V4: '+esc(p.name)+'</option>').join('')+'</select><p class="muted tiny">Chỉ chọn hồ sơ cũ nếu đó là dữ liệu của bạn. Hồ sơ V4 chưa có mật khẩu.</p>':'')+'<button class="btn" type="submit">'+(register?'Tạo tài khoản':'Đăng nhập')+'</button><p id="account-error" class="account-error" role="alert"></p></form>'+(!register?'<a class="textlink" href="#profiles/recover">Quên mật khẩu?</a>':'')+'<a class="account-guest" href="#home">Tiếp tục với tư cách khách '+ic('right')+'</a><p class="muted tiny">Miễn phí · Không cần email · Không kết nối máy chủ tài khoản</p></section>'+accountWarnings()+'</div>';
  const pass=main.querySelector('#account-pass'),toggle=main.querySelector('#password-toggle');toggle.onclick=()=>{const show=pass.type==='password';pass.type=show?'text':'password';toggle.textContent=show?'Ẩn':'Hiện';toggle.setAttribute('aria-pressed',String(show));};
- if(!register){const note=document.createElement('p');note.className='muted tiny';note.textContent='V9.4.7 · Hồ sơ minh họa Nyantoeic và hồ sơ mở sẵn mèo xenxinhdep có thể đăng nhập trực tiếp, không cần đăng ký.';main.querySelector('#account-form').before(note);}
+ if(!register){const note=document.createElement('p');note.className='muted tiny';note.textContent='V9.7 · Hồ sơ minh họa Nyantoeic và hồ sơ mở sẵn mèo xenxinhdep có thể đăng nhập trực tiếp, không cần đăng ký.';main.querySelector('#account-form').before(note);}
  const form=main.querySelector('#account-form');form.onsubmit=async e=>{e.preventDefault();const submit=form.querySelector('[type=submit]'),err=form.querySelector('#account-error');err.textContent='';if(register&&pass.value!==form.querySelector('#account-confirm').value){err.textContent='Hai mật khẩu không khớp.';return;}submit.disabled=true;submit.textContent='Đang xử lý…';try{save();const name=form.querySelector('#account-user').value;if(register)await platform.register(name,pass.value,form.querySelector('#legacy-profile').value);else await platform.login(name,pass.value);location.hash=!register&&name.trim().toLowerCase()==='admin'?'admin':'home';location.reload();}catch(e){err.textContent=e.message||'Không thể xử lý tài khoản.';submit.disabled=false;submit.textContent=register?'Tạo tài khoản':'Đăng nhập';}};
 }
 
@@ -633,6 +634,10 @@ function renderRoute(){
     case 'vocabulary': v9Vocabulary(id); if(id==='saved') {const c=main.querySelector('#v9-word-saved'); if(c){c.checked=true;c.dispatchEvent(new Event('change'));}} break;
     case 'analyzer': v9Analyzer(); break;
     case 'strategy': nyanStrategyScreen(); break;
+    case 'personal': n97Personal(); break;
+    case 'contrast': n97Contrast(); break;
+    case 'reflex': n97Reflex(); break;
+    case 'storage': n97Storage(); break;
     case 'search': v9Search(); break;
     case 'catalog': textbookCatalog(); break;
     case 'textbook': if(id)textbookTopic(id,{reportId:tab==='report'?ruleId:null,returnNum:tab==='report'?reportId:null});else textbookCatalog(); break;
@@ -668,6 +673,7 @@ main.addEventListener('click', event => {
   if(!button) return;
   const action = button.dataset.act;
   queueMicrotask(v9TimingReset);
+  if(n97Action(button,action))return;
   if(vuAction(button,action))return;
   if(ui91Action(button,action))return;
   if(v9Action(button,action))return;
@@ -790,6 +796,7 @@ main.addEventListener('click', event => {
     state.retake.results[rtId] = correct;
     state.retake.results[rtId+'_choice'] = choice;
     state.reviewLatest[rtId]=choice;
+    n97Record(rtId,choice,!!state.saved[rtId]?.flag,Date.now(),0,'review');
     if(correct){
       // Đúng → xóa wrong (nếu có), giữ flag nguyên
       if(state.saved[rtId]?.wrong){
@@ -825,6 +832,7 @@ main.addEventListener('click', event => {
     const choice = Number(button.dataset.i);
     if(!Number.isInteger(choice) || choice < 0 || choice >= item.q.options.length) return;
     state.attempts[id] = choice;
+    n97Record(id,choice,!!state.saved[id]?.flag,Date.now(),0,'lesson');
     if(!validChoice(state.exposure[id]))state.exposure[id]=choice;
     state.reviewLatest[id]=choice;
     if(choice !== item.q.answer) updateSavedQuestion(id,{wrong:true});
@@ -856,4 +864,4 @@ window.addEventListener('hashchange', () => {
   main.focus({preventScroll:true});
   focusRoute();
 });
-save();renderRoute();focusRoute();v9InitPwa();v9InstallTiming();ui91Init();
+n97Init();save();renderRoute();focusRoute();v9InitPwa();v9InstallTiming();ui91Init();

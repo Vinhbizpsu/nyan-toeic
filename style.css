@@ -313,3 +313,6 @@ html,body,button,input,select,textarea{font-family:var(--font-body);font-variant
 .nyan-pet-layer.nyan-mobile-crowd .nyan-pet .pet-art{filter:none;transition:none}
 .nyan-pet-layer.nyan-mobile-crowd .nyan-pet .walk-leg,.nyan-pet-layer.nyan-mobile-crowd .nyan-pet .walk-tail,.nyan-pet-layer.nyan-mobile-crowd .nyan-pet .pet-body,.nyan-pet-layer.nyan-mobile-crowd .nyan-pet .groom-head,.nyan-pet-layer.nyan-mobile-crowd .nyan-pet .groom-paw,.nyan-pet-layer.nyan-mobile-crowd .nyan-pet .groom-tongue{animation:none!important}
 .nyan-pet-layer.nyan-mobile-crowd .nyan-pet.is-held{contain:layout style}
+
+/* V9.7 */
+.n97-task{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}.n97-task b{flex:1 1 180px}.n97-task span{flex:1 1 140px}.n97-trap{padding:12px;margin:8px 0;border:1px solid var(--line);border-radius:10px}.n97-trap summary{cursor:pointer;font-weight:700}.n97-trap p{margin:8px 0}#n97-storage-warning{border-color:#b45309}

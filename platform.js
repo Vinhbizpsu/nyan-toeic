@@ -81,7 +81,7 @@ window.NyanPlatform = (() => {
  return {isAdmin,listAccounts,resetPassword,active:()=>active,key:()=>keyFor(active.id),themeKey:()=>active.id==='default'?'nyan-toeic.theme.v1':'nyan-toeic.theme.v1.'+active.id,
   legacyProfiles(){try{return read().profiles.filter(p=>p.id!=='default'&&!p.auth).map(({id,name})=>({id,name}));}catch{return[];}},
   register,login,recoverPassword,logout(){sessionStorage.removeItem(SESSION);},
-  storage:{load(k){return JSON.parse(localStorage.getItem(k)||'{}');},save(k,v){localStorage.setItem(k,JSON.stringify(v));}},
+  storage:(()=>{const baseline=new Map(),bad=new Set();return {load(k){const raw=localStorage.getItem(k);baseline.set(k,raw);try{const v=JSON.parse(raw||'{}');if(!v||typeof v!=='object'||Array.isArray(v))throw Error('Dữ liệu hồ sơ không hợp lệ.');bad.delete(k);return v;}catch(e){bad.add(k);throw e;}},save(k,v){if(bad.has(k))throw Error('Dữ liệu cũ không đọc được; không ghi đè.');const raw=localStorage.getItem(k),next=JSON.stringify(v);if(baseline.has(k)&&raw!==baseline.get(k)&&raw!==next)throw Error('Hồ sơ đã thay đổi ở tab khác. Dừng ghi để bảo vệ dữ liệu.');if(raw!==next)localStorage.setItem(k,next);baseline.set(k,next);}};})(),
   capabilities(){return {auth:'local-account',sync:false,ai:false,billing:false,plan:'free',learningFeatures:'all'};}
  };
 })();

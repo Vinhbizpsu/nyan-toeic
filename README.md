@@ -41,3 +41,5 @@ Bỏ khóa chuyển câu Test: bỏ qua, nhảy, quay lại, sửa đáp án và
 
 ## V9.7 — Personalized Learning
 Hồ sơ ghi nhớ từng câu, lịch 1/3/7/14/30 ngày; di trú lịch sử cũ, thời điểm cũ không rõ được ước tính lúc di trú. Lộ trình 7/14/30 ngày, phản xạ 10/20/30/45 giây, lưu kết quả đoạn đọc, gợi ý dạng bẫy. Giữ key cũ; tránh ghi đè dữ liệu lỗi/xung đột tab, bỏ lần ghi không đổi, cảnh báo lỗi. Không đồng bộ hoặc xuất nhập dữ liệu. Thời gian học xấp xỉ. Chưa kiểm thử trình duyệt thật.
+
+Bổ sung 48 câu luyện theo 24 cặp đối lập, 30 câu Test 15, 48 mục từ không trùng tên mục cũ (từ mới chưa có IPA, dùng TTS tùy thiết bị). 15 đề, 450 câu Test, 780 mục từ. Không tuyên bố đạt mục tiêu 1.500 câu/từ hoặc 20 đề. Cần rà soát học thuật độc lập.

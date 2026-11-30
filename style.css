@@ -322,3 +322,16 @@ html,body,button,input,select,textarea{font-family:var(--font-body);font-variant
 .nyan-account-required .sidebar,.nyan-account-required #ui91-bottom,.nyan-account-required #menu-toggle,.nyan-account-required #ui91-search,.nyan-account-required #ui91-focus,.nyan-account-required #pet-toggle,.nyan-account-required #utility,.nyan-account-required #profile-name,.nyan-account-required .nyan-pet-layer,.nyan-account-required .nyan-cat-controls{display:none!important}
 .nyan-account-required .shell{margin-left:0!important;padding-bottom:0!important}
 .nyan-account-required .account-layout{margin:24px auto}
+
+/* Learning purpose notice: native modal, isolated from the learning routes. */
+#nyan-learning-notice{box-sizing:border-box;width:min(640px,calc(100% - 28px));max-width:none;max-height:calc(100vh - 28px);max-height:calc(100dvh - 28px);margin:auto;overflow:auto;overscroll-behavior:contain;border:1px solid var(--line);border-radius:18px;background:var(--white);color:var(--ink);padding:clamp(18px,4vw,30px);box-shadow:0 20px 64px #0005;font-family:Arial,sans-serif;font-size:.95rem;line-height:1.65}
+#nyan-learning-notice::backdrop{background:rgba(8,16,22,.66)}
+#nyan-learning-notice .nyan-learning-notice-head{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+#nyan-learning-notice .nyan-learning-notice-head img{flex-shrink:0;object-fit:contain;width:clamp(52px,12vw,76px);height:auto}
+#nyan-learning-notice h2{font-size:clamp(1.24rem,3vw,1.6rem);line-height:1.3;margin:4px 0;color:var(--ink)}
+#nyan-learning-notice p{margin:12px 0}
+#nyan-learning-notice .nyan-learning-notice-tagline{font-weight:700;color:var(--forest)}
+#nyan-learning-notice .nyan-learning-notice-limit{border-left:3px solid var(--warn-line);background:var(--warn-bg);color:var(--warn-ink);border-radius:8px;padding:12px 14px}
+#nyan-learning-notice .nyan-learning-notice-actions{display:flex;justify-content:flex-end;margin-top:20px}
+#nyan-learning-notice .btn{min-height:46px}
+@media(max-width:480px){#nyan-learning-notice .btn{width:100%}}

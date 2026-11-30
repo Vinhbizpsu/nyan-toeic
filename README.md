@@ -48,3 +48,6 @@ Thêm 12 câu kiểm tra độc lập, không đưa vào pool luyện thường;
 
 ## V9.7.1 — Account Required
 Bắt buộc đăng nhập hoặc đăng ký cục bộ trước khi sử dụng. Chỉ cho khách mở đăng nhập, đăng ký, khôi phục mật khẩu. Chặn các route học trực tiếp, ẩn menu học và mèo, không ghi dữ liệu khách. Dữ liệu khách cũ vẫn giữ và có thể sao chép khi đăng ký. Các tài khoản cũ, demo, key dữ liệu và tiến độ không thay đổi. Đây là giới hạn giao diện client-side trên GitHub Pages, không phải bảo mật máy chủ; mã nguồn và nội dung tĩnh vẫn công khai. Chưa kiểm thử trình duyệt thật.
+
+### V9.7.1 — Thông báo mục đích học tập
+Sau mỗi lần đăng nhập thành công hoặc đăng ký (tự đăng nhập), hiện thông báo mục đích học tập và giới hạn nội dung TOEIC. Có nút Đã hiểu – Bắt đầu học; không hiện lại khi chuyển trang hoặc tải lại trong cùng phiên. Dùng dấu tạm sessionStorage riêng; không đổi dữ liệu học, tài khoản hoặc ID câu hỏi. Giao diện sáng/tối và mobile dùng dialog gốc. Chưa kiểm thử trình duyệt thật.

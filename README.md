@@ -72,3 +72,6 @@ Rà soát cấu trúc 1.032 mục từ. 40 mục có các nghĩa phân theo từ
 
 ## V10.6 — Common Vocabulary Audit (batch 3)
 Bổ sung 103 mục đã rà soát (431 nhóm nghĩa/cách dùng, ví dụ Anh–Việt tự biên soạn). 18 mục có tham khảo kết quả tra từ điển Cambridge, 85 mục rà soát nội bộ; không tuyên bố đã kiểm tra từng nghĩa độc lập. Tổng 169/1.032 mục có nghĩa mở rộng. Giữ nguyên ID, nghĩa gốc theo chủ đề và cấu trúc tiến độ. Không tăng số lượng mục từ hoặc sửa IPA chưa xác minh. Nhãn nguồn nêu rõ giới hạn đối chiếu.
+
+## V10.7 — Common Vocabulary Audit (batch 4)
+Rà soát nội bộ 93 mục từ phổ biến, 343 nhóm nghĩa/cách dùng và ví dụ Anh–Việt tự biên soạn; 17 mục có tham khảo trích đoạn kết quả tìm kiếm Cambridge, không truy cập được toàn văn nên tất cả vẫn ghi trạng thái editorial. Tổng 262/1.032 mục có nghĩa mở rộng. Giữ nguyên ID, nghĩa gốc, tiến độ, không bổ sung từ mới hoặc sửa IPA chưa xác minh. Chưa kiểm thử trình duyệt.

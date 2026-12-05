@@ -51,3 +51,6 @@ Bắt buộc đăng nhập hoặc đăng ký cục bộ trước khi sử dụng
 
 ### V9.7.1 — Thông báo mục đích học tập
 Sau mỗi lần đăng nhập thành công hoặc đăng ký (tự đăng nhập), hiện thông báo mục đích học tập và giới hạn nội dung TOEIC. Có nút Đã hiểu – Bắt đầu học; không hiện lại khi chuyển trang hoặc tải lại trong cùng phiên. Dùng dấu tạm sessionStorage riêng; không đổi dữ liệu học, tài khoản hoặc ID câu hỏi. Giao diện sáng/tối và mobile dùng dialog gốc. Chưa kiểm thử trình duyệt thật.
+
+## V10.0 — Cozy Academic Experience
+Trang chủ ưu tiên ngày học, bài học tiếp theo, thống kê thực tế và lối vào luyện tập. Bảng màu pastel bổ trợ cho từng nhóm; giữ giao diện tối, route, câu hỏi và dữ liệu. Mèo đi dạo chỉ xuất hiện khi gọi thủ công; không tự gọi khi tải lại, không có chu kỳ đi chơi tự động. Vào màn hình tập trung, Test, hộp thoại hoặc tab nền sẽ thu mèo; gọi lại thủ công. Giữ bộ sưu tập, nút gọi và cho ngủ, giới hạn 50. Thêm 132 mục từ tự biên soạn, tổng 912, không đổi ID cũ; có từ loại, nghĩa, hai cụm, câu ví dụ và dịch, độ khó NYAN; TTS tùy thiết bị, chưa có IPA cho từ mới hoặc thẩm định độc lập. Chưa kiểm thử thiết bị thật.

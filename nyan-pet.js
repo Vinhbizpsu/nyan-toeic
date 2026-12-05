@@ -2,13 +2,13 @@
 (() => {
   'use strict';
   if(typeof document==='undefined'||typeof matchMedia!=='function'||window.NyanPlatform.active().id==='default')return;
-  const VISIT_EVERY=360000,VISIT_LENGTH=300000,EXIT_MS=2400,ROLL_MS=380,MAX_CATS=50;
+  const EXIT_MS=2400,ROLL_MS=380,MAX_CATS=50;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
-  let elapsed=0,last=performance.now(),blockedBefore=true,round=-1,groupSize=1,visiting=false,serial=0;
+  let elapsed=0,last=performance.now(),blockedBefore=true,groupSize=0,visiting=false,serial=0;
   const cats=new Set();
   const controlsKey=window.NyanPlatform.themeKey().replace('theme','pets.controls');
-  let prefs={size:'auto',eco:false,count:1};try{const p=JSON.parse(localStorage.getItem(controlsKey)||'{}');if(['auto','small','medium','large'].includes(p.size))prefs.size=p.size;prefs.eco=p.eco===true;if(Number.isInteger(p.count))prefs.count=clamp(p.count,0,MAX_CATS);}catch{}groupSize=prefs.count;
+  let prefs={size:'auto',eco:false,count:1};try{const p=JSON.parse(localStorage.getItem(controlsKey)||'{}');if(['auto','small','medium','large'].includes(p.size))prefs.size=p.size;prefs.eco=p.eco===true;if(Number.isInteger(p.count))prefs.count=clamp(p.count,0,MAX_CATS);}catch{}groupSize=0;
   function persist(){prefs.count=groupSize;try{localStorage.setItem(controlsKey,JSON.stringify(prefs));}catch{}}
   const touchDevice=matchMedia('(pointer: coarse)').matches||navigator.maxTouchPoints>0;
   function ecoMode(){return prefs.eco||groupSize>=25;}
@@ -24,9 +24,9 @@
   let filling=false;
   function fillGroup(){filling=true;if(!visiting||blockedBefore||blocked()||spawnTimer)return;let count=0;const batch=touchDevice?4:MAX_CATS;while(cats.size<groupSize&&count<batch){createCat(cats.size);count++;}if(cats.size<groupSize)spawnTimer=setTimeout(()=>{spawnTimer=0;fillGroup();},60);else {filling=false;flushSeen();}}
   const sleepKey=window.NyanPlatform.themeKey().replace("theme","pets.sleep");
-  let sleeping=false;try{sleeping=localStorage.getItem(sleepKey)==='1';}catch{}
+  let sleeping=true;
   const toggle=document.querySelector("#pet-toggle");
-  const control=document.createElement('section');control.className='nyan-cat-controls';control.setAttribute('aria-label','Điều khiển mèo');control.innerHTML='<button type="button" class="outline nyan-cat-launch" aria-expanded="false" aria-controls="nyan-cat-panel">🐾 Mèo <span data-cat-count></span></button><div id="nyan-cat-panel" class="nyan-cat-panel" hidden><div class="nyan-cat-heading"><b>Điều khiển mèo</b><button type="button" class="outline" data-cat-act="close" aria-label="Đóng điều khiển mèo">×</button></div><label for="nyan-cat-range">Số mèo gọi <output data-cat-preview></output> / 50</label><input type="range" id="nyan-cat-range" min="0" max="50" step="1" value="1"><div class="nyan-cat-buttons"><button type="button" class="outline" data-cat-delta="-1">−1</button><button type="button" class="outline" data-cat-delta="1">+1</button><button type="button" class="outline" data-cat-delta="5">+5</button><button type="button" class="outline" data-cat-delta="10">+10</button></div><div class="nyan-cat-buttons two"><button type="button" class="btn" data-cat-act="all">Gọi đủ 50</button><button type="button" class="outline" data-cat-act="sleep">Cho mèo ngủ</button><button type="button" class="outline" data-cat-act="zero">Thu hết mèo</button></div><label>Kích thước <select data-cat-size><option value="auto">Tự động</option><option value="small">Nhỏ</option><option value="medium">Vừa</option><option value="large">Lớn</option></select></label><label class="nyan-cat-eco"><input type="checkbox" data-cat-eco> Tiết kiệm hiệu năng</label><small data-cat-status></small><small>Chạm để xem lời động viên; giữ để vuốt ve, kéo để nhấc, nút × để mèo nghỉ. 5 phút đi chơi · 1 phút nghỉ.</small></div>';document.body.append(control);
+  const control=document.createElement('section');control.className='nyan-cat-controls';control.setAttribute('aria-label','Điều khiển mèo');control.innerHTML='<button type="button" class="outline nyan-cat-launch" aria-expanded="false" aria-controls="nyan-cat-panel">🐾 Gọi mèo <span data-cat-count></span></button><div id="nyan-cat-panel" class="nyan-cat-panel" hidden><div class="nyan-cat-heading"><b>Điều khiển mèo</b><button type="button" class="outline" data-cat-act="close" aria-label="Đóng điều khiển mèo">×</button></div><label for="nyan-cat-range">Số mèo gọi <output data-cat-preview></output> / 50</label><input type="range" id="nyan-cat-range" min="0" max="50" step="1" value="0"><div class="nyan-cat-buttons"><button type="button" class="outline" data-cat-delta="-1">−1</button><button type="button" class="outline" data-cat-delta="1">+1</button><button type="button" class="outline" data-cat-delta="5">+5</button><button type="button" class="outline" data-cat-delta="10">+10</button></div><div class="nyan-cat-buttons two"><button type="button" class="btn" data-cat-act="all">Gọi đủ 50</button><button type="button" class="outline" data-cat-act="sleep">Cho mèo ngủ</button><button type="button" class="outline" data-cat-act="zero">Thu hết mèo</button></div><label>Kích thước <select data-cat-size><option value="auto">Tự động</option><option value="small">Nhỏ</option><option value="medium">Vừa</option><option value="large">Lớn</option></select></label><label class="nyan-cat-eco"><input type="checkbox" data-cat-eco> Tiết kiệm hiệu năng</label><small data-cat-status></small><small>Chạm để xem lời động viên; giữ để vuốt ve, kéo để nhấc, nút × để mèo nghỉ. Chỉ xuất hiện khi bạn chủ động gọi.</small></div>';document.body.append(control);
   const launch=control.querySelector('.nyan-cat-launch'),panel=control.querySelector('.nyan-cat-panel'),range=control.querySelector('input[type=range]');
   let sliding=false;
   const setText=(el,s)=>{if(el.textContent!==s)el.textContent=s;};
@@ -69,7 +69,7 @@
   function controlBlocked(){return document.documentElement.classList.contains('ui91-focus')||document.documentElement.classList.contains('ui91-quiet')||document.hidden||!!document.querySelector('.exam-grid,[data-v9-blind],dialog[open]')||/^#(?:profiles|admin)(?:\/|$)/.test(location.hash)||!!document.querySelector('#sidebar')?.classList.contains('open');}
   function blocked(){return sleeping||controlBlocked();}
   function openControl(open){panel.hidden=!open;launch.setAttribute('aria-expanded',String(open));if(!open)sliding=false;}
-  function updateControl(){const hide=controlBlocked();if(control.hidden!==hide)control.hidden=hide;if(hide&&!panel.hidden)openControl(false);if(!sliding){range.value=String(groupSize);setText(panel.querySelector('[data-cat-preview]'),String(groupSize));}setText(control.querySelector('[data-cat-count]'),String(groupSize));setText(control.querySelector('[data-cat-act=sleep]'),sleeping?'Đánh thức':'Cho mèo ngủ');control.querySelector('[data-cat-size]').value=prefs.size;control.querySelector('[data-cat-eco]').checked=prefs.eco;setText(control.querySelector('[data-cat-status]'),sleeping?'Mèo đang ngủ':visiting?'Đang đi chơi · '+cats.size+' mèo':'Đang nghỉ · số đã chọn áp dụng lượt sau');}
+  function updateControl(){const hide=controlBlocked();if(control.hidden!==hide)control.hidden=hide;if(hide&&!panel.hidden)openControl(false);if(!sliding){range.value=String(groupSize);setText(panel.querySelector('[data-cat-preview]'),String(groupSize));}setText(control.querySelector('[data-cat-count]'),String(groupSize));setText(control.querySelector('[data-cat-act=sleep]'),'Cho mèo ngủ');control.querySelector('[data-cat-size]').value=prefs.size;control.querySelector('[data-cat-eco]').checked=prefs.eco;setText(control.querySelector('[data-cat-status]'),sleeping?'Mèo đang ngủ · nhấn +1 hoặc chọn số mèo để gọi':'Đang đi chơi · '+cats.size+' mèo');}
   function createCat(slot){
     const host=document.createElement('div');++serial;const coat=pickCoat();if(typeof v9CatSeen==='function'&&v9CatSeen(coat.id,true))seenDirty=true;
     host.className='nyan-pet';host.hidden=true;host.dataset.pose='walk';host.dataset.slot=String(slot);host.dataset.coat=coat.id;
@@ -157,15 +157,15 @@
     const api={update,finish,leave,resize,near:(tx,ty)=>phase==='visit'&&!host.hidden&&Math.hypot(tx-x,ty-y)<size().w*.85};
     cats.add(api);show(true);return api;
   }
-  let lastProfile=activeProfile.id;
-  function tick(){if(lastProfile!==activeProfile.id){lastProfile=activeProfile.id;for(const cat of cats)cat.finish();usedCoats.clear();groupSize=1;round=-1;elapsed=0;blockedBefore=true;last=performance.now();}const now=performance.now(),paused=blocked();if(!paused&&!blockedBefore)elapsed+=Math.max(0,now-last);last=now;blockedBefore=paused;
-    if(paused){cancelSpawn();for(const cat of cats)cat.update(true);updateControl();return;}
-    const current=Math.floor(elapsed/VISIT_EVERY),inVisit=elapsed%VISIT_EVERY<VISIT_LENGTH;
-    if(current!==round){cancelSpawn();filling=false;for(const cat of cats)cat.finish();round=current;usedCoats.clear();visiting=inVisit;if(inVisit)fillGroup();}
-    else if(visiting&&!inVisit){cancelSpawn();filling=false;visiting=false;for(const cat of cats)cat.leave();}
-    for(const cat of cats)cat.update(false);if(filling&&visiting&&!spawnTimer)fillGroup();updateControl();
+  // Clear roaming cats when entering a protected screen or leaving the tab.
+  // No scheduled return or restoration from the previous session.
+  function stopCats(){sleeping=true;visiting=false;filling=false;groupSize=0;cancelSpawn();for(const cat of cats)cat.finish();usedCoats.clear();elapsed=0;last=performance.now();blockedBefore=true;renderToggle();updateControl();}
+  function tick(){const now=performance.now();if(controlBlocked()){if(groupSize||cats.size||!sleeping)stopCats();last=now;blockedBefore=true;updateControl();return;}
+    const paused=sleeping;if(!paused&&!blockedBefore)elapsed+=Math.max(0,now-last);last=now;blockedBefore=paused;
+    if(!paused){for(const cat of cats)cat.update(false);if(filling&&visiting&&!spawnTimer)fillGroup();if(!filling&&!cats.size){sleeping=true;visiting=false;groupSize=0;renderToggle();}}
+    updateControl();
   }
-  function setGroup(n,announce=false){tick();if(controlBlocked())return false;const next=clamp(Math.round(Number(n)||0),0,MAX_CATS);if(sleeping&&next>0&&next>=groupSize)toggle.click();groupSize=next;persist();applyPetPrefs();cancelSpawn();filling=false;if(visiting&&!blocked()){while(cats.size>next)[...cats].at(-1).finish();fillGroup();}else if(next===0){for(const cat of cats)cat.finish();}for(const cat of cats)cat.resize();updateControl();if(announce)say('Đã chọn '+next+' mèo.'+(visiting?'':' Áp dụng lượt đi chơi tiếp theo.'));return true;}
+  function setGroup(n,announce=false){if(controlBlocked())return false;const next=clamp(Math.round(Number(n)||0),0,MAX_CATS);if(!next){stopCats();if(announce)say('Đã cho tất cả mèo nghỉ.');return true;}cancelSpawn();filling=false;groupSize=next;sleeping=false;visiting=true;blockedBefore=false;last=performance.now();persist();applyPetPrefs();renderToggle();while(cats.size>next)[...cats].at(-1).finish();fillGroup();for(const cat of cats)cat.resize();updateControl();if(announce)say('Đã gọi '+next+' mèo.');return true;}
   window.nyanSummonCat=(announce=false)=>{if(groupSize>=MAX_CATS){if(announce)say('Đã đủ 50 mèo.');return false;}return setGroup(groupSize+1,announce);};
   window.nyanSummonAllCats=()=>setGroup(MAX_CATS,true);
   launch.addEventListener('click',()=>openControl(panel.hidden));
@@ -186,8 +186,8 @@
   let resizeTimer=0;window.addEventListener('resize',()=>{invalidateGeometry();clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{for(const cat of cats)cat.resize();},100);});window.addEventListener('scroll',invalidateGeometry,{passive:true});window.addEventListener('pagehide',flushSeen);
   window.addEventListener('hashchange',tick);document.addEventListener('visibilitychange',tick);
   const main=document.querySelector('main');new MutationObserver(tick).observe(main,{childList:true});
-  function renderToggle(){toggle.textContent=sleeping?'Mèo dậy đi chơi':'Mèo đi ngủ';toggle.setAttribute('aria-pressed',String(sleeping));toggle.title=sleeping?'Hiện mèo đi dạo':'Ẩn mèo đi dạo';document.documentElement.classList.toggle('pets-asleep',sleeping);}
-  toggle.addEventListener('click',()=>{cancelSpawn();filling=false;sleeping=!sleeping;try{localStorage.setItem(sleepKey,sleeping?'1':'0');}catch{}for(const cat of cats)cat.finish();elapsed=0;round=-1;visiting=false;last=performance.now();blockedBefore=true;renderToggle();tick();});
+  function renderToggle(){toggle.textContent='Mèo đi ngủ';toggle.setAttribute('aria-pressed',String(sleeping));toggle.title='Cho tất cả mèo đi ngủ';document.documentElement.classList.toggle('pets-asleep',sleeping);}
+  toggle.addEventListener('click',()=>{stopCats();say('Mèo đã đi ngủ. Bạn có thể gọi lại bất cứ lúc nào.');});
   applyPetPrefs();renderToggle();setInterval(tick,100);tick();
   // Hero: crossfade to a hand-drawn happy expression, hearts, gentle squash.
   let heroTimer=0;

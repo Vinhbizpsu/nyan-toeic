@@ -60,3 +60,6 @@ Chuyển mục trực tiếp, hiệu ứng vào trang 210 ms, thay nội dung 14
 
 ## V10.2 — Stability & Performance
 Sửa Collocations cho cụm nhiều từ, dấu nối và số nhiều; 1008/1008 mục từ tạo được câu hỏi. Nút mèo nằm trong luồng bố cục, ẩn ở Test, lịch sử và kết quả. Tạo mã khôi phục ngẫu nhiên 128 bit sau khi xác minh mật khẩu, lưu hash, dùng một lần; giữ nguyên ID và dữ liệu. Người dùng cũ cần tạo mã trước khi quên mật khẩu. Tách tải khách (3 script ban đầu + motion) khỏi 33 script học; chưa chia theo từng tính năng sau đăng nhập. Xóa bản sao V9.4 khỏi cây phát hành, bản gốc còn trong nhánh backup/v10.1-before-stability. Kiểm tra cú pháp và dữ liệu; kiểm thử trình duyệt và PWA cần thực hiện trên gói triển khai.
+
+## V10.3 — Vocabulary Focus
+Thêm 24 mục từ tự biên soạn, tổng 1032; nghĩa, 2 cụm, ví dụ Anh–Việt, độ khó NYAN. Giữ nguyên ID cũ. Chọn lĩnh vực, độ khó và 5/10/20 câu; Word Family/Ngữ cảnh dùng bộ riêng, số câu tùy kho. Xem kết quả, câu sai, luyện lại câu sai. Sửa thoát regex Collocations. Từ mới chưa thẩm định độc lập hoặc bổ sung IPA; TTS tùy thiết bị.

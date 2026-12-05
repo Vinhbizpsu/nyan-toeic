@@ -1,7 +1,7 @@
 /* V10.2: authenticated lazy boot, classic scripts loaded in original order. */
 (() => {
  'use strict';
- const learning=["course.js","data/foundation.js","data/verbs.js","data/clauses.js","data/lexicon.js","data/ets.js","data/mixed.js","data/extra-practice.js","data/insight-map.js","data/exam-v6.js","data/contrast-v6.js","data/textbook-v7.js","textbook.js","data/practice-v8.js","data/exam-v8.js","data/exam-v94.js","adaptive.js","data/practice-v9.js","data/vocab-v9.js","data/vocab-v93.js","data/vocab-v94.js","data/analyzer-v9.js","data/mastery-v97.js","data/vocab-v10.js","data/vocab-v101.js","ultimate.js","experience.js","cat-rewards.js","vocabulary-universe.js","showcase.js","mastery.js","app.js","nyan-pet.js"];
+ const learning=["course.js","data/foundation.js","data/verbs.js","data/clauses.js","data/lexicon.js","data/ets.js","data/mixed.js","data/extra-practice.js","data/insight-map.js","data/exam-v6.js","data/contrast-v6.js","data/textbook-v7.js","textbook.js","data/practice-v8.js","data/exam-v8.js","data/exam-v94.js","adaptive.js","data/practice-v9.js","data/vocab-v9.js","data/vocab-v93.js","data/vocab-v94.js","data/analyzer-v9.js","data/mastery-v97.js","data/vocab-v10.js","data/vocab-v101.js","data/vocab-v103.js","ultimate.js","experience.js","cat-rewards.js","vocabulary-universe.js","showcase.js","mastery.js","app.js","nyan-pet.js"];
  const platformRef=window.NyanPlatform,root=document.documentElement,content=document.querySelector('main');
  if(!platformRef){content.textContent='Không thể tải tài khoản. Vui lòng tải lại trang.';return;}
  const profile=platformRef.active(),guest=profile.id==='default';

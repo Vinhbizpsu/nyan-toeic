@@ -206,7 +206,7 @@ html,body,button,input,select,textarea{font-family:var(--font-body);font-variant
 
 /* V7.3: a single theme control, smooth colors, accessible reduced motion. */
 @media(prefers-reduced-motion:no-preference){
- :root.theme-ready, .theme-ready body, .theme-ready .shell, .theme-ready .sidebar, .theme-ready .topbar, .theme-ready main, .theme-ready footer, .theme-ready main *, .theme-ready .topbar *, .theme-ready .sidebar * {transition:background-color .35s ease,color .35s ease,border-color .35s ease,box-shadow .35s ease}
+ :root.theme-ready, .theme-ready body, .theme-ready .shell, .theme-ready .sidebar, .theme-ready .topbar, .theme-ready main, .theme-ready footer, .theme-ready .panel, .theme-ready .question, .theme-ready .navitem {transition:background-color .35s ease,color .35s ease,border-color .35s ease,box-shadow .35s ease}
  .theme-ready .sidebar{transition:background-color .35s ease,color .35s ease,border-color .35s ease,transform .16s ease,visibility .16s}
  .theme-ready .theme-quick .icon{animation:theme-turn .35s ease-out}
  @keyframes theme-turn{from{transform:rotate(-35deg) scale(.75);opacity:.45}to{transform:rotate(0) scale(1);opacity:1}}
@@ -352,3 +352,18 @@ html,body,button,input,select,textarea{font-family:var(--font-body);font-variant
 .cozy-dashboard{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(230px,1fr);gap:18px;align-items:start;margin-bottom:22px}.cozy-dashboard h2{font-size:1.12rem;margin:0 0 12px}.cozy-dashboard .ui91-tiles{margin:0;gap:12px}.cozy-dashboard .ui91-tile{padding:16px;border-radius:14px;box-shadow:none}.cozy-dashboard .ui91-tile>.icon{box-sizing:content-box;padding:8px;border-radius:10px;background:var(--cozy-mint);color:var(--forest);width:20px;height:20px;margin:0;flex-shrink:0}.cozy-dashboard .ui91-tile:nth-child(3n+2)>.icon{background:var(--accent3-bg);color:var(--accent3)}.cozy-dashboard .ui91-tile:nth-child(3n+3)>.icon{background:var(--accent4-bg);color:var(--accent4)}.cozy-today{border-radius:16px;box-shadow:none}.cozy-today>p{margin:0 0 10px}.cozy-today>a:not(.outline):not(.btn){display:flex;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}.cozy-today>a>span{flex:1;font-size:.89rem;font-weight:600}.cozy-today>a>span small{display:block;font-size:.76rem;font-weight:400;color:var(--muted);margin-top:3px}.cozy-today>a>.icon{flex-shrink:0;color:var(--forest)}.cozy-today>.outline,.cozy-today>.btn{margin-top:12px;width:100%}
 @media(max-width:1000px){.cozy-dashboard{grid-template-columns:1fr}.cozy-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cozy-welcome{grid-template-columns:1fr}.cozy-landscape{display:none}.cozy-week{gap:4px}.cozy-day{min-width:30px;padding:5px}.cozy-metrics{gap:8px}.cozy-metric{padding:12px}.cozy-dashboard .ui91-tiles{grid-template-columns:1fr}.cozy-resume{padding:12px}.cozy-welcome-copy{padding:18px}.cozy-welcome .actions .btn,.cozy-welcome .actions .outline{min-height:44px}}
+
+/* V10.1 — smooth micro-interactions, no delayed navigation or animated layout. */
+@media(prefers-reduced-motion:no-preference){
+ :root:not(.ui91-quiet) :is(.btn,.outline,.soft,.navitem,.tablink,.option,.ui91-tile,.cozy-resume,.pet-toggle,.theme-quick,.icon-btn,.jump button,.nyan-cat-launch,.profile-chip,#ui91-bottom a){transition:background-color .15s ease,color .15s ease,border-color .15s ease,transform .12s cubic-bezier(.2,.75,.25,1),opacity .15s ease}
+ :root:not(.ui91-quiet) :is(.btn,.outline,.soft,.navitem,.tablink,.option,.pet-toggle,.theme-quick,.icon-btn,.jump button,.nyan-cat-launch,.profile-chip,#ui91-bottom a):active:not(:disabled){transform:scale(.985)}
+ :root:not(.ui91-quiet) .bar i{transition:width .22s cubic-bezier(.2,.75,.25,1)}
+ :root:not(.ui91-quiet) details[open]>:not(summary){animation:nyan-local-in .18s ease-out}
+ :root:not(.ui91-quiet) .nyan-cat-panel:not([hidden]){animation:nyan-local-in .18s ease-out}
+ :root:not(.ui91-quiet) dialog[open]::backdrop{animation:nyan-backdrop-in .18s ease-out}
+ @media(hover:hover){:root:not(.ui91-quiet) :is(.ui91-tile,.cozy-resume):hover{transform:translateY(-2px)}}
+}
+@keyframes nyan-local-in{from{opacity:.88;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+@keyframes nyan-backdrop-in{from{opacity:.3}to{opacity:1}}
+:root.ui91-quiet :is(main,main *,aside,aside *,button,a,dialog,dialog::backdrop){animation:none!important;transition:none!important;scroll-behavior:auto!important}
+@media(prefers-reduced-motion:reduce){:root :is(main,main *,aside,aside *,button,a,dialog,dialog::backdrop){animation:none!important;transition:none!important;scroll-behavior:auto!important}}

@@ -54,3 +54,6 @@ Sau mỗi lần đăng nhập thành công hoặc đăng ký (tự đăng nhập
 
 ## V10.0 — Cozy Academic Experience
 Trang chủ ưu tiên ngày học, bài học tiếp theo, thống kê thực tế và lối vào luyện tập. Bảng màu pastel bổ trợ cho từng nhóm; giữ giao diện tối, route, câu hỏi và dữ liệu. Mèo đi dạo chỉ xuất hiện khi gọi thủ công; không tự gọi khi tải lại, không có chu kỳ đi chơi tự động. Vào màn hình tập trung, Test, hộp thoại hoặc tab nền sẽ thu mèo; gọi lại thủ công. Giữ bộ sưu tập, nút gọi và cho ngủ, giới hạn 50. Thêm 132 mục từ tự biên soạn, tổng 912, không đổi ID cũ; có từ loại, nghĩa, hai cụm, câu ví dụ và dịch, độ khó NYAN; TTS tùy thiết bị, chưa có IPA cho từ mới hoặc thẩm định độc lập. Chưa kiểm thử thiết bị thật.
+
+## V10.1 — Fluid Learning
+Chuyển mục trực tiếp, hiệu ứng vào trang 210 ms, thay nội dung 140 ms, tải lần đầu 240 ms; hủy hiệu ứng cũ khi chuyển nhanh, không trì hoãn render. Hỗ trợ giảm chuyển động hệ điều hành và cài đặt NYAN. Hiệu ứng nút, tab, mở nhóm, hộp thoại; không làm mới bộ đếm đề thi bằng animation. Tra từ bằng chỉ mục, cache chuỗi tìm kiếm, gộp nhập tìm kiếm và tăng cường bài học theo khung hình, giảm polling mèo khi ngủ. Thêm 96 mục từ thuộc 24 lĩnh vực, tổng 1008; bảo toàn ID cũ. Chưa đo tốc độ tải, FPS hoặc kiểm thử thiết bị thật; nội dung mới tự biên soạn, chưa thẩm định độc lập và chưa bổ sung IPA.

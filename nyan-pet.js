@@ -188,7 +188,10 @@
   const main=document.querySelector('main');new MutationObserver(tick).observe(main,{childList:true});
   function renderToggle(){toggle.textContent='Mèo đi ngủ';toggle.setAttribute('aria-pressed',String(sleeping));toggle.title='Cho tất cả mèo đi ngủ';document.documentElement.classList.toggle('pets-asleep',sleeping);}
   toggle.addEventListener('click',()=>{stopCats();say('Mèo đã đi ngủ. Bạn có thể gọi lại bất cứ lúc nào.');});
-  applyPetPrefs();renderToggle();setInterval(tick,100);tick();
+  let pollTimer=0;
+  function poll(){tick();pollTimer=setTimeout(poll,sleeping?750:100);}
+  const petVisibilityObserver=new MutationObserver(tick);petVisibilityObserver.observe(document.documentElement,{attributes:true,attributeFilter:['class']});document.querySelectorAll('dialog').forEach(d=>petVisibilityObserver.observe(d,{attributes:true,attributeFilter:['open']}));
+  applyPetPrefs();renderToggle();poll();
   // Hero: crossfade to a hand-drawn happy expression, hearts, gentle squash.
   let heroTimer=0;
   function react(btn,ms=650){clearTimeout(heroTimer);btn.classList.add('is-petted');heroTimer=setTimeout(()=>btn.classList.remove('is-petted'),ms);}

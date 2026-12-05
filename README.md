@@ -63,3 +63,6 @@ Sửa Collocations cho cụm nhiều từ, dấu nối và số nhiều; 1008/10
 
 ## V10.3 — Vocabulary Focus
 Thêm 24 mục từ tự biên soạn, tổng 1032; nghĩa, 2 cụm, ví dụ Anh–Việt, độ khó NYAN. Giữ nguyên ID cũ. Chọn lĩnh vực, độ khó và 5/10/20 câu; Word Family/Ngữ cảnh dùng bộ riêng, số câu tùy kho. Xem kết quả, câu sai, luyện lại câu sai. Sửa thoát regex Collocations. Từ mới chưa thẩm định độc lập hoặc bổ sung IPA; TTS tùy thiết bị.
+
+## V10.4 — Vocabulary Sense Audit (batch 1)
+Rà soát cấu trúc 1.032 mục từ. 40 mục có các nghĩa phân theo từ loại, cụm, ví dụ và dịch riêng (96 nhóm nghĩa/giải thích); 18 mục đối chiếu tham khảo Cambridge, 22 mục rà soát nội bộ. Đủ 24 mục mới V10.3 trong batch này. Các mục chưa rà soát có nhãn trạng thái và liên kết tra cứu; không tuyên bố toàn bộ kho được kiểm định học thuật. Giữ nguyên ID, nghĩa trọng tâm và dữ liệu quiz cũ; tìm kiếm hỗ trợ nghĩa mở rộng. Không sao chép ví dụ của từ điển. Không thêm IPA chưa xác minh. Nguồn tham khảo theo mục từ trong data/vocab-senses-v104.js.

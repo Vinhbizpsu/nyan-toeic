@@ -33,6 +33,7 @@
    else animate(main,'local');
    return;
   }
+  for(const [el,a] of running){if(!el.isConnected){a.cancel();running.delete(el);}}
   const panels=new Set();
   for(const r of records){if(!r.addedNodes.length||!r.removedNodes.length)continue;const el=r.target.nodeType===1?r.target:null;if(el?.matches('#v9-words,#v9-search-results,#results,#vu-notes-list,[data-motion-region]'))panels.add(el);}
   for(const el of panels)animate(el);

@@ -6,7 +6,7 @@
 
 Website tĩnh tiếng Việt học TOEIC Part 5, độc lập, không liên kết ETS. Đưa toàn bộ nội dung ZIP này (index.html ở gốc) lên repository riêng, Settings → Pages → Deploy from a branch → main / (root). Chưa triển khai.
 
-Tài khoản chỉ là hồ sơ cục bộ, không đồng bộ và không bảo đảm duy nhất toàn Internet. Người dùng chung trình duyệt biết tên có thể đặt lại mật khẩu. Không sử dụng mật khẩu quan trọng. Không có Admin mặc định, thu phí, AI hoặc thu thập phản hồi từ xa. Mã và đáp án có thể xem công khai. Góp ý tạo nội dung sao chép thủ công. TTS tùy thiết bị.
+Tài khoản chỉ là hồ sơ cục bộ, không đồng bộ và không bảo đảm duy nhất toàn Internet. Từ V10.2, cần mã khôi phục một lần đã tạo khi đăng nhập; không thể đặt lại chỉ bằng tên. Không sử dụng mật khẩu quan trọng. Không có Admin mặc định, thu phí, AI hoặc thu thập phản hồi từ xa. Mã và đáp án có thể xem công khai. Góp ý tạo nội dung sao chép thủ công. TTS tùy thiết bị.
 
 PWA: dùng HTTPS, chờ bộ nhớ đệm sẵn sàng, kiểm tra khi mất mạng; đóng toàn bộ tab trước khi dùng bản cập nhật. Xóa dữ liệu trình duyệt có thể mất tiến độ. Chưa xác nhận cài đặt và ngoại tuyến thực tế trong môi trường kiểm thử.
 
@@ -57,3 +57,6 @@ Trang chủ ưu tiên ngày học, bài học tiếp theo, thống kê thực t�
 
 ## V10.1 — Fluid Learning
 Chuyển mục trực tiếp, hiệu ứng vào trang 210 ms, thay nội dung 140 ms, tải lần đầu 240 ms; hủy hiệu ứng cũ khi chuyển nhanh, không trì hoãn render. Hỗ trợ giảm chuyển động hệ điều hành và cài đặt NYAN. Hiệu ứng nút, tab, mở nhóm, hộp thoại; không làm mới bộ đếm đề thi bằng animation. Tra từ bằng chỉ mục, cache chuỗi tìm kiếm, gộp nhập tìm kiếm và tăng cường bài học theo khung hình, giảm polling mèo khi ngủ. Thêm 96 mục từ thuộc 24 lĩnh vực, tổng 1008; bảo toàn ID cũ. Chưa đo tốc độ tải, FPS hoặc kiểm thử thiết bị thật; nội dung mới tự biên soạn, chưa thẩm định độc lập và chưa bổ sung IPA.
+
+## V10.2 — Stability & Performance
+Sửa Collocations cho cụm nhiều từ, dấu nối và số nhiều; 1008/1008 mục từ tạo được câu hỏi. Nút mèo nằm trong luồng bố cục, ẩn ở Test, lịch sử và kết quả. Tạo mã khôi phục ngẫu nhiên 128 bit sau khi xác minh mật khẩu, lưu hash, dùng một lần; giữ nguyên ID và dữ liệu. Người dùng cũ cần tạo mã trước khi quên mật khẩu. Tách tải khách (3 script ban đầu + motion) khỏi 33 script học; chưa chia theo từng tính năng sau đăng nhập. Xóa bản sao V9.4 khỏi cây phát hành, bản gốc còn trong nhánh backup/v10.1-before-stability. Kiểm tra cú pháp và dữ liệu; kiểm thử trình duyệt và PWA cần thực hiện trên gói triển khai.

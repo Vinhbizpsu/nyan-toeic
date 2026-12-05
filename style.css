@@ -367,3 +367,12 @@ html,body,button,input,select,textarea{font-family:var(--font-body);font-variant
 @keyframes nyan-backdrop-in{from{opacity:.3}to{opacity:1}}
 :root.ui91-quiet :is(main,main *,aside,aside *,button,a,dialog,dialog::backdrop){animation:none!important;transition:none!important;scroll-behavior:auto!important}
 @media(prefers-reduced-motion:reduce){:root :is(main,main *,aside,aside *,button,a,dialog,dialog::backdrop){animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* V10.2 — control rail in document flow, no overlay of learning actions. */
+.nyan-cat-controls{position:relative;inset:auto;z-index:1;max-width:none;margin:10px clamp(14px,3vw,32px) 0;gap:8px;align-items:flex-end}
+.nyan-cat-launch{min-height:40px;box-shadow:none}
+.nyan-cat-panel{order:1;max-height:50vh;box-shadow:none}
+#pet-toggle[hidden]{display:none!important}
+.recovery-code{display:block;user-select:all;overflow-wrap:anywhere;padding:14px;background:var(--surface-soft);border:1px solid var(--line);border-radius:10px;font-family:monospace;font-size:1rem;line-height:1.5}
+.nyan-boot{max-width:620px;margin:40px auto;padding:24px;text-align:center}
+@media(max-width:760px){.nyan-cat-controls{margin:8px 15px 0}.nyan-cat-launch{min-height:44px}.nyan-cat-panel{width:min(320px,100%);max-height:50vh}}

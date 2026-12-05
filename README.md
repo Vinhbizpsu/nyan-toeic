@@ -75,3 +75,6 @@ Bổ sung 103 mục đã rà soát (431 nhóm nghĩa/cách dùng, ví dụ Anh�
 
 ## V10.7 — Common Vocabulary Audit (batch 4)
 Rà soát nội bộ 93 mục từ phổ biến, 343 nhóm nghĩa/cách dùng và ví dụ Anh–Việt tự biên soạn; 17 mục có tham khảo trích đoạn kết quả tìm kiếm Cambridge, không truy cập được toàn văn nên tất cả vẫn ghi trạng thái editorial. Tổng 262/1.032 mục có nghĩa mở rộng. Giữ nguyên ID, nghĩa gốc, tiến độ, không bổ sung từ mới hoặc sửa IPA chưa xác minh. Chưa kiểm thử trình duyệt.
+
+## V10.8 — Everyday Vocabulary Audit (batch 5)
+Rà soát nội bộ 171 mục từ, 407 nhóm nghĩa và cách dùng, ưu tiên cấp độ cơ bản. 8 mục có liên kết nguồn tham khảo từ kết quả tìm kiếm Cambridge; tất cả mục mới vẫn ghi editorial, chưa thẩm định toàn văn từng nghĩa. Tổng 433/1.032 mục đã có nghĩa mở rộng. Giữ nguyên ID, nghĩa trọng tâm, dữ liệu học và IPA. Không thêm từ mới. Ví dụ Anh–Việt tự biên soạn. Chưa kiểm thử trình duyệt.

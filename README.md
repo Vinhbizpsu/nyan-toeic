@@ -69,3 +69,6 @@ Rà soát cấu trúc 1.032 mục từ. 40 mục có các nghĩa phân theo từ
 
 ## V10.5 — Common Word Sense Audit (batch 2)
 Ưu tiên từ thông dụng đa nghĩa. Bổ sung 26 mục đã tham khảo Cambridge, 170 nhóm nghĩa/cách dùng với ví dụ Anh–Việt tự biên soạn; tổng 66/1.032 mục đã rà soát mở rộng. Nghĩa gốc theo chủ đề, ID và tiến độ giữ nguyên. Đây là rà soát nghĩa phổ biến có chọn lọc, không phải xác nhận toàn bộ nghĩa, phiên âm hoặc thẩm định độc lập. Không thêm mục từ mới.
+
+## V10.6 — Common Vocabulary Audit (batch 3)
+Bổ sung 103 mục đã rà soát (431 nhóm nghĩa/cách dùng, ví dụ Anh–Việt tự biên soạn). 18 mục có tham khảo kết quả tra từ điển Cambridge, 85 mục rà soát nội bộ; không tuyên bố đã kiểm tra từng nghĩa độc lập. Tổng 169/1.032 mục có nghĩa mở rộng. Giữ nguyên ID, nghĩa gốc theo chủ đề và cấu trúc tiến độ. Không tăng số lượng mục từ hoặc sửa IPA chưa xác minh. Nhãn nguồn nêu rõ giới hạn đối chiếu.

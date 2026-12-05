@@ -2328,13 +2328,3754 @@ Object.assign(window.nyanSenseAudit,{
     ]
   }
 });
+/* V10.6 — frequent general and workplace vocabulary; original examples. */
+Object.assign(window.nyanSenseAudit,{
+  "call": {
+    "pos": "V/N",
+    "status": "dictionary-reference",
+    "source": "https://dictionary.cambridge.org/dictionary/english/call",
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "gọi điện",
+        "collocation": "call a client",
+        "example": "I'll call the client tomorrow.",
+        "vi": "Tôi sẽ gọi điện cho khách hàng vào ngày mai."
+      },
+      {
+        "pos": "V",
+        "meaning": "gọi tên; đặt tên",
+        "collocation": "call someone by name",
+        "example": "Please call me Alex.",
+        "vi": "Hãy gọi tôi là Alex."
+      },
+      {
+        "pos": "V",
+        "meaning": "gọi to; gọi ai đến",
+        "collocation": "call for help",
+        "example": "She called for help.",
+        "vi": "Cô ấy gọi người đến giúp."
+      },
+      {
+        "pos": "V",
+        "meaning": "triệu tập; tổ chức theo yêu cầu",
+        "collocation": "call a meeting",
+        "example": "The director called a meeting.",
+        "vi": "Giám đốc triệu tập một cuộc họp."
+      },
+      {
+        "pos": "V",
+        "meaning": "ghé thăm (call on/at, trang trọng)",
+        "collocation": "call on a customer",
+        "example": "The representative called on a customer.",
+        "vi": "Đại diện bán hàng đến thăm một khách hàng."
+      },
+      {
+        "pos": "N",
+        "meaning": "cuộc gọi",
+        "collocation": "a phone call",
+        "example": "I missed your phone call.",
+        "vi": "Tôi bỏ lỡ cuộc gọi của bạn."
+      },
+      {
+        "pos": "N",
+        "meaning": "chuyến ghé thăm",
+        "collocation": "a service call",
+        "example": "The technician made a service call.",
+        "vi": "Kỹ thuật viên đến tận nơi bảo trì."
+      },
+      {
+        "pos": "N",
+        "meaning": "quyết định (thân mật)",
+        "collocation": "make the final call",
+        "example": "The manager will make the final call.",
+        "vi": "Quản lý sẽ đưa ra quyết định cuối cùng."
+      }
+    ]
+  },
+  "show": {
+    "pos": "V/N",
+    "status": "dictionary-reference",
+    "source": "https://dictionary.cambridge.org/dictionary/english/show",
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "cho xem; trưng bày",
+        "collocation": "show an ID",
+        "example": "Please show your ID at reception.",
+        "vi": "Vui lòng xuất trình giấy tờ tùy thân tại quầy lễ tân."
+      },
+      {
+        "pos": "V",
+        "meaning": "chỉ dẫn; hướng dẫn",
+        "collocation": "show someone how to do something",
+        "example": "Can you show me how to use this printer?",
+        "vi": "Bạn có thể chỉ tôi cách sử dụng máy in này không?"
+      },
+      {
+        "pos": "V",
+        "meaning": "cho thấy; chứng minh",
+        "collocation": "show a result",
+        "example": "The figures show an increase in sales.",
+        "vi": "Các số liệu cho thấy doanh số tăng."
+      },
+      {
+        "pos": "V",
+        "meaning": "thể hiện cảm xúc hoặc thái độ",
+        "collocation": "show interest",
+        "example": "She showed interest in the proposal.",
+        "vi": "Cô ấy thể hiện sự quan tâm đến đề xuất."
+      },
+      {
+        "pos": "N",
+        "meaning": "buổi biểu diễn; chương trình",
+        "collocation": "a television show",
+        "example": "We watched a television show.",
+        "vi": "Chúng tôi xem một chương trình truyền hình."
+      },
+      {
+        "pos": "N",
+        "meaning": "triển lãm; sự kiện trưng bày",
+        "collocation": "a trade show",
+        "example": "We attended a trade show.",
+        "vi": "Chúng tôi tham dự một triển lãm thương mại."
+      }
+    ]
+  },
+  "pay": {
+    "pos": "V/N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "trả tiền; thanh toán",
+        "collocation": "pay a bill",
+        "example": "Please pay the bill online.",
+        "vi": "Vui lòng thanh toán hóa đơn trực tuyến."
+      },
+      {
+        "pos": "V",
+        "meaning": "trả lương cho ai",
+        "collocation": "pay employees",
+        "example": "The company pays its employees monthly.",
+        "vi": "Công ty trả lương cho nhân viên hằng tháng."
+      },
+      {
+        "pos": "V",
+        "meaning": "mang lại lợi ích; đáng làm",
+        "collocation": "it pays to check",
+        "example": "It pays to compare prices.",
+        "vi": "So sánh giá cả là việc đáng làm."
+      },
+      {
+        "pos": "V",
+        "meaning": "dành sự chú ý (pay attention to)",
+        "collocation": "pay attention to details",
+        "example": "Pay attention to the delivery address.",
+        "vi": "Hãy chú ý đến địa chỉ giao hàng."
+      },
+      {
+        "pos": "V",
+        "meaning": "đến thăm hoặc bày tỏ (trong cụm cố định)",
+        "collocation": "pay a visit; pay respect",
+        "example": "We paid a visit to the factory.",
+        "vi": "Chúng tôi đến thăm nhà máy."
+      },
+      {
+        "pos": "N",
+        "meaning": "tiền lương; thù lao",
+        "collocation": "hourly pay",
+        "example": "The job offers good hourly pay.",
+        "vi": "Công việc có mức lương theo giờ tốt."
+      }
+    ]
+  },
+  "find": {
+    "pos": "V/N",
+    "status": "dictionary-reference",
+    "source": "https://dictionary.cambridge.org/dictionary/english/find",
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "tìm thấy",
+        "collocation": "find a file",
+        "example": "I found the missing file.",
+        "vi": "Tôi tìm thấy tệp bị thất lạc."
+      },
+      {
+        "pos": "V",
+        "meaning": "tìm được; kiếm được",
+        "collocation": "find a job",
+        "example": "She found a job near home.",
+        "vi": "Cô ấy tìm được việc gần nhà."
+      },
+      {
+        "pos": "V",
+        "meaning": "phát hiện; nhận ra",
+        "collocation": "find that",
+        "example": "We found that the invoice was incorrect.",
+        "vi": "Chúng tôi phát hiện hóa đơn không chính xác."
+      },
+      {
+        "pos": "V",
+        "meaning": "nhận thấy; đánh giá (find + O + Adj)",
+        "collocation": "find something useful",
+        "example": "I found the guide useful.",
+        "vi": "Tôi thấy tài liệu hướng dẫn hữu ích."
+      },
+      {
+        "pos": "N",
+        "meaning": "thứ hoặc người được phát hiện có giá trị",
+        "collocation": "a great find",
+        "example": "This second-hand desk was a great find.",
+        "vi": "Chiếc bàn cũ này là món đồ đáng giá mà tôi tìm được."
+      }
+    ]
+  },
+  "use": {
+    "pos": "V/N",
+    "status": "dictionary-reference",
+    "source": "https://dictionary.cambridge.org/dictionary/english/use",
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "sử dụng (âm cuối /z/)",
+        "collocation": "use a computer",
+        "example": "You can use this computer.",
+        "vi": "Bạn có thể sử dụng máy tính này."
+      },
+      {
+        "pos": "V",
+        "meaning": "tiêu thụ; dùng hết một lượng",
+        "collocation": "use electricity",
+        "example": "The machine uses less electricity.",
+        "vi": "Máy tiêu thụ ít điện hơn."
+      },
+      {
+        "pos": "V",
+        "meaning": "lợi dụng ai vì lợi ích riêng",
+        "collocation": "use someone",
+        "example": "He felt that his partner had used him.",
+        "vi": "Anh ấy cảm thấy đối tác đã lợi dụng mình."
+      },
+      {
+        "pos": "N",
+        "meaning": "việc sử dụng (âm cuối /s/)",
+        "collocation": "the use of equipment",
+        "example": "The rules govern the use of equipment.",
+        "vi": "Các quy định điều chỉnh việc sử dụng thiết bị."
+      },
+      {
+        "pos": "N",
+        "meaning": "công dụng; mục đích sử dụng",
+        "collocation": "a new use for a material",
+        "example": "We found a new use for the material.",
+        "vi": "Chúng tôi tìm ra công dụng mới cho vật liệu."
+      },
+      {
+        "pos": "N",
+        "meaning": "ích lợi (thường be of use)",
+        "collocation": "be of use",
+        "example": "The old manual may still be of use.",
+        "vi": "Sổ tay cũ có thể vẫn hữu ích."
+      },
+      {
+        "pos": "V",
+        "meaning": "từng làm gì trong quá khứ (used to + V)",
+        "collocation": "used to work",
+        "example": "I used to work in sales.",
+        "vi": "Trước đây tôi từng làm trong bộ phận bán hàng."
+      }
+    ]
+  },
+  "tell": {
+    "pos": "V",
+    "status": "dictionary-reference",
+    "source": "https://dictionary.cambridge.org/dictionary/learner-english/tell",
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "kể; nói cho ai biết",
+        "collocation": "tell someone the news",
+        "example": "Please tell me the news.",
+        "vi": "Hãy cho tôi biết tin đó."
+      },
+      {
+        "pos": "V",
+        "meaning": "yêu cầu; bảo ai làm gì (tell + O + to V)",
+        "collocation": "tell someone to wait",
+        "example": "The clerk told us to wait.",
+        "vi": "Nhân viên bảo chúng tôi chờ."
+      },
+      {
+        "pos": "V",
+        "meaning": "nhận ra; phân biệt",
+        "collocation": "tell the difference",
+        "example": "Can you tell the difference between the two models?",
+        "vi": "Bạn có phân biệt được hai mẫu không?"
+      },
+      {
+        "pos": "V",
+        "meaning": "cho biết thông tin",
+        "collocation": "the label tells you",
+        "example": "The label tells you how to wash the shirt.",
+        "vi": "Nhãn cho biết cách giặt áo."
+      }
+    ]
+  },
+  "know": {
+    "pos": "V",
+    "status": "dictionary-reference",
+    "source": "https://dictionary.cambridge.org/dictionary/english/know",
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "biết thông tin",
+        "collocation": "know the answer",
+        "example": "Do you know the answer?",
+        "vi": "Bạn có biết câu trả lời không?"
+      },
+      {
+        "pos": "V",
+        "meaning": "quen biết người hoặc nơi",
+        "collocation": "know a colleague",
+        "example": "I know several people in that office.",
+        "vi": "Tôi quen một số người ở văn phòng đó."
+      },
+      {
+        "pos": "V",
+        "meaning": "biết cách làm (know how to)",
+        "collocation": "know how to install software",
+        "example": "She knows how to install the software.",
+        "vi": "Cô ấy biết cách cài phần mềm."
+      },
+      {
+        "pos": "V",
+        "meaning": "nhận ra từ sự quen thuộc",
+        "collocation": "know someone by their voice",
+        "example": "I knew her by her voice.",
+        "vi": "Tôi nhận ra cô ấy qua giọng nói."
+      }
+    ]
+  },
+  "bring": {
+    "pos": "V",
+    "status": "dictionary-reference",
+    "source": "https://dictionary.cambridge.org/dictionary/english/bring",
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "mang; đem đến",
+        "collocation": "bring a document",
+        "example": "Please bring the signed document.",
+        "vi": "Vui lòng mang tài liệu đã ký đến."
+      },
+      {
+        "pos": "V",
+        "meaning": "đưa hoặc dẫn ai đến",
+        "collocation": "bring a guest",
+        "example": "You may bring a guest to the event.",
+        "vi": "Bạn có thể dẫn một khách đến sự kiện."
+      },
+      {
+        "pos": "V",
+        "meaning": "gây ra; đem lại kết quả",
+        "collocation": "bring benefits",
+        "example": "The new system brings several benefits.",
+        "vi": "Hệ thống mới đem lại nhiều lợi ích."
+      },
+      {
+        "pos": "V",
+        "meaning": "đưa vấn đề ra xem xét",
+        "collocation": "bring a matter before the board",
+        "example": "We brought the matter before the board.",
+        "vi": "Chúng tôi đưa vấn đề ra hội đồng xem xét."
+      }
+    ]
+  },
+  "carry": {
+    "pos": "V",
+    "status": "dictionary-reference",
+    "source": "https://dictionary.cambridge.org/dictionary/english/carry",
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "mang; xách",
+        "collocation": "carry a bag",
+        "example": "She carried a heavy bag.",
+        "vi": "Cô ấy xách một chiếc túi nặng."
+      },
+      {
+        "pos": "V",
+        "meaning": "chở; vận chuyển",
+        "collocation": "carry passengers",
+        "example": "The shuttle carries passengers to the airport.",
+        "vi": "Xe đưa đón chở hành khách đến sân bay."
+      },
+      {
+        "pos": "V",
+        "meaning": "có bán hoặc có sẵn mặt hàng",
+        "collocation": "carry a product",
+        "example": "The store carries several brands.",
+        "vi": "Cửa hàng có bán một số thương hiệu."
+      },
+      {
+        "pos": "V",
+        "meaning": "chịu tải; đỡ trọng lượng",
+        "collocation": "carry a load",
+        "example": "This beam carries a heavy load.",
+        "vi": "Thanh dầm này chịu tải trọng lớn."
+      },
+      {
+        "pos": "V",
+        "meaning": "mang mầm bệnh",
+        "collocation": "carry a virus",
+        "example": "Some insects carry viruses.",
+        "vi": "Một số côn trùng mang vi-rút."
+      },
+      {
+        "pos": "V",
+        "meaning": "đăng tải; phát sóng",
+        "collocation": "carry a story",
+        "example": "The newspaper carried the story.",
+        "vi": "Tờ báo đăng bài viết đó."
+      }
+    ]
+  },
+  "learn": {
+    "pos": "V",
+    "status": "dictionary-reference",
+    "source": "https://dictionary.cambridge.org/dictionary/english/learn",
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "học; tiếp thu kiến thức",
+        "collocation": "learn English",
+        "example": "He is learning English.",
+        "vi": "Anh ấy đang học tiếng Anh."
+      },
+      {
+        "pos": "V",
+        "meaning": "học cách làm",
+        "collocation": "learn to drive",
+        "example": "She learned to drive last year.",
+        "vi": "Cô ấy học lái xe năm ngoái."
+      },
+      {
+        "pos": "V",
+        "meaning": "biết được thông tin mới",
+        "collocation": "learn that",
+        "example": "We learned that the flight was delayed.",
+        "vi": "Chúng tôi biết được chuyến bay bị hoãn."
+      }
+    ]
+  },
+  "remember": {
+    "pos": "V",
+    "status": "dictionary-reference",
+    "source": "https://dictionary.cambridge.org/grammar/british-grammar/remember",
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "nhớ; nhớ lại",
+        "collocation": "remember a name",
+        "example": "I remember her name.",
+        "vi": "Tôi nhớ tên cô ấy."
+      },
+      {
+        "pos": "V",
+        "meaning": "nhớ đã làm việc gì (remember V-ing)",
+        "collocation": "remember sending an email",
+        "example": "I remember sending the email.",
+        "vi": "Tôi nhớ mình đã gửi email."
+      },
+      {
+        "pos": "V",
+        "meaning": "nhớ phải làm việc gì (remember to V)",
+        "collocation": "remember to lock the door",
+        "example": "Remember to lock the door.",
+        "vi": "Hãy nhớ khóa cửa."
+      },
+      {
+        "pos": "V",
+        "meaning": "tưởng nhớ",
+        "collocation": "remember those who helped",
+        "example": "We remember those who helped us.",
+        "vi": "Chúng tôi ghi nhớ những người đã giúp đỡ mình."
+      }
+    ]
+  },
+  "start": {
+    "pos": "V/N",
+    "status": "dictionary-reference",
+    "source": "https://dictionary.cambridge.org/dictionary/english/start",
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "bắt đầu",
+        "collocation": "start work",
+        "example": "We start work at eight.",
+        "vi": "Chúng tôi bắt đầu làm việc lúc tám giờ."
+      },
+      {
+        "pos": "V",
+        "meaning": "khởi động thiết bị",
+        "collocation": "start an engine",
+        "example": "He started the engine.",
+        "vi": "Anh ấy khởi động động cơ."
+      },
+      {
+        "pos": "V",
+        "meaning": "thành lập; khởi sự",
+        "collocation": "start a business",
+        "example": "They started a small business.",
+        "vi": "Họ thành lập một doanh nghiệp nhỏ."
+      },
+      {
+        "pos": "V",
+        "meaning": "giật mình (ít gặp hơn)",
+        "collocation": "start at a noise",
+        "example": "She started at the sudden noise.",
+        "vi": "Cô ấy giật mình vì tiếng động bất ngờ."
+      },
+      {
+        "pos": "N",
+        "meaning": "sự bắt đầu; khởi đầu",
+        "collocation": "a good start",
+        "example": "The project got off to a good start.",
+        "vi": "Dự án có khởi đầu tốt."
+      },
+      {
+        "pos": "N",
+        "meaning": "cử động giật mình",
+        "collocation": "wake with a start",
+        "example": "He woke with a start.",
+        "vi": "Anh ấy giật mình tỉnh dậy."
+      }
+    ]
+  },
+  "need": {
+    "pos": "V/N",
+    "status": "dictionary-reference",
+    "source": "https://dictionary.cambridge.org/grammar/british-grammar/need",
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "cần thứ gì",
+        "collocation": "need assistance",
+        "example": "We need assistance with the installation.",
+        "vi": "Chúng tôi cần hỗ trợ cài đặt."
+      },
+      {
+        "pos": "V",
+        "meaning": "cần làm gì (need to V)",
+        "collocation": "need to check",
+        "example": "You need to check the address.",
+        "vi": "Bạn cần kiểm tra địa chỉ."
+      },
+      {
+        "pos": "V",
+        "meaning": "cần được làm gì (need V-ing)",
+        "collocation": "need cleaning",
+        "example": "The office needs cleaning.",
+        "vi": "Văn phòng cần được dọn dẹp."
+      },
+      {
+        "pos": "V",
+        "meaning": "không cần làm (need not + V, bán khiếm khuyết)",
+        "collocation": "need not reply",
+        "example": "You need not reply today.",
+        "vi": "Bạn không cần trả lời hôm nay."
+      },
+      {
+        "pos": "N",
+        "meaning": "nhu cầu; sự cần thiết",
+        "collocation": "meet customer needs",
+        "example": "The product meets customer needs.",
+        "vi": "Sản phẩm đáp ứng nhu cầu khách hàng."
+      }
+    ]
+  },
+  "ask": {
+    "pos": "V/N",
+    "status": "dictionary-reference",
+    "source": "https://dictionary.cambridge.org/dictionary/english/ask",
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "hỏi thông tin",
+        "collocation": "ask a question",
+        "example": "May I ask a question?",
+        "vi": "Tôi có thể hỏi một câu không?"
+      },
+      {
+        "pos": "V",
+        "meaning": "xin; yêu cầu thứ gì (ask for)",
+        "collocation": "ask for help",
+        "example": "Please ask for help if needed.",
+        "vi": "Hãy nhờ giúp đỡ nếu cần."
+      },
+      {
+        "pos": "V",
+        "meaning": "yêu cầu ai làm gì (ask + O + to V)",
+        "collocation": "ask someone to reply",
+        "example": "She asked me to reply today.",
+        "vi": "Cô ấy yêu cầu tôi trả lời hôm nay."
+      },
+      {
+        "pos": "V",
+        "meaning": "mời ai",
+        "collocation": "ask someone to dinner",
+        "example": "They asked us to dinner.",
+        "vi": "Họ mời chúng tôi ăn tối."
+      },
+      {
+        "pos": "V",
+        "meaning": "đòi mức giá",
+        "collocation": "ask a price",
+        "example": "The seller is asking $200 for the desk.",
+        "vi": "Người bán đòi giá 200 đô la cho chiếc bàn."
+      },
+      {
+        "pos": "N",
+        "meaning": "yêu cầu hoặc đề nghị (thân mật, kinh doanh)",
+        "collocation": "a big ask",
+        "example": "Finishing today is a big ask.",
+        "vi": "Hoàn thành trong hôm nay là một yêu cầu khó."
+      }
+    ]
+  },
+  "answer": {
+    "pos": "N/V",
+    "status": "dictionary-reference",
+    "source": "https://dictionary.cambridge.org/dictionary/english/answer",
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "câu trả lời",
+        "collocation": "give an answer",
+        "example": "Please give a clear answer.",
+        "vi": "Vui lòng đưa ra câu trả lời rõ ràng."
+      },
+      {
+        "pos": "N",
+        "meaning": "giải pháp",
+        "collocation": "the answer to a problem",
+        "example": "We found an answer to the problem.",
+        "vi": "Chúng tôi tìm ra giải pháp cho vấn đề."
+      },
+      {
+        "pos": "V",
+        "meaning": "trả lời",
+        "collocation": "answer a question",
+        "example": "He answered my question.",
+        "vi": "Anh ấy trả lời câu hỏi của tôi."
+      },
+      {
+        "pos": "V",
+        "meaning": "nghe điện thoại; ra mở cửa",
+        "collocation": "answer the phone",
+        "example": "Could you answer the phone?",
+        "vi": "Bạn nghe điện thoại giúp được không?"
+      },
+      {
+        "pos": "V",
+        "meaning": "chịu trách nhiệm trước ai (answer to)",
+        "collocation": "answer to a manager",
+        "example": "The supervisor answers to the director.",
+        "vi": "Giám sát viên chịu trách nhiệm trước giám đốc."
+      }
+    ]
+  },
+  "agree": {
+    "pos": "V",
+    "status": "dictionary-reference",
+    "source": "https://dictionary.cambridge.org/dictionary/english/agree",
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "đồng tình (agree with someone)",
+        "collocation": "agree with a colleague",
+        "example": "I agree with my colleague.",
+        "vi": "Tôi đồng tình với đồng nghiệp."
+      },
+      {
+        "pos": "V",
+        "meaning": "chấp thuận đề xuất (agree to something)",
+        "collocation": "agree to the terms",
+        "example": "Both sides agreed to the terms.",
+        "vi": "Hai bên chấp thuận các điều khoản."
+      },
+      {
+        "pos": "V",
+        "meaning": "đồng ý làm gì (agree to V)",
+        "collocation": "agree to help",
+        "example": "She agreed to help us.",
+        "vi": "Cô ấy đồng ý giúp chúng tôi."
+      },
+      {
+        "pos": "V",
+        "meaning": "thống nhất về điều gì (agree on)",
+        "collocation": "agree on a date",
+        "example": "We agreed on a date.",
+        "vi": "Chúng tôi thống nhất một ngày."
+      },
+      {
+        "pos": "V",
+        "meaning": "phù hợp; trùng khớp",
+        "collocation": "the figures agree",
+        "example": "The two sets of figures agree.",
+        "vi": "Hai bộ số liệu khớp nhau."
+      },
+      {
+        "pos": "V",
+        "meaning": "hòa hợp về ngữ pháp",
+        "collocation": "agree in number",
+        "example": "The subject and verb must agree in number.",
+        "vi": "Chủ ngữ và động từ phải hòa hợp về số."
+      }
+    ]
+  },
+  "question": {
+    "pos": "N/V",
+    "status": "dictionary-reference",
+    "source": "https://dictionary.cambridge.org/dictionary/english/question",
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "câu hỏi",
+        "collocation": "ask a question",
+        "example": "I have a question about the schedule.",
+        "vi": "Tôi có một câu hỏi về lịch trình."
+      },
+      {
+        "pos": "N",
+        "meaning": "vấn đề cần xem xét",
+        "collocation": "a question of cost",
+        "example": "It is a question of cost.",
+        "vi": "Đó là vấn đề chi phí."
+      },
+      {
+        "pos": "N",
+        "meaning": "sự nghi ngờ",
+        "collocation": "beyond question",
+        "example": "Her honesty is beyond question.",
+        "vi": "Sự trung thực của cô ấy không có gì phải nghi ngờ."
+      },
+      {
+        "pos": "V",
+        "meaning": "chất vấn; hỏi để lấy thông tin",
+        "collocation": "question a witness",
+        "example": "The officer questioned the witness.",
+        "vi": "Viên chức hỏi nhân chứng."
+      },
+      {
+        "pos": "V",
+        "meaning": "nghi ngờ tính đúng đắn",
+        "collocation": "question a decision",
+        "example": "Some staff questioned the decision.",
+        "vi": "Một số nhân viên nghi ngờ tính đúng đắn của quyết định."
+      }
+    ]
+  },
+  "company": {
+    "pos": "N",
+    "status": "dictionary-reference",
+    "source": "https://dictionary.cambridge.org/dictionary/english/company",
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "công ty",
+        "collocation": "a software company",
+        "example": "She works for a software company.",
+        "vi": "Cô ấy làm cho một công ty phần mềm."
+      },
+      {
+        "pos": "N",
+        "meaning": "sự bầu bạn; có người ở cùng",
+        "collocation": "enjoy someone's company",
+        "example": "I enjoyed her company.",
+        "vi": "Tôi thích có cô ấy ở cùng."
+      },
+      {
+        "pos": "N",
+        "meaning": "khách đến chơi",
+        "collocation": "have company",
+        "example": "We have company tonight.",
+        "vi": "Tối nay nhà chúng tôi có khách."
+      },
+      {
+        "pos": "N",
+        "meaning": "đoàn biểu diễn; đơn vị quân đội",
+        "collocation": "a theatre company",
+        "example": "A local theatre company performed here.",
+        "vi": "Một đoàn kịch địa phương biểu diễn ở đây."
+      }
+    ]
+  },
+  "finish": {
+    "pos": "V/N",
+    "status": "dictionary-reference",
+    "source": "https://dictionary.cambridge.org/dictionary/english/finish",
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "hoàn thành",
+        "collocation": "finish a report",
+        "example": "I finished the report yesterday.",
+        "vi": "Tôi hoàn thành báo cáo hôm qua."
+      },
+      {
+        "pos": "V",
+        "meaning": "kết thúc",
+        "collocation": "finish at five",
+        "example": "The class finishes at five.",
+        "vi": "Lớp học kết thúc lúc năm giờ."
+      },
+      {
+        "pos": "V",
+        "meaning": "dùng hoặc ăn hết",
+        "collocation": "finish a meal",
+        "example": "She finished her meal.",
+        "vi": "Cô ấy ăn hết bữa ăn."
+      },
+      {
+        "pos": "N",
+        "meaning": "điểm hoặc phần kết thúc",
+        "collocation": "a strong finish",
+        "example": "The runner had a strong finish.",
+        "vi": "Vận động viên có phần về đích tốt."
+      },
+      {
+        "pos": "N",
+        "meaning": "lớp hoàn thiện bề mặt",
+        "collocation": "a matte finish",
+        "example": "The desk has a matte finish.",
+        "vi": "Chiếc bàn có bề mặt hoàn thiện mờ."
+      }
+    ]
+  },
+  "plan": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "kế hoạch",
+        "collocation": "make a plan",
+        "example": "We made a plan for next week.",
+        "vi": "Chúng tôi lập kế hoạch cho tuần tới."
+      },
+      {
+        "pos": "N",
+        "meaning": "bản vẽ; sơ đồ",
+        "collocation": "a floor plan",
+        "example": "Please review the floor plan.",
+        "vi": "Vui lòng xem sơ đồ mặt bằng."
+      },
+      {
+        "pos": "N",
+        "meaning": "gói dịch vụ hoặc chương trình",
+        "collocation": "a phone plan",
+        "example": "She chose a cheaper phone plan.",
+        "vi": "Cô ấy chọn gói cước điện thoại rẻ hơn."
+      },
+      {
+        "pos": "V",
+        "meaning": "lập kế hoạch",
+        "collocation": "plan a trip",
+        "example": "They are planning a trip.",
+        "vi": "Họ đang lên kế hoạch chuyến đi."
+      },
+      {
+        "pos": "V",
+        "meaning": "dự định làm (plan to V)",
+        "collocation": "plan to expand",
+        "example": "The firm plans to expand.",
+        "vi": "Doanh nghiệp dự định mở rộng."
+      }
+    ]
+  },
+  "market": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "chợ",
+        "collocation": "a local market",
+        "example": "We bought fruit at a local market.",
+        "vi": "Chúng tôi mua trái cây ở chợ địa phương."
+      },
+      {
+        "pos": "N",
+        "meaning": "thị trường; nhu cầu mua bán",
+        "collocation": "the housing market",
+        "example": "The housing market is changing.",
+        "vi": "Thị trường nhà ở đang thay đổi."
+      },
+      {
+        "pos": "N",
+        "meaning": "nhóm khách hàng tiềm năng",
+        "collocation": "the youth market",
+        "example": "The brand targets the youth market.",
+        "vi": "Thương hiệu nhắm đến nhóm khách hàng trẻ."
+      },
+      {
+        "pos": "V",
+        "meaning": "tiếp thị; quảng bá để bán",
+        "collocation": "market a product",
+        "example": "The company markets its products online.",
+        "vi": "Công ty tiếp thị sản phẩm trực tuyến."
+      }
+    ]
+  },
+  "project": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "dự án; công trình (trọng âm đầu)",
+        "collocation": "a research project",
+        "example": "We completed a research project.",
+        "vi": "Chúng tôi hoàn thành một dự án nghiên cứu."
+      },
+      {
+        "pos": "V",
+        "meaning": "dự báo; ước tính (trọng âm sau)",
+        "collocation": "project future sales",
+        "example": "The firm projects higher sales next year.",
+        "vi": "Doanh nghiệp dự báo doanh số năm tới cao hơn."
+      },
+      {
+        "pos": "V",
+        "meaning": "chiếu hình ảnh",
+        "collocation": "project an image",
+        "example": "The device projects images onto a wall.",
+        "vi": "Thiết bị chiếu hình ảnh lên tường."
+      },
+      {
+        "pos": "V",
+        "meaning": "thể hiện một hình ảnh, ấn tượng",
+        "collocation": "project confidence",
+        "example": "She projects confidence during interviews.",
+        "vi": "Cô ấy thể hiện sự tự tin khi phỏng vấn."
+      },
+      {
+        "pos": "V",
+        "meaning": "nhô ra",
+        "collocation": "project from a wall",
+        "example": "The shelf projects from the wall.",
+        "vi": "Chiếc kệ nhô ra khỏi tường."
+      }
+    ]
+  },
+  "brand": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "thương hiệu; nhãn hiệu",
+        "collocation": "a popular brand",
+        "example": "This is a popular brand of coffee.",
+        "vi": "Đây là thương hiệu cà phê phổ biến."
+      },
+      {
+        "pos": "N",
+        "meaning": "kiểu; loại đặc trưng",
+        "collocation": "a brand of humor",
+        "example": "I enjoy his brand of humor.",
+        "vi": "Tôi thích kiểu hài hước của anh ấy."
+      },
+      {
+        "pos": "V",
+        "meaning": "gắn nhãn hiệu cho sản phẩm",
+        "collocation": "brand a product",
+        "example": "The firm branded the new product.",
+        "vi": "Doanh nghiệp gắn thương hiệu cho sản phẩm mới."
+      },
+      {
+        "pos": "V",
+        "meaning": "gán cho ai hoặc thứ gì một tính chất tiêu cực",
+        "collocation": "brand something a failure",
+        "example": "Critics branded the plan a failure.",
+        "vi": "Các nhà phê bình coi kế hoạch là một thất bại."
+      }
+    ]
+  },
+  "staff": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "đội ngũ nhân viên (danh từ tập hợp)",
+        "collocation": "office staff",
+        "example": "The office staff are helpful.",
+        "vi": "Đội ngũ nhân viên văn phòng rất nhiệt tình."
+      },
+      {
+        "pos": "V",
+        "meaning": "bố trí nhân sự",
+        "collocation": "staff a reception desk",
+        "example": "Two employees staff the reception desk.",
+        "vi": "Hai nhân viên trực quầy lễ tân."
+      },
+      {
+        "pos": "N",
+        "meaning": "gậy dài dùng để chống",
+        "collocation": "a wooden staff",
+        "example": "The walker carried a wooden staff.",
+        "vi": "Người đi bộ mang theo một cây gậy gỗ."
+      }
+    ]
+  },
+  "train": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "tàu hỏa",
+        "collocation": "catch a train",
+        "example": "We caught the morning train.",
+        "vi": "Chúng tôi đón chuyến tàu buổi sáng."
+      },
+      {
+        "pos": "N",
+        "meaning": "chuỗi sự việc hoặc suy nghĩ",
+        "collocation": "a train of thought",
+        "example": "The interruption broke my train of thought.",
+        "vi": "Sự gián đoạn làm đứt mạch suy nghĩ của tôi."
+      },
+      {
+        "pos": "V",
+        "meaning": "đào tạo; huấn luyện",
+        "collocation": "train new employees",
+        "example": "The firm trains new employees.",
+        "vi": "Doanh nghiệp đào tạo nhân viên mới."
+      },
+      {
+        "pos": "V",
+        "meaning": "tập luyện",
+        "collocation": "train for a race",
+        "example": "He trains for a race every day.",
+        "vi": "Anh ấy tập luyện hằng ngày cho cuộc đua."
+      }
+    ]
+  },
+  "store": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "cửa hàng (đặc biệt Anh-Mỹ)",
+        "collocation": "a grocery store",
+        "example": "There is a grocery store nearby.",
+        "vi": "Có một cửa hàng tạp hóa gần đây."
+      },
+      {
+        "pos": "N",
+        "meaning": "kho hoặc lượng dự trữ",
+        "collocation": "a store of supplies",
+        "example": "The shelter has a store of supplies.",
+        "vi": "Nơi trú ẩn có một lượng vật tư dự trữ."
+      },
+      {
+        "pos": "V",
+        "meaning": "cất giữ; bảo quản",
+        "collocation": "store food",
+        "example": "Store the food in a cool place.",
+        "vi": "Hãy bảo quản thức ăn ở nơi mát."
+      },
+      {
+        "pos": "V",
+        "meaning": "lưu trữ dữ liệu",
+        "collocation": "store files",
+        "example": "The device stores files locally.",
+        "vi": "Thiết bị lưu trữ tệp cục bộ."
+      }
+    ]
+  },
+  "buy": {
+    "pos": "V/N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "mua",
+        "collocation": "buy a ticket",
+        "example": "I bought a ticket online.",
+        "vi": "Tôi mua vé trực tuyến."
+      },
+      {
+        "pos": "V",
+        "meaning": "tin; chấp nhận lời giải thích (thân mật)",
+        "collocation": "buy an excuse",
+        "example": "I don't buy that excuse.",
+        "vi": "Tôi không tin lời bào chữa đó."
+      },
+      {
+        "pos": "V",
+        "meaning": "đổi tiền lấy thêm thời gian",
+        "collocation": "buy time",
+        "example": "The extension bought us more time.",
+        "vi": "Việc gia hạn giúp chúng tôi có thêm thời gian."
+      },
+      {
+        "pos": "N",
+        "meaning": "món đồ mua được; món hời",
+        "collocation": "a good buy",
+        "example": "This desk was a good buy.",
+        "vi": "Chiếc bàn này là món mua đáng tiền."
+      }
+    ]
+  },
+  "cost": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "chi phí; giá phải trả",
+        "collocation": "the cost of living",
+        "example": "The cost of living has risen.",
+        "vi": "Chi phí sinh hoạt đã tăng."
+      },
+      {
+        "pos": "N",
+        "meaning": "tổn thất; cái giá phải trả",
+        "collocation": "at great personal cost",
+        "example": "She achieved the goal at great personal cost.",
+        "vi": "Cô ấy đạt mục tiêu với sự đánh đổi cá nhân lớn."
+      },
+      {
+        "pos": "V",
+        "meaning": "có giá; tốn tiền",
+        "collocation": "cost $20",
+        "example": "The ticket costs $20.",
+        "vi": "Vé có giá 20 đô la."
+      },
+      {
+        "pos": "V",
+        "meaning": "khiến ai mất thứ gì",
+        "collocation": "cost someone a job",
+        "example": "The mistake cost him his job.",
+        "vi": "Sai sót khiến anh ấy mất việc."
+      },
+      {
+        "pos": "V",
+        "meaning": "tính chi phí dự kiến (costed)",
+        "collocation": "cost a project",
+        "example": "The team costed the project before approval.",
+        "vi": "Nhóm tính chi phí dự án trước khi phê duyệt."
+      }
+    ]
+  },
+  "budget": {
+    "pos": "N/V/Adj",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "ngân sách",
+        "collocation": "set a budget",
+        "example": "We set a monthly budget.",
+        "vi": "Chúng tôi đặt ngân sách hằng tháng."
+      },
+      {
+        "pos": "V",
+        "meaning": "lập và phân bổ ngân sách",
+        "collocation": "budget for repairs",
+        "example": "We budgeted for repairs.",
+        "vi": "Chúng tôi dự trù ngân sách sửa chữa."
+      },
+      {
+        "pos": "Adj",
+        "meaning": "giá rẻ; bình dân (dùng trước danh từ)",
+        "collocation": "a budget hotel",
+        "example": "We stayed at a budget hotel.",
+        "vi": "Chúng tôi ở một khách sạn bình dân."
+      }
+    ]
+  },
+  "profit": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "lợi nhuận",
+        "collocation": "make a profit",
+        "example": "The shop made a profit last year.",
+        "vi": "Cửa hàng có lãi năm ngoái."
+      },
+      {
+        "pos": "N",
+        "meaning": "lợi ích (ít gặp hơn)",
+        "collocation": "derive profit from experience",
+        "example": "She derived profit from the experience.",
+        "vi": "Cô ấy thu được lợi ích từ trải nghiệm đó."
+      },
+      {
+        "pos": "V",
+        "meaning": "thu lợi; hưởng lợi (profit from)",
+        "collocation": "profit from a change",
+        "example": "Small firms may profit from the change.",
+        "vi": "Các doanh nghiệp nhỏ có thể hưởng lợi từ thay đổi."
+      }
+    ]
+  },
+  "cash": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "tiền mặt",
+        "collocation": "pay in cash",
+        "example": "Can I pay in cash?",
+        "vi": "Tôi có thể trả tiền mặt không?"
+      },
+      {
+        "pos": "N",
+        "meaning": "tiền sẵn có",
+        "collocation": "available cash",
+        "example": "The firm has little available cash.",
+        "vi": "Doanh nghiệp có ít tiền sẵn có."
+      },
+      {
+        "pos": "V",
+        "meaning": "đổi séc thành tiền mặt",
+        "collocation": "cash a check",
+        "example": "She cashed a check at the bank.",
+        "vi": "Cô ấy đổi séc lấy tiền mặt tại ngân hàng."
+      }
+    ]
+  },
+  "sale": {
+    "pos": "N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "việc bán; giao dịch bán hàng",
+        "collocation": "the sale of a house",
+        "example": "The sale of the house was completed.",
+        "vi": "Việc bán căn nhà đã hoàn tất."
+      },
+      {
+        "pos": "N",
+        "meaning": "đợt bán giảm giá",
+        "collocation": "a summer sale",
+        "example": "The shop is holding a summer sale.",
+        "vi": "Cửa hàng tổ chức đợt giảm giá mùa hè."
+      },
+      {
+        "pos": "N",
+        "meaning": "doanh số (thường sales)",
+        "collocation": "monthly sales",
+        "example": "Monthly sales increased in June.",
+        "vi": "Doanh số tháng tăng trong tháng Sáu."
+      },
+      {
+        "pos": "N",
+        "meaning": "hoạt động bán hàng (thường sales)",
+        "collocation": "work in sales",
+        "example": "He works in sales.",
+        "vi": "Anh ấy làm trong bộ phận bán hàng."
+      }
+    ]
+  },
+  "sell": {
+    "pos": "V/N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "bán hàng",
+        "collocation": "sell a product",
+        "example": "The shop sells office supplies.",
+        "vi": "Cửa hàng bán văn phòng phẩm."
+      },
+      {
+        "pos": "V",
+        "meaning": "bán được; có người mua",
+        "collocation": "sell well",
+        "example": "The new model sells well.",
+        "vi": "Mẫu mới bán chạy."
+      },
+      {
+        "pos": "V",
+        "meaning": "thuyết phục người khác chấp nhận ý tưởng",
+        "collocation": "sell an idea",
+        "example": "She sold the idea to her team.",
+        "vi": "Cô ấy thuyết phục nhóm chấp nhận ý tưởng."
+      },
+      {
+        "pos": "N",
+        "meaning": "việc thuyết phục khó hoặc dễ (thân mật)",
+        "collocation": "a hard sell",
+        "example": "The proposal was a hard sell.",
+        "vi": "Đề xuất khó thuyết phục người khác chấp nhận."
+      }
+    ]
+  },
+  "discount": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "khoản hoặc tỷ lệ giảm giá",
+        "collocation": "a ten-percent discount",
+        "example": "The store offers a ten-percent discount.",
+        "vi": "Cửa hàng giảm giá mười phần trăm."
+      },
+      {
+        "pos": "V",
+        "meaning": "giảm giá",
+        "collocation": "discount a product",
+        "example": "The retailer discounted older products.",
+        "vi": "Nhà bán lẻ giảm giá các sản phẩm cũ."
+      },
+      {
+        "pos": "V",
+        "meaning": "xem nhẹ; không tính đến",
+        "collocation": "discount a possibility",
+        "example": "We cannot discount that possibility.",
+        "vi": "Chúng ta không thể loại trừ khả năng đó."
+      },
+      {
+        "pos": "V",
+        "meaning": "chiết khấu về giá trị hiện tại",
+        "collocation": "discount future cash flows",
+        "example": "Analysts discount future cash flows.",
+        "vi": "Chuyên viên phân tích chiết khấu dòng tiền tương lai."
+      }
+    ]
+  },
+  "supply": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "nguồn cung; lượng cung ứng",
+        "collocation": "a water supply",
+        "example": "The town has a reliable water supply.",
+        "vi": "Thị trấn có nguồn cung nước ổn định."
+      },
+      {
+        "pos": "N",
+        "meaning": "vật tư; đồ dùng (thường supplies)",
+        "collocation": "office supplies",
+        "example": "We ordered office supplies.",
+        "vi": "Chúng tôi đặt mua văn phòng phẩm."
+      },
+      {
+        "pos": "V",
+        "meaning": "cung cấp (supply A with B / supply B to A)",
+        "collocation": "supply customers with goods",
+        "example": "The firm supplies customers with goods.",
+        "vi": "Doanh nghiệp cung cấp hàng hóa cho khách hàng."
+      }
+    ]
+  },
+  "produce": {
+    "pos": "V/N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "sản xuất; tạo ra (trọng âm sau)",
+        "collocation": "produce furniture",
+        "example": "The factory produces furniture.",
+        "vi": "Nhà máy sản xuất đồ nội thất."
+      },
+      {
+        "pos": "V",
+        "meaning": "đưa ra; xuất trình",
+        "collocation": "produce evidence",
+        "example": "The team produced evidence of payment.",
+        "vi": "Nhóm xuất trình bằng chứng thanh toán."
+      },
+      {
+        "pos": "V",
+        "meaning": "tổ chức sản xuất chương trình",
+        "collocation": "produce a film",
+        "example": "The company produced a short film.",
+        "vi": "Công ty sản xuất một bộ phim ngắn."
+      },
+      {
+        "pos": "N",
+        "meaning": "nông sản, nhất là rau quả (trọng âm đầu)",
+        "collocation": "fresh produce",
+        "example": "The market sells fresh produce.",
+        "vi": "Chợ bán nông sản tươi."
+      }
+    ]
+  },
+  "room": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "phòng",
+        "collocation": "a meeting room",
+        "example": "We booked a meeting room.",
+        "vi": "Chúng tôi đặt phòng họp."
+      },
+      {
+        "pos": "N",
+        "meaning": "chỗ trống; không gian (không đếm được)",
+        "collocation": "make room for something",
+        "example": "Please make room for another chair.",
+        "vi": "Vui lòng chừa chỗ cho một chiếc ghế nữa."
+      },
+      {
+        "pos": "N",
+        "meaning": "dư địa; khả năng (room for)",
+        "collocation": "room for improvement",
+        "example": "There is room for improvement.",
+        "vi": "Vẫn còn chỗ để cải thiện."
+      },
+      {
+        "pos": "V",
+        "meaning": "ở; thuê chỗ ở (thường room with, Anh-Mỹ)",
+        "collocation": "room with a friend",
+        "example": "He roomed with a friend at college.",
+        "vi": "Anh ấy ở chung với một người bạn thời đại học."
+      }
+    ]
+  },
+  "rent": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "tiền thuê nhà hoặc tài sản",
+        "collocation": "pay rent",
+        "example": "We pay rent monthly.",
+        "vi": "Chúng tôi trả tiền thuê hằng tháng."
+      },
+      {
+        "pos": "V",
+        "meaning": "thuê",
+        "collocation": "rent an apartment",
+        "example": "She rents an apartment near work.",
+        "vi": "Cô ấy thuê căn hộ gần nơi làm việc."
+      },
+      {
+        "pos": "V",
+        "meaning": "cho thuê",
+        "collocation": "rent out a house",
+        "example": "They rent out their house.",
+        "vi": "Họ cho thuê căn nhà của mình."
+      }
+    ]
+  },
+  "rule": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "quy tắc; quy định",
+        "collocation": "follow a rule",
+        "example": "Everyone must follow the safety rules.",
+        "vi": "Mọi người phải tuân thủ quy tắc an toàn."
+      },
+      {
+        "pos": "N",
+        "meaning": "sự cai trị; thời kỳ trị vì",
+        "collocation": "under foreign rule",
+        "example": "The region was once under foreign rule.",
+        "vi": "Khu vực từng nằm dưới sự cai trị của nước ngoài."
+      },
+      {
+        "pos": "V",
+        "meaning": "cai trị",
+        "collocation": "rule a country",
+        "example": "The monarch ruled the country.",
+        "vi": "Quốc vương cai trị đất nước."
+      },
+      {
+        "pos": "V",
+        "meaning": "phán quyết; quyết định chính thức",
+        "collocation": "rule that",
+        "example": "The court ruled that the contract was invalid.",
+        "vi": "Tòa án phán quyết hợp đồng vô hiệu."
+      },
+      {
+        "pos": "V",
+        "meaning": "kẻ đường thẳng",
+        "collocation": "rule a line",
+        "example": "Rule a line under the total.",
+        "vi": "Hãy kẻ một đường dưới tổng số."
+      }
+    ]
+  },
+  "register": {
+    "pos": "V/N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "đăng ký; ghi tên",
+        "collocation": "register for a course",
+        "example": "Please register for the course online.",
+        "vi": "Vui lòng đăng ký khóa học trực tuyến."
+      },
+      {
+        "pos": "V",
+        "meaning": "ghi nhận hoặc hiển thị số đo",
+        "collocation": "register a temperature",
+        "example": "The sensor registered a high temperature.",
+        "vi": "Cảm biến ghi nhận nhiệt độ cao."
+      },
+      {
+        "pos": "V",
+        "meaning": "bày tỏ hoặc ghi nhận chính thức",
+        "collocation": "register a complaint",
+        "example": "The customer registered a complaint.",
+        "vi": "Khách hàng gửi khiếu nại chính thức."
+      },
+      {
+        "pos": "N",
+        "meaning": "sổ đăng ký; danh sách chính thức",
+        "collocation": "a visitor register",
+        "example": "Please sign the visitor register.",
+        "vi": "Vui lòng ký vào sổ khách."
+      },
+      {
+        "pos": "N",
+        "meaning": "máy tính tiền (cash register)",
+        "collocation": "open a cash register",
+        "example": "The cashier opened the cash register.",
+        "vi": "Thu ngân mở ngăn máy tính tiền."
+      },
+      {
+        "pos": "N",
+        "meaning": "phong cách ngôn ngữ",
+        "collocation": "a formal register",
+        "example": "The letter uses a formal register.",
+        "vi": "Bức thư sử dụng văn phong trang trọng."
+      }
+    ]
+  },
+  "service": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "dịch vụ",
+        "collocation": "delivery service",
+        "example": "The store offers a delivery service.",
+        "vi": "Cửa hàng cung cấp dịch vụ giao hàng."
+      },
+      {
+        "pos": "N",
+        "meaning": "sự phục vụ khách hàng",
+        "collocation": "customer service",
+        "example": "The restaurant has excellent service.",
+        "vi": "Nhà hàng có chất lượng phục vụ xuất sắc."
+      },
+      {
+        "pos": "N",
+        "meaning": "việc phục vụ hoặc công tác",
+        "collocation": "public service",
+        "example": "She has worked in public service for years.",
+        "vi": "Cô ấy làm trong lĩnh vực công nhiều năm."
+      },
+      {
+        "pos": "N",
+        "meaning": "lễ nghi tôn giáo",
+        "collocation": "a church service",
+        "example": "They attended a church service.",
+        "vi": "Họ tham dự một buổi lễ nhà thờ."
+      },
+      {
+        "pos": "N",
+        "meaning": "việc bảo dưỡng",
+        "collocation": "a car service",
+        "example": "My car is due for a service.",
+        "vi": "Xe của tôi đến hạn bảo dưỡng."
+      },
+      {
+        "pos": "V",
+        "meaning": "bảo dưỡng; sửa chữa định kỳ",
+        "collocation": "service a machine",
+        "example": "A technician services the machines monthly.",
+        "vi": "Kỹ thuật viên bảo dưỡng máy hằng tháng."
+      }
+    ]
+  },
+  "paper": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "giấy (không đếm được khi nói vật liệu)",
+        "collocation": "a sheet of paper",
+        "example": "Write your name on a sheet of paper.",
+        "vi": "Viết tên lên một tờ giấy."
+      },
+      {
+        "pos": "N",
+        "meaning": "báo in; tờ báo",
+        "collocation": "a local paper",
+        "example": "He reads the local paper.",
+        "vi": "Anh ấy đọc báo địa phương."
+      },
+      {
+        "pos": "N",
+        "meaning": "bài nghiên cứu; bài viết học thuật",
+        "collocation": "a research paper",
+        "example": "She published a research paper.",
+        "vi": "Cô ấy công bố một bài nghiên cứu."
+      },
+      {
+        "pos": "N",
+        "meaning": "giấy tờ; tài liệu (thường papers)",
+        "collocation": "official papers",
+        "example": "Bring your official papers.",
+        "vi": "Hãy mang theo giấy tờ chính thức."
+      },
+      {
+        "pos": "N",
+        "meaning": "bài thi viết; đề thi",
+        "collocation": "an exam paper",
+        "example": "Read the exam paper carefully.",
+        "vi": "Hãy đọc kỹ đề thi."
+      },
+      {
+        "pos": "V",
+        "meaning": "dán giấy lên bề mặt",
+        "collocation": "paper a wall",
+        "example": "They papered the bedroom walls.",
+        "vi": "Họ dán giấy lên tường phòng ngủ."
+      }
+    ]
+  },
+  "print": {
+    "pos": "V/N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "in chữ hoặc hình ảnh",
+        "collocation": "print a document",
+        "example": "Please print the document.",
+        "vi": "Vui lòng in tài liệu."
+      },
+      {
+        "pos": "V",
+        "meaning": "đăng trên báo hoặc sách",
+        "collocation": "print an article",
+        "example": "The newspaper printed the article.",
+        "vi": "Tờ báo đăng bài viết."
+      },
+      {
+        "pos": "V",
+        "meaning": "viết chữ rời, dễ đọc",
+        "collocation": "print your name",
+        "example": "Please print your name on the form.",
+        "vi": "Vui lòng viết tên bằng chữ rời trên biểu mẫu."
+      },
+      {
+        "pos": "N",
+        "meaning": "bản in; ảnh in",
+        "collocation": "a photographic print",
+        "example": "She bought a photographic print.",
+        "vi": "Cô ấy mua một bản ảnh in."
+      },
+      {
+        "pos": "N",
+        "meaning": "chữ in",
+        "collocation": "small print",
+        "example": "Read the small print carefully.",
+        "vi": "Đọc kỹ phần chữ in nhỏ."
+      },
+      {
+        "pos": "N",
+        "meaning": "họa tiết in",
+        "collocation": "a floral print",
+        "example": "She chose a fabric with a floral print.",
+        "vi": "Cô ấy chọn vải có họa tiết hoa."
+      }
+    ]
+  },
+  "copy": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "bản sao",
+        "collocation": "a copy of a receipt",
+        "example": "Keep a copy of the receipt.",
+        "vi": "Hãy giữ một bản sao biên nhận."
+      },
+      {
+        "pos": "N",
+        "meaning": "một bản sách hoặc ấn phẩm",
+        "collocation": "a copy of a magazine",
+        "example": "I bought a copy of the magazine.",
+        "vi": "Tôi mua một số tạp chí."
+      },
+      {
+        "pos": "N",
+        "meaning": "nội dung văn bản để xuất bản hoặc quảng cáo",
+        "collocation": "advertising copy",
+        "example": "The team revised the advertising copy.",
+        "vi": "Nhóm sửa nội dung quảng cáo."
+      },
+      {
+        "pos": "V",
+        "meaning": "sao chép",
+        "collocation": "copy a file",
+        "example": "Copy the file to the backup folder.",
+        "vi": "Hãy sao chép tệp vào thư mục sao lưu."
+      },
+      {
+        "pos": "V",
+        "meaning": "bắt chước",
+        "collocation": "copy someone's behavior",
+        "example": "Children often copy adults.",
+        "vi": "Trẻ em thường bắt chước người lớn."
+      }
+    ]
+  },
+  "job": {
+    "pos": "N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "việc làm; nghề nghiệp",
+        "collocation": "apply for a job",
+        "example": "She applied for a job.",
+        "vi": "Cô ấy ứng tuyển một công việc."
+      },
+      {
+        "pos": "N",
+        "meaning": "nhiệm vụ cụ thể",
+        "collocation": "do a job",
+        "example": "The technician did a difficult job.",
+        "vi": "Kỹ thuật viên thực hiện một công việc khó."
+      },
+      {
+        "pos": "N",
+        "meaning": "trách nhiệm; chức năng",
+        "collocation": "the job of a supervisor",
+        "example": "It is the supervisor's job to check quality.",
+        "vi": "Kiểm tra chất lượng là trách nhiệm của giám sát viên."
+      }
+    ]
+  },
+  "promote": {
+    "pos": "V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "quảng bá; thúc đẩy bán hàng",
+        "collocation": "promote a product",
+        "example": "The firm promotes its products online.",
+        "vi": "Doanh nghiệp quảng bá sản phẩm trực tuyến."
+      },
+      {
+        "pos": "V",
+        "meaning": "thăng chức",
+        "collocation": "promote someone to manager",
+        "example": "She was promoted to manager.",
+        "vi": "Cô ấy được thăng chức quản lý."
+      },
+      {
+        "pos": "V",
+        "meaning": "thúc đẩy; khuyến khích phát triển",
+        "collocation": "promote healthy habits",
+        "example": "The program promotes healthy habits.",
+        "vi": "Chương trình khuyến khích thói quen lành mạnh."
+      }
+    ]
+  },
+  "price": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "giá tiền",
+        "collocation": "the price of a ticket",
+        "example": "The price of the ticket has risen.",
+        "vi": "Giá vé đã tăng."
+      },
+      {
+        "pos": "N",
+        "meaning": "cái giá phải trả; sự đánh đổi",
+        "collocation": "pay a price",
+        "example": "Poor planning comes at a price.",
+        "vi": "Lập kế hoạch kém dẫn đến sự đánh đổi."
+      },
+      {
+        "pos": "V",
+        "meaning": "định giá",
+        "collocation": "price a product",
+        "example": "The retailer priced the product at $50.",
+        "vi": "Nhà bán lẻ định giá sản phẩm là 50 đô la."
+      }
+    ]
+  },
+  "ship": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "tàu thủy cỡ lớn",
+        "collocation": "a cargo ship",
+        "example": "The goods arrived on a cargo ship.",
+        "vi": "Hàng hóa đến bằng tàu chở hàng."
+      },
+      {
+        "pos": "V",
+        "meaning": "vận chuyển; gửi hàng (không nhất thiết bằng tàu)",
+        "collocation": "ship an order",
+        "example": "We will ship the order tomorrow.",
+        "vi": "Chúng tôi sẽ gửi đơn hàng ngày mai."
+      },
+      {
+        "pos": "V",
+        "meaning": "phát hành sản phẩm (nhất là công nghệ)",
+        "collocation": "ship a software update",
+        "example": "The team shipped a software update.",
+        "vi": "Nhóm phát hành một bản cập nhật phần mềm."
+      }
+    ]
+  },
+  "screen": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "màn hình",
+        "collocation": "a computer screen",
+        "example": "The computer screen is too bright.",
+        "vi": "Màn hình máy tính quá sáng."
+      },
+      {
+        "pos": "N",
+        "meaning": "màn chiếu",
+        "collocation": "a projection screen",
+        "example": "The room has a projection screen.",
+        "vi": "Phòng có màn chiếu."
+      },
+      {
+        "pos": "N",
+        "meaning": "tấm chắn; vách ngăn",
+        "collocation": "a privacy screen",
+        "example": "We installed a privacy screen.",
+        "vi": "Chúng tôi lắp một vách ngăn riêng tư."
+      },
+      {
+        "pos": "V",
+        "meaning": "sàng lọc; kiểm tra sơ bộ",
+        "collocation": "screen applicants",
+        "example": "The recruiter screens applicants.",
+        "vi": "Nhân viên tuyển dụng sàng lọc ứng viên."
+      },
+      {
+        "pos": "V",
+        "meaning": "chiếu phim",
+        "collocation": "screen a film",
+        "example": "The cinema screened the film.",
+        "vi": "Rạp chiếu bộ phim."
+      },
+      {
+        "pos": "V",
+        "meaning": "che chắn; bảo vệ khỏi tầm nhìn",
+        "collocation": "screen a window",
+        "example": "The trees screen the windows from view.",
+        "vi": "Cây che khuất cửa sổ."
+      }
+    ]
+  },
+  "access": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "quyền hoặc khả năng tiếp cận (thường không đếm được)",
+        "collocation": "access to information",
+        "example": "Employees have access to the files.",
+        "vi": "Nhân viên có quyền truy cập các tệp."
+      },
+      {
+        "pos": "N",
+        "meaning": "lối vào; đường tiếp cận",
+        "collocation": "wheelchair access",
+        "example": "The building has wheelchair access.",
+        "vi": "Tòa nhà có lối tiếp cận cho xe lăn."
+      },
+      {
+        "pos": "V",
+        "meaning": "truy cập dữ liệu hoặc dịch vụ (không thêm to)",
+        "collocation": "access a database",
+        "example": "You can access the database here.",
+        "vi": "Bạn có thể truy cập cơ sở dữ liệu tại đây."
+      }
+    ]
+  },
+  "form": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "biểu mẫu",
+        "collocation": "fill in a form",
+        "example": "Please fill in the application form.",
+        "vi": "Vui lòng điền biểu mẫu đăng ký."
+      },
+      {
+        "pos": "N",
+        "meaning": "hình dạng; hình thức",
+        "collocation": "a new form of packaging",
+        "example": "We developed a new form of packaging.",
+        "vi": "Chúng tôi phát triển một hình thức đóng gói mới."
+      },
+      {
+        "pos": "N",
+        "meaning": "phong độ",
+        "collocation": "be in good form",
+        "example": "The team is in good form.",
+        "vi": "Đội đang có phong độ tốt."
+      },
+      {
+        "pos": "V",
+        "meaning": "tạo thành; hình thành",
+        "collocation": "form a team",
+        "example": "We formed a team last month.",
+        "vi": "Chúng tôi thành lập một nhóm tháng trước."
+      },
+      {
+        "pos": "V",
+        "meaning": "xếp thành",
+        "collocation": "form a line",
+        "example": "Please form a line at the entrance.",
+        "vi": "Vui lòng xếp hàng tại lối vào."
+      }
+    ]
+  },
+  "condition": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "tình trạng",
+        "collocation": "in good condition",
+        "example": "The equipment is in good condition.",
+        "vi": "Thiết bị ở tình trạng tốt."
+      },
+      {
+        "pos": "N",
+        "meaning": "điều kiện; yêu cầu",
+        "collocation": "a condition of employment",
+        "example": "Training is a condition of employment.",
+        "vi": "Đào tạo là một điều kiện tuyển dụng."
+      },
+      {
+        "pos": "N",
+        "meaning": "hoàn cảnh; môi trường (thường conditions)",
+        "collocation": "working conditions",
+        "example": "The firm improved working conditions.",
+        "vi": "Doanh nghiệp cải thiện điều kiện làm việc."
+      },
+      {
+        "pos": "N",
+        "meaning": "tình trạng bệnh lý",
+        "collocation": "a medical condition",
+        "example": "The patient has a medical condition.",
+        "vi": "Bệnh nhân có một tình trạng bệnh lý."
+      },
+      {
+        "pos": "V",
+        "meaning": "rèn luyện để thích nghi; tạo phản xạ",
+        "collocation": "condition someone to respond",
+        "example": "The training conditioned staff to respond quickly.",
+        "vi": "Việc huấn luyện giúp nhân viên hình thành phản xạ nhanh."
+      },
+      {
+        "pos": "V",
+        "meaning": "dưỡng; xử lý để cải thiện tình trạng",
+        "collocation": "condition hair",
+        "example": "This product conditions dry hair.",
+        "vi": "Sản phẩm này dưỡng tóc khô."
+      }
+    ]
+  },
+  "table": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "cái bàn",
+        "collocation": "a dining table",
+        "example": "We bought a dining table.",
+        "vi": "Chúng tôi mua một bàn ăn."
+      },
+      {
+        "pos": "N",
+        "meaning": "bảng số liệu",
+        "collocation": "a data table",
+        "example": "The table shows monthly revenue.",
+        "vi": "Bảng thể hiện doanh thu hằng tháng."
+      },
+      {
+        "pos": "V",
+        "meaning": "đưa ra thảo luận chính thức (Anh-Anh)",
+        "collocation": "table a proposal",
+        "example": "The committee tabled a proposal for discussion.",
+        "vi": "Ủy ban đưa đề xuất ra thảo luận."
+      },
+      {
+        "pos": "V",
+        "meaning": "hoãn xem xét (Anh-Mỹ)",
+        "collocation": "table a motion",
+        "example": "The board voted to table the motion until June.",
+        "vi": "Hội đồng bỏ phiếu hoãn xem xét kiến nghị đến tháng Sáu."
+      }
+    ]
+  },
+  "floor": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "sàn nhà",
+        "collocation": "clean the floor",
+        "example": "Please clean the floor.",
+        "vi": "Vui lòng lau sàn."
+      },
+      {
+        "pos": "N",
+        "meaning": "tầng của tòa nhà",
+        "collocation": "the second floor",
+        "example": "The office is on the second floor.",
+        "vi": "Văn phòng ở tầng hai."
+      },
+      {
+        "pos": "N",
+        "meaning": "mức tối thiểu",
+        "collocation": "a price floor",
+        "example": "The policy sets a price floor.",
+        "vi": "Chính sách đặt mức giá sàn."
+      },
+      {
+        "pos": "N",
+        "meaning": "quyền phát biểu (the floor)",
+        "collocation": "give someone the floor",
+        "example": "The chair gave her the floor.",
+        "vi": "Chủ tọa mời cô ấy phát biểu."
+      },
+      {
+        "pos": "V",
+        "meaning": "làm ngã; khiến sửng sốt (thân mật)",
+        "collocation": "be floored by news",
+        "example": "I was floored by the news.",
+        "vi": "Tôi sửng sốt vì tin đó."
+      }
+    ]
+  },
+  "party": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "bữa tiệc",
+        "collocation": "a birthday party",
+        "example": "They held a birthday party.",
+        "vi": "Họ tổ chức tiệc sinh nhật."
+      },
+      {
+        "pos": "N",
+        "meaning": "bên tham gia hợp đồng hoặc tranh chấp",
+        "collocation": "both parties",
+        "example": "Both parties signed the agreement.",
+        "vi": "Hai bên ký thỏa thuận."
+      },
+      {
+        "pos": "N",
+        "meaning": "đảng chính trị",
+        "collocation": "a political party",
+        "example": "He joined a political party.",
+        "vi": "Anh ấy gia nhập một đảng chính trị."
+      },
+      {
+        "pos": "N",
+        "meaning": "nhóm người đi cùng nhau",
+        "collocation": "a party of six",
+        "example": "A party of six booked a table.",
+        "vi": "Một nhóm sáu người đặt bàn."
+      },
+      {
+        "pos": "V",
+        "meaning": "dự tiệc; vui chơi (thân mật)",
+        "collocation": "party all night",
+        "example": "They partied all night.",
+        "vi": "Họ vui chơi suốt đêm."
+      }
+    ]
+  },
+  "chair": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "ghế",
+        "collocation": "an office chair",
+        "example": "We ordered a new office chair.",
+        "vi": "Chúng tôi đặt mua ghế văn phòng mới."
+      },
+      {
+        "pos": "N",
+        "meaning": "chủ tọa; chủ tịch hội đồng",
+        "collocation": "the chair of a committee",
+        "example": "The chair opened the meeting.",
+        "vi": "Chủ tọa khai mạc cuộc họp."
+      },
+      {
+        "pos": "N",
+        "meaning": "chức danh giáo sư hoặc vị trí đứng đầu chuyên môn",
+        "collocation": "a chair in economics",
+        "example": "She holds a chair in economics.",
+        "vi": "Cô ấy giữ chức danh giáo sư kinh tế."
+      },
+      {
+        "pos": "V",
+        "meaning": "chủ trì",
+        "collocation": "chair a meeting",
+        "example": "He chaired the meeting.",
+        "vi": "Anh ấy chủ trì cuộc họp."
+      }
+    ]
+  },
+  "host": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "chủ nhà; người tiếp đón",
+        "collocation": "a friendly host",
+        "example": "Our host welcomed us warmly.",
+        "vi": "Chủ nhà đón tiếp chúng tôi nồng nhiệt."
+      },
+      {
+        "pos": "N",
+        "meaning": "người dẫn chương trình",
+        "collocation": "a television host",
+        "example": "The host introduced the guest.",
+        "vi": "Người dẫn chương trình giới thiệu khách mời."
+      },
+      {
+        "pos": "N",
+        "meaning": "máy chủ hoặc hệ thống lưu trữ dịch vụ",
+        "collocation": "a web host",
+        "example": "We selected a reliable web host.",
+        "vi": "Chúng tôi chọn một nhà cung cấp lưu trữ web đáng tin cậy."
+      },
+      {
+        "pos": "N",
+        "meaning": "sinh vật chủ",
+        "collocation": "a host cell",
+        "example": "The virus enters a host cell.",
+        "vi": "Vi-rút xâm nhập tế bào chủ."
+      },
+      {
+        "pos": "N",
+        "meaning": "rất nhiều (a host of)",
+        "collocation": "a host of problems",
+        "example": "We faced a host of problems.",
+        "vi": "Chúng tôi đối mặt với rất nhiều vấn đề."
+      },
+      {
+        "pos": "V",
+        "meaning": "tổ chức; đăng cai",
+        "collocation": "host an event",
+        "example": "The hotel will host a conference.",
+        "vi": "Khách sạn sẽ tổ chức một hội nghị."
+      },
+      {
+        "pos": "V",
+        "meaning": "lưu trữ website hoặc dịch vụ",
+        "collocation": "host a website",
+        "example": "The server hosts our website.",
+        "vi": "Máy chủ lưu trữ website của chúng tôi."
+      }
+    ]
+  },
+  "rest": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "sự nghỉ ngơi",
+        "collocation": "get some rest",
+        "example": "You should get some rest.",
+        "vi": "Bạn nên nghỉ ngơi một chút."
+      },
+      {
+        "pos": "N",
+        "meaning": "phần còn lại (the rest)",
+        "collocation": "the rest of the team",
+        "example": "The rest of the team arrived later.",
+        "vi": "Những người còn lại trong nhóm đến sau."
+      },
+      {
+        "pos": "N",
+        "meaning": "vật đỡ",
+        "collocation": "a wrist rest",
+        "example": "The keyboard has a wrist rest.",
+        "vi": "Bàn phím có đệm đỡ cổ tay."
+      },
+      {
+        "pos": "V",
+        "meaning": "nghỉ ngơi",
+        "collocation": "rest after work",
+        "example": "She rested after work.",
+        "vi": "Cô ấy nghỉ ngơi sau giờ làm."
+      },
+      {
+        "pos": "V",
+        "meaning": "tựa; đặt trên vật đỡ",
+        "collocation": "rest on a shelf",
+        "example": "The box rests on a shelf.",
+        "vi": "Chiếc hộp nằm trên kệ."
+      },
+      {
+        "pos": "V",
+        "meaning": "phụ thuộc; dựa trên",
+        "collocation": "rest on evidence",
+        "example": "The conclusion rests on solid evidence.",
+        "vi": "Kết luận dựa trên bằng chứng vững chắc."
+      }
+    ]
+  },
+  "early": {
+    "pos": "Adj/Adv",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "Adj",
+        "meaning": "sớm; trước giờ dự kiến",
+        "collocation": "an early flight",
+        "example": "We booked an early flight.",
+        "vi": "Chúng tôi đặt chuyến bay sớm."
+      },
+      {
+        "pos": "Adj",
+        "meaning": "ở giai đoạn đầu",
+        "collocation": "early stages",
+        "example": "The project is in its early stages.",
+        "vi": "Dự án đang ở giai đoạn đầu."
+      },
+      {
+        "pos": "Adv",
+        "meaning": "sớm hơn dự kiến hoặc thường lệ",
+        "collocation": "arrive early",
+        "example": "Please arrive early.",
+        "vi": "Vui lòng đến sớm."
+      }
+    ]
+  },
+  "late": {
+    "pos": "Adj/Adv",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "Adj",
+        "meaning": "muộn; trễ",
+        "collocation": "a late delivery",
+        "example": "We received a late delivery.",
+        "vi": "Chúng tôi nhận hàng giao trễ."
+      },
+      {
+        "pos": "Adj",
+        "meaning": "ở giai đoạn cuối",
+        "collocation": "the late 1990s",
+        "example": "The firm was founded in the late 1990s.",
+        "vi": "Doanh nghiệp thành lập vào cuối thập niên 1990."
+      },
+      {
+        "pos": "Adj",
+        "meaning": "đã qua đời (trước danh từ)",
+        "collocation": "the late founder",
+        "example": "The late founder established the firm.",
+        "vi": "Người sáng lập quá cố đã thành lập doanh nghiệp."
+      },
+      {
+        "pos": "Adv",
+        "meaning": "muộn; trễ",
+        "collocation": "arrive late",
+        "example": "The train arrived late.",
+        "vi": "Tàu đến muộn."
+      }
+    ]
+  },
+  "clean": {
+    "pos": "Adj/V/N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "Adj",
+        "meaning": "sạch",
+        "collocation": "a clean room",
+        "example": "Please keep the room clean.",
+        "vi": "Vui lòng giữ phòng sạch."
+      },
+      {
+        "pos": "Adj",
+        "meaning": "không gây ô nhiễm hoặc ít gây ô nhiễm",
+        "collocation": "clean energy",
+        "example": "The firm invests in clean energy.",
+        "vi": "Doanh nghiệp đầu tư vào năng lượng sạch."
+      },
+      {
+        "pos": "Adj",
+        "meaning": "trong sạch; không vi phạm",
+        "collocation": "a clean record",
+        "example": "The driver has a clean record.",
+        "vi": "Tài xế có hồ sơ không vi phạm."
+      },
+      {
+        "pos": "V",
+        "meaning": "làm sạch",
+        "collocation": "clean a desk",
+        "example": "She cleaned her desk.",
+        "vi": "Cô ấy lau dọn bàn."
+      },
+      {
+        "pos": "N",
+        "meaning": "một lần dọn sạch (thường Anh-Anh)",
+        "collocation": "give the kitchen a clean",
+        "example": "We gave the kitchen a clean.",
+        "vi": "Chúng tôi dọn sạch nhà bếp."
+      }
+    ]
+  },
+  "arrive": {
+    "pos": "V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "đến nơi (arrive at địa điểm nhỏ; arrive in thành phố/quốc gia)",
+        "collocation": "arrive at the station",
+        "example": "We arrived at the station at noon.",
+        "vi": "Chúng tôi đến nhà ga lúc trưa."
+      },
+      {
+        "pos": "V",
+        "meaning": "đến; được giao",
+        "collocation": "a package arrives",
+        "example": "The package arrived yesterday.",
+        "vi": "Bưu kiện được giao hôm qua."
+      },
+      {
+        "pos": "V",
+        "meaning": "đạt được kết luận (arrive at)",
+        "collocation": "arrive at a decision",
+        "example": "The team arrived at a decision.",
+        "vi": "Nhóm đi đến một quyết định."
+      }
+    ]
+  },
+  "prepare": {
+    "pos": "V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "chuẩn bị thứ gì",
+        "collocation": "prepare a report",
+        "example": "She prepared a report.",
+        "vi": "Cô ấy chuẩn bị báo cáo."
+      },
+      {
+        "pos": "V",
+        "meaning": "chuẩn bị cho việc gì (prepare for)",
+        "collocation": "prepare for an exam",
+        "example": "He is preparing for an exam.",
+        "vi": "Anh ấy đang chuẩn bị cho kỳ thi."
+      },
+      {
+        "pos": "V",
+        "meaning": "chuẩn bị để làm gì (prepare to V)",
+        "collocation": "prepare to leave",
+        "example": "We prepared to leave.",
+        "vi": "Chúng tôi chuẩn bị rời đi."
+      },
+      {
+        "pos": "V",
+        "meaning": "chế biến món ăn",
+        "collocation": "prepare a meal",
+        "example": "They prepared a meal for the guests.",
+        "vi": "Họ chuẩn bị bữa ăn cho khách."
+      }
+    ]
+  },
+  "delay": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "sự chậm trễ",
+        "collocation": "a flight delay",
+        "example": "There was a flight delay.",
+        "vi": "Chuyến bay bị chậm."
+      },
+      {
+        "pos": "V",
+        "meaning": "làm chậm; khiến đến muộn",
+        "collocation": "delay a shipment",
+        "example": "Bad weather delayed the shipment.",
+        "vi": "Thời tiết xấu làm chậm lô hàng."
+      },
+      {
+        "pos": "V",
+        "meaning": "trì hoãn việc làm (delay V-ing)",
+        "collocation": "delay signing a contract",
+        "example": "They delayed signing the contract.",
+        "vi": "Họ trì hoãn việc ký hợp đồng."
+      }
+    ]
+  },
+  "document": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "tài liệu; văn bản",
+        "collocation": "an official document",
+        "example": "Please attach the official document.",
+        "vi": "Vui lòng đính kèm văn bản chính thức."
+      },
+      {
+        "pos": "N",
+        "meaning": "tệp văn bản điện tử",
+        "collocation": "a Word document",
+        "example": "I saved the Word document.",
+        "vi": "Tôi lưu tệp Word."
+      },
+      {
+        "pos": "V",
+        "meaning": "ghi lại bằng tài liệu hoặc bằng chứng",
+        "collocation": "document a process",
+        "example": "We documented the entire process.",
+        "vi": "Chúng tôi ghi chép toàn bộ quy trình."
+      }
+    ]
+  },
+  "attach": {
+    "pos": "V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "gắn; nối vào",
+        "collocation": "attach a label",
+        "example": "Attach a label to each box.",
+        "vi": "Hãy gắn nhãn lên từng hộp."
+      },
+      {
+        "pos": "V",
+        "meaning": "đính kèm tệp",
+        "collocation": "attach a file",
+        "example": "I attached the file to my email.",
+        "vi": "Tôi đính kèm tệp vào email."
+      },
+      {
+        "pos": "V",
+        "meaning": "coi trọng (attach importance to)",
+        "collocation": "attach importance to safety",
+        "example": "The firm attaches great importance to safety.",
+        "vi": "Doanh nghiệp rất coi trọng an toàn."
+      },
+      {
+        "pos": "V",
+        "meaning": "gắn bó về tình cảm (thường be attached to)",
+        "collocation": "be attached to a place",
+        "example": "She is attached to her hometown.",
+        "vi": "Cô ấy gắn bó với quê hương."
+      }
+    ]
+  },
+  "hire": {
+    "pos": "V/N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "tuyển dụng",
+        "collocation": "hire an assistant",
+        "example": "We hired an assistant.",
+        "vi": "Chúng tôi tuyển một trợ lý."
+      },
+      {
+        "pos": "V",
+        "meaning": "thuê đồ hoặc phương tiện (đặc biệt Anh-Anh)",
+        "collocation": "hire a car",
+        "example": "They hired a car for the trip.",
+        "vi": "Họ thuê xe cho chuyến đi."
+      },
+      {
+        "pos": "N",
+        "meaning": "việc cho thuê; sự thuê mướn",
+        "collocation": "equipment hire",
+        "example": "The price includes equipment hire.",
+        "vi": "Giá bao gồm tiền thuê thiết bị."
+      },
+      {
+        "pos": "N",
+        "meaning": "nhân viên mới được tuyển (Anh-Mỹ)",
+        "collocation": "a new hire",
+        "example": "The new hires attended training.",
+        "vi": "Những nhân viên mới tham dự đào tạo."
+      }
+    ]
+  },
+  "qualify": {
+    "pos": "V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "đủ điều kiện",
+        "collocation": "qualify for a discount",
+        "example": "Students qualify for a discount.",
+        "vi": "Sinh viên đủ điều kiện được giảm giá."
+      },
+      {
+        "pos": "V",
+        "meaning": "đạt trình độ nghề nghiệp",
+        "collocation": "qualify as a nurse",
+        "example": "She qualified as a nurse.",
+        "vi": "Cô ấy đạt đủ trình độ để làm y tá."
+      },
+      {
+        "pos": "V",
+        "meaning": "giành quyền tham dự vòng tiếp theo",
+        "collocation": "qualify for the final",
+        "example": "The team qualified for the final.",
+        "vi": "Đội giành quyền vào chung kết."
+      },
+      {
+        "pos": "V",
+        "meaning": "bổ sung giới hạn hoặc điều kiện cho nhận định",
+        "collocation": "qualify a statement",
+        "example": "He qualified his statement later.",
+        "vi": "Sau đó anh ấy bổ sung điều kiện cho nhận định của mình."
+      }
+    ]
+  },
+  "develop": {
+    "pos": "V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "phát triển; tăng trưởng",
+        "collocation": "develop a skill",
+        "example": "She developed new skills.",
+        "vi": "Cô ấy phát triển kỹ năng mới."
+      },
+      {
+        "pos": "V",
+        "meaning": "xây dựng; tạo ra sản phẩm hoặc kế hoạch",
+        "collocation": "develop a product",
+        "example": "The firm developed a new product.",
+        "vi": "Doanh nghiệp phát triển sản phẩm mới."
+      },
+      {
+        "pos": "V",
+        "meaning": "bắt đầu có triệu chứng hoặc vấn đề",
+        "collocation": "develop symptoms",
+        "example": "He developed symptoms yesterday.",
+        "vi": "Anh ấy bắt đầu có triệu chứng hôm qua."
+      },
+      {
+        "pos": "V",
+        "meaning": "khai thác; xây dựng trên đất",
+        "collocation": "develop land",
+        "example": "The company plans to develop the site.",
+        "vi": "Công ty dự định phát triển khu đất."
+      },
+      {
+        "pos": "V",
+        "meaning": "tráng ảnh",
+        "collocation": "develop film",
+        "example": "The shop develops photographic film.",
+        "vi": "Cửa hàng tráng phim ảnh."
+      }
+    ]
+  },
+  "ticket": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "vé",
+        "collocation": "a train ticket",
+        "example": "I bought a train ticket.",
+        "vi": "Tôi mua vé tàu."
+      },
+      {
+        "pos": "N",
+        "meaning": "phiếu phạt",
+        "collocation": "a parking ticket",
+        "example": "He received a parking ticket.",
+        "vi": "Anh ấy nhận phiếu phạt đỗ xe."
+      },
+      {
+        "pos": "N",
+        "meaning": "phiếu yêu cầu hỗ trợ (công nghệ)",
+        "collocation": "a support ticket",
+        "example": "Please open a support ticket.",
+        "vi": "Vui lòng tạo phiếu yêu cầu hỗ trợ."
+      },
+      {
+        "pos": "V",
+        "meaning": "phạt bằng cách cấp phiếu (đặc biệt Anh-Mỹ)",
+        "collocation": "ticket a driver",
+        "example": "The officer ticketed the driver.",
+        "vi": "Viên chức lập phiếu phạt tài xế."
+      }
+    ]
+  },
+  "travel": {
+    "pos": "V/N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "đi lại; đi du lịch",
+        "collocation": "travel abroad",
+        "example": "She travels abroad for work.",
+        "vi": "Cô ấy đi nước ngoài vì công việc."
+      },
+      {
+        "pos": "V",
+        "meaning": "di chuyển; lan truyền",
+        "collocation": "sound travels",
+        "example": "Sound travels through air.",
+        "vi": "Âm thanh truyền qua không khí."
+      },
+      {
+        "pos": "N",
+        "meaning": "việc đi lại; du lịch (thường không đếm được)",
+        "collocation": "business travel",
+        "example": "Business travel costs have risen.",
+        "vi": "Chi phí công tác đã tăng."
+      },
+      {
+        "pos": "N",
+        "meaning": "các chuyến đi (travels)",
+        "collocation": "during one's travels",
+        "example": "He met many people during his travels.",
+        "vi": "Anh ấy gặp nhiều người trong các chuyến đi."
+      }
+    ]
+  },
+  "help": {
+    "pos": "V/N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "giúp đỡ",
+        "collocation": "help a customer",
+        "example": "She helped a customer.",
+        "vi": "Cô ấy giúp một khách hàng."
+      },
+      {
+        "pos": "V",
+        "meaning": "góp phần cải thiện",
+        "collocation": "help reduce costs",
+        "example": "The system helps reduce costs.",
+        "vi": "Hệ thống góp phần giảm chi phí."
+      },
+      {
+        "pos": "V",
+        "meaning": "không thể nhịn hoặc tránh (cannot help V-ing)",
+        "collocation": "can't help laughing",
+        "example": "I couldn't help laughing.",
+        "vi": "Tôi không nhịn được cười."
+      },
+      {
+        "pos": "V",
+        "meaning": "tự lấy đồ ăn (help oneself to)",
+        "collocation": "help yourself to coffee",
+        "example": "Please help yourself to coffee.",
+        "vi": "Bạn cứ tự lấy cà phê nhé."
+      },
+      {
+        "pos": "N",
+        "meaning": "sự giúp đỡ",
+        "collocation": "ask for help",
+        "example": "I asked for help.",
+        "vi": "Tôi nhờ giúp đỡ."
+      },
+      {
+        "pos": "N",
+        "meaning": "người hoặc thứ hữu ích",
+        "collocation": "a great help",
+        "example": "Your advice was a great help.",
+        "vi": "Lời khuyên của bạn rất hữu ích."
+      }
+    ]
+  },
+  "meeting": {
+    "pos": "N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "cuộc họp",
+        "collocation": "attend a meeting",
+        "example": "We attended a meeting.",
+        "vi": "Chúng tôi tham dự cuộc họp."
+      },
+      {
+        "pos": "N",
+        "meaning": "cuộc gặp gỡ",
+        "collocation": "a chance meeting",
+        "example": "They had a chance meeting at the airport.",
+        "vi": "Họ tình cờ gặp nhau tại sân bay."
+      },
+      {
+        "pos": "N",
+        "meaning": "buổi tập trung hoặc sự kiện thể thao",
+        "collocation": "an athletics meeting",
+        "example": "The club organized an athletics meeting.",
+        "vi": "Câu lạc bộ tổ chức một cuộc thi điền kinh."
+      }
+    ]
+  },
+  "event": {
+    "pos": "N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "sự kiện; việc xảy ra",
+        "collocation": "a major event",
+        "example": "The festival is a major event.",
+        "vi": "Lễ hội là một sự kiện lớn."
+      },
+      {
+        "pos": "N",
+        "meaning": "nội dung thi đấu",
+        "collocation": "a swimming event",
+        "example": "She entered a swimming event.",
+        "vi": "Cô ấy tham gia một nội dung thi bơi."
+      },
+      {
+        "pos": "N",
+        "meaning": "trường hợp (in the event of)",
+        "collocation": "in the event of a fire",
+        "example": "Use the stairs in the event of a fire.",
+        "vi": "Hãy sử dụng cầu thang nếu xảy ra cháy."
+      }
+    ]
+  },
+  "shop": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "cửa hàng",
+        "collocation": "a flower shop",
+        "example": "There is a flower shop nearby.",
+        "vi": "Có một cửa hàng hoa gần đây."
+      },
+      {
+        "pos": "N",
+        "meaning": "xưởng",
+        "collocation": "a repair shop",
+        "example": "The car is at a repair shop.",
+        "vi": "Xe đang ở xưởng sửa chữa."
+      },
+      {
+        "pos": "V",
+        "meaning": "đi mua sắm",
+        "collocation": "shop online",
+        "example": "Many customers shop online.",
+        "vi": "Nhiều khách hàng mua sắm trực tuyến."
+      },
+      {
+        "pos": "V",
+        "meaning": "tìm mua, so sánh lựa chọn (shop for)",
+        "collocation": "shop for a laptop",
+        "example": "She is shopping for a laptop.",
+        "vi": "Cô ấy đang tìm mua máy tính xách tay."
+      }
+    ]
+  },
+  "repair": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "việc sửa chữa",
+        "collocation": "a minor repair",
+        "example": "The machine needs a minor repair.",
+        "vi": "Máy cần sửa chữa nhỏ."
+      },
+      {
+        "pos": "N",
+        "meaning": "tình trạng bảo quản (in good repair)",
+        "collocation": "in good repair",
+        "example": "The building is in good repair.",
+        "vi": "Tòa nhà được bảo quản trong tình trạng tốt."
+      },
+      {
+        "pos": "V",
+        "meaning": "sửa chữa",
+        "collocation": "repair a printer",
+        "example": "The technician repaired the printer.",
+        "vi": "Kỹ thuật viên sửa máy in."
+      },
+      {
+        "pos": "V",
+        "meaning": "khôi phục điều đã bị tổn hại",
+        "collocation": "repair a relationship",
+        "example": "They tried to repair their relationship.",
+        "vi": "Họ cố gắng hàn gắn mối quan hệ."
+      }
+    ]
+  },
+  "refund": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "khoản tiền hoàn lại (thường trọng âm đầu)",
+        "collocation": "request a refund",
+        "example": "The customer requested a refund.",
+        "vi": "Khách hàng yêu cầu hoàn tiền."
+      },
+      {
+        "pos": "V",
+        "meaning": "hoàn tiền (thường trọng âm sau)",
+        "collocation": "refund a payment",
+        "example": "The store refunded the payment.",
+        "vi": "Cửa hàng hoàn lại khoản thanh toán."
+      }
+    ]
+  },
+  "replace": {
+    "pos": "V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "thay thế người hoặc vật",
+        "collocation": "replace a battery",
+        "example": "Please replace the battery.",
+        "vi": "Vui lòng thay pin."
+      },
+      {
+        "pos": "V",
+        "meaning": "đặt lại vào vị trí cũ",
+        "collocation": "replace the lid",
+        "example": "Replace the lid after use.",
+        "vi": "Đậy nắp lại sau khi sử dụng."
+      }
+    ]
+  },
+  "speak": {
+    "pos": "V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "nói; trò chuyện",
+        "collocation": "speak to a manager",
+        "example": "May I speak to the manager?",
+        "vi": "Tôi có thể nói chuyện với quản lý không?"
+      },
+      {
+        "pos": "V",
+        "meaning": "nói được một ngôn ngữ",
+        "collocation": "speak English",
+        "example": "She speaks English well.",
+        "vi": "Cô ấy nói tiếng Anh tốt."
+      },
+      {
+        "pos": "V",
+        "meaning": "phát biểu trước người nghe",
+        "collocation": "speak at a conference",
+        "example": "He will speak at the conference.",
+        "vi": "Anh ấy sẽ phát biểu tại hội nghị."
+      },
+      {
+        "pos": "V",
+        "meaning": "bày tỏ thay mặt (speak for)",
+        "collocation": "speak for a team",
+        "example": "I cannot speak for the whole team.",
+        "vi": "Tôi không thể phát biểu thay cả nhóm."
+      }
+    ]
+  },
+  "understand": {
+    "pos": "V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "hiểu ý nghĩa hoặc nội dung",
+        "collocation": "understand instructions",
+        "example": "I understand the instructions.",
+        "vi": "Tôi hiểu hướng dẫn."
+      },
+      {
+        "pos": "V",
+        "meaning": "thấu hiểu cảm xúc hoặc lý do",
+        "collocation": "understand someone's concerns",
+        "example": "We understand your concerns.",
+        "vi": "Chúng tôi hiểu những lo lắng của bạn."
+      },
+      {
+        "pos": "V",
+        "meaning": "được biết; hiểu rằng theo thông tin có được",
+        "collocation": "understand that",
+        "example": "I understand that the meeting was cancelled.",
+        "vi": "Tôi được biết cuộc họp đã bị hủy."
+      }
+    ]
+  },
+  "listen": {
+    "pos": "V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "lắng nghe (listen to + đối tượng)",
+        "collocation": "listen to a recording",
+        "example": "Please listen to the recording.",
+        "vi": "Vui lòng nghe bản ghi âm."
+      },
+      {
+        "pos": "V",
+        "meaning": "lắng nghe và cân nhắc lời khuyên",
+        "collocation": "listen to advice",
+        "example": "She listened to her colleague's advice.",
+        "vi": "Cô ấy nghe theo lời khuyên của đồng nghiệp."
+      }
+    ]
+  },
+  "talk": {
+    "pos": "V/N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "nói chuyện",
+        "collocation": "talk to a customer",
+        "example": "I talked to a customer yesterday.",
+        "vi": "Tôi nói chuyện với một khách hàng hôm qua."
+      },
+      {
+        "pos": "V",
+        "meaning": "thảo luận về vấn đề",
+        "collocation": "talk about a project",
+        "example": "We talked about the project.",
+        "vi": "Chúng tôi thảo luận về dự án."
+      },
+      {
+        "pos": "N",
+        "meaning": "cuộc trò chuyện",
+        "collocation": "have a talk",
+        "example": "We had a brief talk.",
+        "vi": "Chúng tôi có một cuộc trò chuyện ngắn."
+      },
+      {
+        "pos": "N",
+        "meaning": "bài nói chuyện trước khán giả",
+        "collocation": "give a talk",
+        "example": "She gave a talk on safety.",
+        "vi": "Cô ấy trình bày một bài nói chuyện về an toàn."
+      },
+      {
+        "pos": "N",
+        "meaning": "đàm phán (thường talks)",
+        "collocation": "peace talks",
+        "example": "The talks continued on Monday.",
+        "vi": "Các cuộc đàm phán tiếp tục vào thứ Hai."
+      }
+    ]
+  },
+  "ready": {
+    "pos": "Adj/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "Adj",
+        "meaning": "sẵn sàng",
+        "collocation": "be ready to leave",
+        "example": "We are ready to leave.",
+        "vi": "Chúng tôi sẵn sàng rời đi."
+      },
+      {
+        "pos": "Adj",
+        "meaning": "đã chuẩn bị xong; có thể dùng ngay",
+        "collocation": "ready for use",
+        "example": "The equipment is ready for use.",
+        "vi": "Thiết bị đã sẵn sàng sử dụng."
+      },
+      {
+        "pos": "Adj",
+        "meaning": "sẵn lòng",
+        "collocation": "be ready to help",
+        "example": "She is always ready to help.",
+        "vi": "Cô ấy luôn sẵn lòng giúp đỡ."
+      },
+      {
+        "pos": "V",
+        "meaning": "chuẩn bị (ít gặp hơn)",
+        "collocation": "ready a room",
+        "example": "The staff readied the room for guests.",
+        "vi": "Nhân viên chuẩn bị phòng cho khách."
+      }
+    ]
+  },
+  "daily": {
+    "pos": "Adj/Adv/N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "Adj",
+        "meaning": "hằng ngày",
+        "collocation": "a daily routine",
+        "example": "Exercise is part of my daily routine.",
+        "vi": "Tập thể dục là một phần thói quen hằng ngày của tôi."
+      },
+      {
+        "pos": "Adv",
+        "meaning": "mỗi ngày",
+        "collocation": "check daily",
+        "example": "The system is checked daily.",
+        "vi": "Hệ thống được kiểm tra mỗi ngày."
+      },
+      {
+        "pos": "N",
+        "meaning": "báo ra hằng ngày",
+        "collocation": "a national daily",
+        "example": "He writes for a national daily.",
+        "vi": "Anh ấy viết cho một tờ nhật báo toàn quốc."
+      }
+    ]
+  },
+  "thank": {
+    "pos": "V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "cảm ơn (thank someone for something)",
+        "collocation": "thank someone for helping",
+        "example": "I thanked her for helping me.",
+        "vi": "Tôi cảm ơn cô ấy vì đã giúp tôi."
+      },
+      {
+        "pos": "V",
+        "meaning": "quy công hoặc quy trách nhiệm (have someone to thank for)",
+        "collocation": "have someone to thank",
+        "example": "We have the team to thank for this success.",
+        "vi": "Chúng tôi có được thành công này nhờ cả nhóm."
+      }
+    ]
+  },
+  "message": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "tin nhắn; lời nhắn",
+        "collocation": "leave a message",
+        "example": "Please leave a message.",
+        "vi": "Vui lòng để lại lời nhắn."
+      },
+      {
+        "pos": "N",
+        "meaning": "thông điệp; ý chính",
+        "collocation": "convey a message",
+        "example": "The campaign conveys a clear message.",
+        "vi": "Chiến dịch truyền tải thông điệp rõ ràng."
+      },
+      {
+        "pos": "V",
+        "meaning": "nhắn tin",
+        "collocation": "message a colleague",
+        "example": "I messaged my colleague.",
+        "vi": "Tôi nhắn tin cho đồng nghiệp."
+      }
+    ]
+  },
+  "partner": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "đối tác kinh doanh",
+        "collocation": "a business partner",
+        "example": "We met our business partner.",
+        "vi": "Chúng tôi gặp đối tác kinh doanh."
+      },
+      {
+        "pos": "N",
+        "meaning": "bạn đời; người yêu",
+        "collocation": "a life partner",
+        "example": "She lives with her partner.",
+        "vi": "Cô ấy sống cùng bạn đời."
+      },
+      {
+        "pos": "N",
+        "meaning": "người cùng tham gia hoạt động",
+        "collocation": "a dance partner",
+        "example": "He found a dance partner.",
+        "vi": "Anh ấy tìm được bạn nhảy."
+      },
+      {
+        "pos": "V",
+        "meaning": "hợp tác với ai",
+        "collocation": "partner with a supplier",
+        "example": "The firm partnered with a supplier.",
+        "vi": "Doanh nghiệp hợp tác với nhà cung cấp."
+      }
+    ]
+  },
+  "balance": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "số dư tài khoản",
+        "collocation": "check a balance",
+        "example": "Please check your account balance.",
+        "vi": "Vui lòng kiểm tra số dư tài khoản."
+      },
+      {
+        "pos": "N",
+        "meaning": "sự cân bằng",
+        "collocation": "work-life balance",
+        "example": "She values work-life balance.",
+        "vi": "Cô ấy coi trọng cân bằng công việc và cuộc sống."
+      },
+      {
+        "pos": "N",
+        "meaning": "phần còn lại phải trả",
+        "collocation": "pay the balance",
+        "example": "We paid the balance yesterday.",
+        "vi": "Chúng tôi thanh toán phần tiền còn lại hôm qua."
+      },
+      {
+        "pos": "V",
+        "meaning": "giữ thăng bằng",
+        "collocation": "balance on one foot",
+        "example": "He balanced on one foot.",
+        "vi": "Anh ấy giữ thăng bằng trên một chân."
+      },
+      {
+        "pos": "V",
+        "meaning": "cân đối; dung hòa",
+        "collocation": "balance costs and quality",
+        "example": "We must balance costs and quality.",
+        "vi": "Chúng ta phải cân đối chi phí và chất lượng."
+      },
+      {
+        "pos": "V",
+        "meaning": "đối chiếu cho sổ sách cân bằng",
+        "collocation": "balance the books",
+        "example": "The accountant balanced the books.",
+        "vi": "Kế toán cân đối sổ sách."
+      }
+    ]
+  },
+  "loan": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "khoản vay",
+        "collocation": "take out a loan",
+        "example": "She took out a bank loan.",
+        "vi": "Cô ấy vay một khoản tiền ngân hàng."
+      },
+      {
+        "pos": "N",
+        "meaning": "việc cho mượn",
+        "collocation": "on loan",
+        "example": "The painting is on loan to the museum.",
+        "vi": "Bức tranh được cho bảo tàng mượn."
+      },
+      {
+        "pos": "V",
+        "meaning": "cho vay hoặc cho mượn (đặc biệt Anh-Mỹ)",
+        "collocation": "loan money",
+        "example": "The bank loaned money to the firm.",
+        "vi": "Ngân hàng cho doanh nghiệp vay tiền."
+      }
+    ]
+  },
+  "transfer": {
+    "pos": "V/N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "chuyển tiền",
+        "collocation": "transfer funds",
+        "example": "Please transfer the funds today.",
+        "vi": "Vui lòng chuyển tiền hôm nay."
+      },
+      {
+        "pos": "V",
+        "meaning": "chuyển người hoặc vật sang nơi khác",
+        "collocation": "transfer an employee",
+        "example": "The firm transferred her to another branch.",
+        "vi": "Doanh nghiệp điều cô ấy sang chi nhánh khác."
+      },
+      {
+        "pos": "V",
+        "meaning": "chuyển dữ liệu hoặc quyền sở hữu",
+        "collocation": "transfer ownership",
+        "example": "They transferred ownership of the property.",
+        "vi": "Họ chuyển quyền sở hữu bất động sản."
+      },
+      {
+        "pos": "V",
+        "meaning": "đổi phương tiện",
+        "collocation": "transfer to another train",
+        "example": "We transferred to another train.",
+        "vi": "Chúng tôi đổi sang một chuyến tàu khác."
+      },
+      {
+        "pos": "N",
+        "meaning": "sự chuyển giao; chuyển khoản",
+        "collocation": "a bank transfer",
+        "example": "I paid by bank transfer.",
+        "vi": "Tôi thanh toán bằng chuyển khoản ngân hàng."
+      }
+    ]
+  },
+  "statement": {
+    "pos": "N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "lời tuyên bố; phát biểu",
+        "collocation": "issue a statement",
+        "example": "The firm issued a statement.",
+        "vi": "Doanh nghiệp đưa ra tuyên bố."
+      },
+      {
+        "pos": "N",
+        "meaning": "bản sao kê hoặc báo cáo tài chính",
+        "collocation": "a bank statement",
+        "example": "I reviewed my bank statement.",
+        "vi": "Tôi kiểm tra sao kê ngân hàng."
+      },
+      {
+        "pos": "N",
+        "meaning": "câu khẳng định (ngữ pháp)",
+        "collocation": "a true statement",
+        "example": "Choose the true statement.",
+        "vi": "Hãy chọn câu khẳng định đúng."
+      }
+    ]
+  },
+  "demand": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "nhu cầu thị trường",
+        "collocation": "demand for a product",
+        "example": "Demand for the product increased.",
+        "vi": "Nhu cầu sản phẩm tăng."
+      },
+      {
+        "pos": "N",
+        "meaning": "yêu cầu mạnh mẽ",
+        "collocation": "a demand for payment",
+        "example": "The firm received a demand for payment.",
+        "vi": "Doanh nghiệp nhận yêu cầu thanh toán."
+      },
+      {
+        "pos": "N",
+        "meaning": "đòi hỏi về thời gian hoặc công sức",
+        "collocation": "the demands of a job",
+        "example": "The demands of the job are high.",
+        "vi": "Công việc đòi hỏi nhiều công sức."
+      },
+      {
+        "pos": "V",
+        "meaning": "đòi hỏi; yêu cầu kiên quyết",
+        "collocation": "demand an explanation",
+        "example": "The customer demanded an explanation.",
+        "vi": "Khách hàng yêu cầu giải thích."
+      },
+      {
+        "pos": "V",
+        "meaning": "đòi hỏi một phẩm chất hoặc nỗ lực",
+        "collocation": "demand attention",
+        "example": "This task demands attention to detail.",
+        "vi": "Công việc này đòi hỏi sự chú ý đến chi tiết."
+      }
+    ]
+  },
+  "forecast": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "dự báo",
+        "collocation": "a weather forecast",
+        "example": "I checked the weather forecast.",
+        "vi": "Tôi xem dự báo thời tiết."
+      },
+      {
+        "pos": "V",
+        "meaning": "dự báo; dự đoán",
+        "collocation": "forecast sales",
+        "example": "The team forecasts sales each month.",
+        "vi": "Nhóm dự báo doanh số mỗi tháng."
+      }
+    ]
+  },
+  "capacity": {
+    "pos": "N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "sức chứa",
+        "collocation": "seating capacity",
+        "example": "The hall has a seating capacity of 100.",
+        "vi": "Hội trường có sức chứa 100 chỗ ngồi."
+      },
+      {
+        "pos": "N",
+        "meaning": "công suất sản xuất",
+        "collocation": "production capacity",
+        "example": "The factory increased production capacity.",
+        "vi": "Nhà máy tăng công suất sản xuất."
+      },
+      {
+        "pos": "N",
+        "meaning": "khả năng làm gì",
+        "collocation": "capacity to learn",
+        "example": "Children have a great capacity to learn.",
+        "vi": "Trẻ em có khả năng học hỏi lớn."
+      },
+      {
+        "pos": "N",
+        "meaning": "vai trò; tư cách",
+        "collocation": "in an official capacity",
+        "example": "She attended in an official capacity.",
+        "vi": "Cô ấy tham dự với tư cách chính thức."
+      }
+    ]
+  },
+  "test": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "bài kiểm tra",
+        "collocation": "take a test",
+        "example": "We took a test yesterday.",
+        "vi": "Chúng tôi làm bài kiểm tra hôm qua."
+      },
+      {
+        "pos": "N",
+        "meaning": "phép thử; xét nghiệm",
+        "collocation": "a blood test",
+        "example": "The doctor ordered a blood test.",
+        "vi": "Bác sĩ chỉ định xét nghiệm máu."
+      },
+      {
+        "pos": "V",
+        "meaning": "kiểm tra tính năng hoặc chất lượng",
+        "collocation": "test equipment",
+        "example": "The engineers tested the equipment.",
+        "vi": "Các kỹ sư kiểm tra thiết bị."
+      },
+      {
+        "pos": "V",
+        "meaning": "thử thách khả năng",
+        "collocation": "test someone's patience",
+        "example": "The delay tested our patience.",
+        "vi": "Sự chậm trễ thử thách lòng kiên nhẫn của chúng tôi."
+      }
+    ]
+  },
+  "operate": {
+    "pos": "V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "V",
+        "meaning": "vận hành máy móc",
+        "collocation": "operate a machine",
+        "example": "Only trained staff may operate the machine.",
+        "vi": "Chỉ nhân viên được đào tạo mới được vận hành máy."
+      },
+      {
+        "pos": "V",
+        "meaning": "hoạt động; vận hành",
+        "collocation": "operate normally",
+        "example": "The system operates normally.",
+        "vi": "Hệ thống hoạt động bình thường."
+      },
+      {
+        "pos": "V",
+        "meaning": "điều hành doanh nghiệp hoặc dịch vụ",
+        "collocation": "operate a hotel",
+        "example": "The group operates a hotel.",
+        "vi": "Tập đoàn điều hành một khách sạn."
+      },
+      {
+        "pos": "V",
+        "meaning": "phẫu thuật (operate on)",
+        "collocation": "operate on a patient",
+        "example": "The surgeon operated on the patient.",
+        "vi": "Bác sĩ phẫu thuật cho bệnh nhân."
+      }
+    ]
+  },
+  "flight": {
+    "pos": "N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "chuyến bay",
+        "collocation": "book a flight",
+        "example": "We booked a flight to Hanoi.",
+        "vi": "Chúng tôi đặt chuyến bay đến Hà Nội."
+      },
+      {
+        "pos": "N",
+        "meaning": "sự bay",
+        "collocation": "in flight",
+        "example": "The aircraft was in flight.",
+        "vi": "Máy bay đang bay."
+      },
+      {
+        "pos": "N",
+        "meaning": "đợt cầu thang liên tục",
+        "collocation": "a flight of stairs",
+        "example": "Walk up one flight of stairs.",
+        "vi": "Hãy đi lên một vế cầu thang."
+      },
+      {
+        "pos": "N",
+        "meaning": "sự chạy trốn",
+        "collocation": "flight from danger",
+        "example": "The story describes their flight from danger.",
+        "vi": "Câu chuyện mô tả việc họ chạy trốn hiểm nguy."
+      }
+    ]
+  },
+  "station": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "nhà ga; trạm",
+        "collocation": "a train station",
+        "example": "The hotel is near the train station.",
+        "vi": "Khách sạn gần nhà ga."
+      },
+      {
+        "pos": "N",
+        "meaning": "đài phát thanh hoặc truyền hình",
+        "collocation": "a radio station",
+        "example": "She works at a radio station.",
+        "vi": "Cô ấy làm việc ở đài phát thanh."
+      },
+      {
+        "pos": "N",
+        "meaning": "vị trí làm việc hoặc trực",
+        "collocation": "a work station",
+        "example": "Please return to your station.",
+        "vi": "Vui lòng trở về vị trí làm việc."
+      },
+      {
+        "pos": "V",
+        "meaning": "bố trí người ở vị trí cụ thể",
+        "collocation": "station guards",
+        "example": "Guards were stationed at the entrance.",
+        "vi": "Nhân viên bảo vệ được bố trí tại lối vào."
+      }
+    ]
+  },
+  "fare": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "tiền vé phương tiện",
+        "collocation": "a bus fare",
+        "example": "The bus fare has increased.",
+        "vi": "Giá vé xe buýt đã tăng."
+      },
+      {
+        "pos": "N",
+        "meaning": "đồ ăn được phục vụ (trang trọng)",
+        "collocation": "traditional fare",
+        "example": "The restaurant serves traditional fare.",
+        "vi": "Nhà hàng phục vụ món ăn truyền thống."
+      },
+      {
+        "pos": "V",
+        "meaning": "xoay xở; đạt kết quả ra sao",
+        "collocation": "fare well",
+        "example": "Small firms fared well last year.",
+        "vi": "Các doanh nghiệp nhỏ đạt kết quả tốt năm ngoái."
+      }
+    ]
+  },
+  "space": {
+    "pos": "N/V",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "không gian; chỗ trống",
+        "collocation": "office space",
+        "example": "We need more office space.",
+        "vi": "Chúng tôi cần thêm không gian văn phòng."
+      },
+      {
+        "pos": "N",
+        "meaning": "vũ trụ ngoài khí quyển",
+        "collocation": "outer space",
+        "example": "Satellites travel through space.",
+        "vi": "Vệ tinh di chuyển trong không gian vũ trụ."
+      },
+      {
+        "pos": "N",
+        "meaning": "khoảng trống giữa các ký tự",
+        "collocation": "a blank space",
+        "example": "Leave a space between the words.",
+        "vi": "Hãy để khoảng trắng giữa các từ."
+      },
+      {
+        "pos": "V",
+        "meaning": "bố trí cách nhau",
+        "collocation": "space the chairs",
+        "example": "Space the chairs evenly.",
+        "vi": "Hãy bố trí ghế cách đều nhau."
+      }
+    ]
+  },
+  "property": {
+    "pos": "N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "tài sản; đồ thuộc sở hữu",
+        "collocation": "personal property",
+        "example": "Keep your personal property safe.",
+        "vi": "Hãy giữ tài sản cá nhân an toàn."
+      },
+      {
+        "pos": "N",
+        "meaning": "bất động sản; nhà đất",
+        "collocation": "buy a property",
+        "example": "They bought a property near the station.",
+        "vi": "Họ mua một bất động sản gần nhà ga."
+      },
+      {
+        "pos": "N",
+        "meaning": "tính chất; đặc tính",
+        "collocation": "physical properties",
+        "example": "The material has useful physical properties.",
+        "vi": "Vật liệu có các tính chất vật lý hữu ích."
+      }
+    ]
+  },
+  "patient": {
+    "pos": "N/Adj",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "bệnh nhân",
+        "collocation": "treat a patient",
+        "example": "The doctor treated the patient.",
+        "vi": "Bác sĩ điều trị cho bệnh nhân."
+      },
+      {
+        "pos": "Adj",
+        "meaning": "kiên nhẫn",
+        "collocation": "be patient with someone",
+        "example": "Please be patient with new employees.",
+        "vi": "Vui lòng kiên nhẫn với nhân viên mới."
+      }
+    ]
+  },
+  "problem": {
+    "pos": "N",
+    "status": "editorial",
+    "source": null,
+    "senses": [
+      {
+        "pos": "N",
+        "meaning": "vấn đề; khó khăn",
+        "collocation": "solve a problem",
+        "example": "We solved the problem quickly.",
+        "vi": "Chúng tôi giải quyết vấn đề nhanh chóng."
+      },
+      {
+        "pos": "N",
+        "meaning": "bài toán hoặc câu hỏi cần giải",
+        "collocation": "a math problem",
+        "example": "The students solved a math problem.",
+        "vi": "Sinh viên giải một bài toán."
+      }
+    ]
+  }
+});
 for(const w of window.nyanVocabV9){const a=window.nyanSenseAudit[w.term];if(a){w.pos=a.pos;w.senses=a.senses;w.senseAudit=a.status;w.senseSource=a.source;}}
 function nyanSenseHTML(w,mode='both'){
  if(mode==='en')return '';
  const lookup='https://dictionary.cambridge.org/dictionary/english/'+encodeURIComponent(w.term.toLowerCase().replace(/ /g,'-'));
  const link='<a href="'+esc(w.senseSource||lookup)+'" target="_blank" rel="noopener noreferrer">'+(w.senseSource?'Tham khảo Cambridge Dictionary':'Tra Cambridge Dictionary')+' ↗</a>';
  if(!w.senses?.length)return '<p class="muted tiny nyan-sense-status">Nghĩa theo chủ đề hiện có; chưa đối chiếu đầy đủ các nghĩa phổ biến. '+link+'</p>';
- const status=w.senseAudit==='dictionary-reference'?'Đã đối chiếu nghĩa tham khảo':'Đã rà soát nội bộ; chưa đối chiếu nguồn độc lập';
+ const status=w.senseAudit==='dictionary-reference'?'Đã tham khảo từ điển; chưa thẩm định toàn bộ mục từ':'Đã rà soát nội bộ; chưa đối chiếu nguồn độc lập';
  const rows=w.senses.map(s=>'<li><strong>'+esc(v9Pos(s.pos))+' · '+esc(s.meaning)+'</strong><small lang="en">'+esc(s.collocation)+'</small><p lang="en">'+esc(s.example)+'</p><p class="muted">'+esc(s.vi)+'</p></li>').join('');
  return '<details class="nyan-senses" '+(mode==='both'?'open':'')+'><summary>Các nghĩa và cách dùng ('+w.senses.length+')</summary><ol>'+rows+'</ol><p class="muted tiny">'+status+' · '+link+' · Ví dụ do NYAN biên soạn.</p></details>';
 }

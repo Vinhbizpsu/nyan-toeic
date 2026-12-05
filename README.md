@@ -66,3 +66,6 @@ Thêm 24 mục từ tự biên soạn, tổng 1032; nghĩa, 2 cụm, ví dụ An
 
 ## V10.4 — Vocabulary Sense Audit (batch 1)
 Rà soát cấu trúc 1.032 mục từ. 40 mục có các nghĩa phân theo từ loại, cụm, ví dụ và dịch riêng (96 nhóm nghĩa/giải thích); 18 mục đối chiếu tham khảo Cambridge, 22 mục rà soát nội bộ. Đủ 24 mục mới V10.3 trong batch này. Các mục chưa rà soát có nhãn trạng thái và liên kết tra cứu; không tuyên bố toàn bộ kho được kiểm định học thuật. Giữ nguyên ID, nghĩa trọng tâm và dữ liệu quiz cũ; tìm kiếm hỗ trợ nghĩa mở rộng. Không sao chép ví dụ của từ điển. Không thêm IPA chưa xác minh. Nguồn tham khảo theo mục từ trong data/vocab-senses-v104.js.
+
+## V10.5 — Common Word Sense Audit (batch 2)
+Ưu tiên từ thông dụng đa nghĩa. Bổ sung 26 mục đã tham khảo Cambridge, 170 nhóm nghĩa/cách dùng với ví dụ Anh–Việt tự biên soạn; tổng 66/1.032 mục đã rà soát mở rộng. Nghĩa gốc theo chủ đề, ID và tiến độ giữ nguyên. Đây là rà soát nghĩa phổ biến có chọn lọc, không phải xác nhận toàn bộ nghĩa, phiên âm hoặc thẩm định độc lập. Không thêm mục từ mới.

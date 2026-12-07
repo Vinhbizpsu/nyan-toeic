@@ -382,3 +382,31 @@ html,body,button,input,select,textarea{font-family:var(--font-body);font-variant
 
 /* V10.4 vocabulary sense groups */
 .nyan-senses{margin:12px 0;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--white)}.nyan-senses summary{cursor:pointer;font-weight:700;color:var(--forest)}.nyan-senses ol{margin:12px 0;padding-left:20px}.nyan-senses li{margin-bottom:12px;padding:0 0 8px;border-bottom:1px solid var(--line)}.nyan-senses li:last-child{border:0;margin-bottom:0}.nyan-senses small{display:block;margin:5px 0;color:var(--muted)}.nyan-senses p{margin:4px 0;overflow-wrap:anywhere}.nyan-sense-status{margin:8px 0}.nyan-senses a,.nyan-sense-status a{color:var(--forest);text-decoration:underline}
+
+/* V10.9 — Cozy Academic design system, scoped learning UI. */
+:root{--nyan-gap-xs:4px;--nyan-gap-sm:8px;--nyan-gap-md:12px;--nyan-gap-lg:16px;--nyan-gap-xl:24px;--nyan-gap-2xl:32px;--nyan-learning-line:1.7;--nyan-learning-radius:12px}
+:where(.v9-word,.vu-study,.book-content){min-width:0;overflow-wrap:anywhere}
+.book-content :is(p,li){line-height:var(--nyan-learning-line)}
+.book-content :is(p,li) :is(code,strong){overflow-wrap:anywhere}
+.book-content :is(h2,h3){line-height:1.35;scroll-margin-top:16px}
+.book-content .book-local-nav{gap:var(--nyan-gap-sm)}
+.v9-word,.vu-study{line-height:1.6;border-radius:var(--nyan-learning-radius);box-shadow:none}
+.v9-word h3[lang=en],.vu-study h2[lang=en]{letter-spacing:-.015em;line-height:1.25}
+.v9-word>.inline-between{align-items:flex-start;gap:var(--nyan-gap-md)}
+.v9-word>.inline-between>div{min-width:0}
+.nyan-senses{padding:0;margin:var(--nyan-gap-lg) 0;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;background:transparent}
+.nyan-senses summary{padding:var(--nyan-gap-md) 0;min-height:44px;line-height:1.5;cursor:pointer}
+.nyan-senses ol{margin:0;padding:0 0 0 1.65em;list-style:decimal}
+.nyan-senses li{padding:var(--nyan-gap-md) 0 var(--nyan-gap-lg) var(--nyan-gap-xs);margin:0;line-height:var(--nyan-learning-line)}
+.nyan-senses li::marker{color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums}
+.nyan-sense-heading{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;min-width:0}
+.nyan-sense-pos{font-size:.78rem;font-weight:600;color:var(--forest);background:var(--surface-soft);padding:2px 7px;border-radius:5px;white-space:normal}
+.nyan-sense-heading strong{color:var(--ink);font-size:1rem;overflow-wrap:anywhere}
+.nyan-senses .nyan-sense-collocation{font-size:.88rem;color:var(--forest);font-weight:600;margin:6px 0}
+.nyan-senses .nyan-sense-example{font-size:1rem;line-height:1.6}
+.nyan-senses .nyan-sense-translation{font-size:.94rem;line-height:1.65}
+.nyan-senses>p{font-size:.78rem;line-height:1.5;padding:8px 0 12px;margin:0}
+.vu-family-row{gap:var(--nyan-gap-md);padding:var(--nyan-gap-md) 0}
+.vu-study textarea{background:var(--white);color:var(--ink);border-radius:8px}
+:where(.v9-word,.vu-study,.book-local-nav) :is(button,.btn,.outline){min-height:44px;border-radius:8px;white-space:normal}
+@media(max-width:600px){.nyan-senses ol{padding-left:1.35em}.nyan-senses li{padding-left:0}.v9-word>.inline-between{flex-wrap:wrap}.vu-study .actions{gap:8px}.vu-study .actions :is(button,a){max-width:100%;overflow-wrap:anywhere}}

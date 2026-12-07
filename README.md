@@ -81,3 +81,6 @@ Rà soát nội bộ 171 mục từ, 407 nhóm nghĩa và cách dùng, ưu tiên
 
 ## V10.9 — Cozy Academic Design + Vocabulary Audit (batch 6)
 Introduces DESIGN.md v1.0 with selected design-system principles; scoped CSS improves grammar reading and vocabulary sense hierarchy. Library sense groups are collapsed by default; bilingual study view remains expanded. Existing account, home, cat controls and motion unchanged. Reviews 117 existing headwords, 238 meaning/usage groups; 3 with Cambridge references and 114 editorial. Total 550/1,032 with expanded review. No new headwords, ID or original quiz-meaning changes. Browser visual acceptance not yet verified.
+
+## V10.10 — Intermediate Vocabulary Audit (batch 7)
+Rà soát 248 mục từ hiện có, 456 nhóm nghĩa/cách dùng, ví dụ Anh–Việt tự biên soạn. 3 mục tham khảo trực tiếp nội dung Cambridge Dictionary, 245 mục rà soát nội bộ. Tổng 798/1.032 mục có nghĩa mở rộng. Giữ nguyên ID, nghĩa trọng tâm của quiz, IPA, giao diện và cấu trúc dữ liệu học. Chưa thẩm định độc lập từng nghĩa; chưa kiểm thử trình duyệt.

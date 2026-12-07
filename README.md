@@ -84,3 +84,6 @@ Introduces DESIGN.md v1.0 with selected design-system principles; scoped CSS imp
 
 ## V10.10 — Intermediate Vocabulary Audit (batch 7)
 Rà soát 248 mục từ hiện có, 456 nhóm nghĩa/cách dùng, ví dụ Anh–Việt tự biên soạn. 3 mục tham khảo trực tiếp nội dung Cambridge Dictionary, 245 mục rà soát nội bộ. Tổng 798/1.032 mục có nghĩa mở rộng. Giữ nguyên ID, nghĩa trọng tâm của quiz, IPA, giao diện và cấu trúc dữ liệu học. Chưa thẩm định độc lập từng nghĩa; chưa kiểm thử trình duyệt.
+
+## V10.11 — TOEIC Focus + Vocabulary Audit
+Chuyển 24 mục cơ bản vào nhóm nền tảng (không xóa dữ liệu, không đổi ID); thêm 24 mục ưu tiên theo ngữ cảnh TOEIC Listening & Reading của ETS, không phải xếp hạng tần suất đề thi. Thư viện mặc định 1.032 mục ưu tiên; tìm kiếm, bộ lọc nền tảng, sổ tay, thẻ đã lưu và ôn đến hạn vẫn truy cập mục cũ. Phiên học mới, câu hỏi ngẫu nhiên và kế hoạch mới ưu tiên kho chính. Rà soát 234 mục cũ còn thiếu phần nghĩa mở rộng, bổ sung 400 nhóm nghĩa/cách dùng tính cả mục mới. Nén khoảng trắng JSON trong tệp nghĩa, không thay đổi dữ liệu cũ. Các mục mới và rà soát đợt này mang nhãn editorial; truy cập toàn văn Cambridge bị chặn, chưa đối chiếu độc lập đầy đủ. Không tự tạo IPA. Nguồn phạm vi TOEIC: https://www.ets.org/toeic/about/listening-reading.html . Chưa kiểm thử trình duyệt thực tế.
